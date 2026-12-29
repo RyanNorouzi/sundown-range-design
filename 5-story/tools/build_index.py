@@ -90,7 +90,7 @@ h3{{font-family:Arial,sans-serif;margin:0 0 6px;font-size:17px}} small{{font-wei
 ul.lines,ol.lines{{margin:6px 0 10px;padding-left:22px}} dl{{margin:4px 0}} dt{{font-weight:bold;font-family:Arial,sans-serif;font-size:13px}} dd{{margin:0 0 4px 12px}}
 .light b{{color:#7a2e12}} .dark b{{color:#f0b25a}}
 </style>
-<header><b>Sundown Range: story, missions and voices</b> (agent 5). Every piece shown on a light and a dark background.
+<header><b>Sundown Range: story, missions and voices</b>. Every piece shown on a light and a dark background.
 Source files: characters.json, missions_act1-3.json, taxi_lines.json, passersby.json, police_radio.json, news.json, radio.json.</header>
 {''.join(out)}
 </html>"""

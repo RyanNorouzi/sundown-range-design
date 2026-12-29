@@ -1,4 +1,4 @@
-# 4-screens: notes (agent 4)
+# 4-screens: notes
 
 ## What is done
 - **tokens.json**: colours, type scale, spacing, layout, shapes, icon rules and motion. I measured the contrast on the panel colour #151a1f with `build/contrast.py`. Body text is 15.3:1, secondary text 8.3:1, amber 9.9:1. Red and police blue are 5.3:1, so they are only for text 16 px or larger, or for shapes.

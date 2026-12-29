@@ -32,7 +32,7 @@ p{margin:0;max-width:900px;color:#b9b2a4}a{color:#ffb454}
 .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle;border:1px solid #0006;margin-right:2px}
 img.scr{max-width:100%;height:auto;display:block}'''
 out = [f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>4-screens: Sundown Range screens and icons</title><style>{css}</style></head><body>']
-out.append('<header><h1>Sundown Range: screens and icons</h1><p>Agent 4 output. Every piece on light and on dark; screens also on a busy stripe that stands in for the moving 3D picture. '
+out.append('<header><h1>Sundown Range: screens and icons</h1><p>Every piece on light and on dark; screens also on a busy stripe that stands in for the moving 3D picture. '
            f'{len(screens)} screens and cards, {len(icons)} icons. Tokens: <a href="tokens.json">tokens.json</a>. CSS reference: <a href="ui-kit.html">ui-kit.html</a>. Notes: <a href="NOTES.md">NOTES.md</a>.</p></header>')
 # tokens swatches
 tok = json.load(open(os.path.join(ROOT, 'tokens.json'), encoding='utf-8'))
