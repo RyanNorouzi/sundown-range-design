@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 600" width="2400" height="600">
+<rect x="0" y="0" width="2400" height="600" fill="#1b1d21"/>
+<rect x="0" y="0" width="2400" height="12" fill="#3a3d44"/>
+<rect x="0" y="588" width="2400" height="12" fill="#3a3d44"/>
+<rect x="797" y="40" width="6" height="520" fill="#3a3d44"/>
+<rect x="1597" y="40" width="6" height="520" fill="#3a3d44"/>
+<polygon points="172.2,237.8 164.4,261.1 133.3,292.2 156.7,371.6 145.8,382.4 108.4,317.1 75.8,346.7 78.9,374.7 71.1,382.4 55.6,354.4 27.6,338.9 35.3,331.1 63.3,334.2 92.9,301.6 27.6,264.2 38.4,253.3 117.8,276.7 148.9,245.6" fill="#ffc72c"/>
+<polygon points="278.4,372 278.4,289.2 242.4,289.2 300,224.4 357.6,289.2 321.6,289.2 321.6,372" fill="#ffc72c"/>
+<text x="380" y="280" font-family="Arial" font-size="84.7" fill="#ffc72c" font-weight="bold">Gates 1–6</text>
+<text x="380" y="390" font-family="Arial" font-size="48.7" fill="#ffffff">Departures lounge</text>
+<text x="380" y="470" font-family="Arial" font-size="50" fill="#a9adb5">3 min walk</text>
+<rect x="828" y="252" width="144" height="110.4" rx="14.4" fill="#ffc72c"/>
+<rect x="871.2" y="218.4" width="57.6" height="38.4" fill="none" stroke="#ffc72c" stroke-width="12"/>
+<rect x="828" y="295.2" width="144" height="7.2" fill="#1b1d21"/>
+<polygon points="1152,321.6 1069.2,321.6 1069.2,357.6 1004.4,300 1069.2,242.4 1069.2,278.4 1152,278.4" fill="#ffc72c"/>
+<text x="1195" y="250" font-family="Arial" font-size="92.5" fill="#ffc72c" font-weight="bold">Baggage</text>
+<text x="1195" y="380" font-family="Arial" font-size="111.3" fill="#ffc72c" font-weight="bold">reclaim</text>
+<text x="1195" y="460" font-family="Arial" font-size="46" fill="#a9adb5">Belts A and B</text>
+<polygon points="1604,319.2 1613.6,280.8 1647.2,276 1666.4,237.6 1738.4,237.6 1757.6,276 1791.2,280.8 1796,319.2" fill="#ffc72c"/>
+<rect x="1678.4" y="218.4" width="43.2" height="16.8" fill="#ffc72c"/>
+<circle cx="1647.2" cy="324" r="21.6" fill="#ffc72c"/>
+<circle cx="1752.8" cy="324" r="21.6" fill="#ffc72c"/>
+<circle cx="1647.2" cy="324" r="9.6" fill="#1b1d21"/>
+<circle cx="1752.8" cy="324" r="9.6" fill="#1b1d21"/>
+<polygon points="2218,278.4 2300.8,278.4 2300.8,242.4 2365.6,300 2300.8,357.6 2300.8,321.6 2218,321.6" fill="#ffc72c"/>
+<text x="1850" y="280" font-family="Arial" font-size="140" fill="#ffc72c" font-weight="bold">Exit</text>
+<text x="1850" y="390" font-family="Arial" font-size="58.8" fill="#ffffff">Taxis, buses</text>
+<text x="1850" y="470" font-family="Arial" font-size="50" fill="#a9adb5">Car park</text>
+</svg>

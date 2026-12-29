@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "the player's phone: new message or job alert",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "two glassy pings a fifth apart (G6, D7)",
+ "id": "phone_message",
+ "file": "sfx/phone_message.wav",
+ "is_loop": false
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+<rect x="0" y="0" width="1200" height="600" fill="#ffc72c"/>
+<rect x="0" y="0" width="1200" height="600" fill="none" stroke="#1b1d21" stroke-width="20"/>
+<polygon points="64,317.2 77.6,262.8 125.2,256 152.4,201.6 254.4,201.6 281.6,256 329.2,262.8 336,317.2" fill="#1b1d21"/>
+<rect x="169.4" y="174.4" width="61.2" height="23.8" fill="#1b1d21"/>
+<circle cx="125.2" cy="324" r="30.6" fill="#1b1d21"/>
+<circle cx="274.8" cy="324" r="30.6" fill="#1b1d21"/>
+<circle cx="125.2" cy="324" r="13.6" fill="#ffc72c"/>
+<circle cx="274.8" cy="324" r="13.6" fill="#ffc72c"/>
+<text x="400" y="230" font-family="'Arial Black', Arial" font-size="150" fill="#1b1d21">TAXIS</text>
+<text x="404" y="320" font-family="Arial" font-size="48" fill="#1b1d21" font-weight="bold">Copper Cab rank  ·  Wait here</text>
+<text x="404" y="400" font-family="Arial" font-size="39.2" fill="#1b1d21">Halcyon Tower about $38  ·  Port about $44</text>
+<text x="404" y="470" font-family="Arial" font-size="26.6" fill="#1b1d21" font-style="italic">Please queue. Fighting over a cab does not make it come faster.</text>
+<rect x="0" y="520" width="1200" height="80" fill="#1b1d21"/>
+<text x="600" y="572" font-family="'Arial Black', Arial" font-size="34" fill="#ffc72c" text-anchor="middle">NO UNLICENSED DRIVERS  ·  NO HAGGLING  ·  NO HORSES</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+<rect x="0" y="0" width="400" height="600" fill="#ffffff"/>
+<rect x="0" y="0" width="400" height="600" fill="none" stroke="#111111" stroke-width="3"/>
+<circle cx="200" cy="170" r="130" fill="#0050a0"/>
+<ellipse cx="200" cy="186" rx="82" ry="18" fill="#ffffff"/>
+<polygon points="130,186 130.9,173.5 133.4,161.3 137.6,149.7 143.4,139 150.5,129.4 158.9,121.3 168.2,114.7 178.4,109.9 189,107 200,106 211,107 221.6,109.9 231.8,114.7 241.1,121.3 249.5,129.4 256.6,139 262.4,149.7 266.6,161.3 269.1,173.5 270,186" fill="#ffffff"/>
+<rect x="188" y="112" width="3" height="66" fill="#0050a0"/>
+<rect x="209" y="112" width="3" height="66" fill="#0050a0"/>
+<rect x="126" y="176" width="148" height="4" fill="#0050a0"/>
+<rect x="0" y="330" width="400" height="270" fill="#0050a0"/>
+<text x="200" y="386" font-family="'Arial Black', Arial" font-size="42" fill="#ffffff" text-anchor="middle">HARD HATS</text>
+<text x="200" y="438" font-family="'Arial Black', Arial" font-size="40.7" fill="#ffffff" text-anchor="middle">MUST BE WORN</text>
+<text x="200" y="490" font-family="'Arial Black', Arial" font-size="31.1" fill="#ffffff" text-anchor="middle">BEYOND THIS POINT</text>
+<text x="200" y="540" font-family="Arial" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">Ashford Port Authority  ·  Hi-vis vests too</text>
+<text x="200" y="572" font-family="Arial" font-size="16" fill="#c9dcf2" text-anchor="middle" font-style="italic">Your head is not a buffer.</text>
+<circle cx="14" cy="14" r="4" fill="#c9dcf2"/>
+<circle cx="14" cy="14" r="2" fill="#555"/>
+<circle cx="386" cy="14" r="4" fill="#c9dcf2"/>
+<circle cx="386" cy="14" r="2" fill="#555"/>
+<circle cx="14" cy="586" r="4" fill="#c9dcf2"/>
+<circle cx="14" cy="586" r="2" fill="#555"/>
+<circle cx="386" cy="586" r="4" fill="#c9dcf2"/>
+<circle cx="386" cy="586" r="2" fill="#555"/>
+</svg>

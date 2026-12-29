@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, synth / night-drive station: clubs, the Velvet Mirage, fast driving",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "36 bars in F# minor: intro (4), theme A (8), theme B with strings (8), theme A doubled (8), break without kick (4), theme A again (4)",
+ "station": "synth",
+ "style": "italo disco: four-on-the-floor, octave bass, syncopated brass-synth stabs, square lead",
+ "key": "F# minor",
+ "loop": {
+  "bars": 36,
+  "beats_per_bar": 4,
+  "bpm": 117.6,
+  "bar_length_s": 2.040816,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 36 bars",
+  "start_sample": 0,
+  "end_sample": 3240000,
+  "start_s": 0.0,
+  "end_s": 73.469388
+ },
+ "id": "radio_synth_b_loop",
+ "file": "music/radio_synth_b_loop.wav",
+ "is_loop": true
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "ambience",
+ "where_used": "railway halts and the port ferry terminal: before an announcement",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "three falling notes G5 E5 C5 through outdoor pole speakers with slap echoes",
+ "id": "tannoy_chime_station",
+ "file": "ambience/tannoy_chime_station.wav",
+ "is_loop": false
+}

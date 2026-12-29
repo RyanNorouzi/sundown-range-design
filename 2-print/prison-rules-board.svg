@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+<rect x="0" y="0" width="600" height="900" fill="#e9e7df"/>
+<rect x="0" y="0" width="600" height="900" fill="none" stroke="#33363b" stroke-width="8"/>
+<rect x="0" y="0" width="600" height="110" fill="#33363b"/>
+<text x="300" y="50" font-family="'Arial Black', Arial" font-size="34" fill="#ffffff" text-anchor="middle">SUNDOWN COUNTY PRISON</text>
+<text x="300" y="88" font-family="Arial" font-size="16" fill="#d0d3d8" text-anchor="middle" font-weight="bold">RULES FOR INMATES  ·  READ THEM. THEY ARE ON THE TEST.</text>
+<circle cx="48" cy="142" r="16" fill="#33363b"/>
+<text x="48" y="149" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">1</text>
+<text x="78" y="150" font-family="Arial" font-size="18" fill="#111111">Be in your cell for count at 06:00 and 21:00. Being near your</text>
+<text x="78" y="173" font-family="Arial" font-size="18" fill="#111111">cell is not the same thing.</text>
+<circle cx="48" cy="204" r="16" fill="#33363b"/>
+<text x="48" y="211" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">2</text>
+<text x="78" y="212" font-family="Arial" font-size="18" fill="#111111">Lights out at 22:00. Talking after lights out is permitted only in</text>
+<text x="78" y="235" font-family="Arial" font-size="18" fill="#111111">your sleep.</text>
+<circle cx="48" cy="266" r="16" fill="#33363b"/>
+<text x="48" y="273" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">3</text>
+<text x="78" y="274" font-family="Arial" font-size="18" fill="#111111">Meals: 07:00, 12:00 and 17:00 in the mess hall. Food stays</text>
+<text x="78" y="297" font-family="Arial" font-size="18" fill="#111111">in the mess hall. So do the trays.</text>
+<circle cx="48" cy="328" r="16" fill="#33363b"/>
+<text x="48" y="335" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">4</text>
+<text x="78" y="336" font-family="Arial" font-size="18" fill="#111111">Work detail 08:30 to 12:00: laundry, workshop, kitchen,</text>
+<text x="78" y="359" font-family="Arial" font-size="18" fill="#111111">library or infirmary, as assigned.</text>
+<circle cx="48" cy="390" r="16" fill="#33363b"/>
+<text x="48" y="397" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">5</text>
+<text x="78" y="398" font-family="Arial" font-size="18" fill="#111111">Yard time 13:00 to 17:00. You will be searched on the way</text>
+<text x="78" y="421" font-family="Arial" font-size="18" fill="#111111">out. You will be searched on the way back.</text>
+<circle cx="48" cy="452" r="16" fill="#33363b"/>
+<text x="48" y="459" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">6</text>
+<text x="78" y="460" font-family="Arial" font-size="18" fill="#111111">Three warnings mean a write-up. A write-up means solitary.</text>
+<text x="78" y="483" font-family="Arial" font-size="18" fill="#111111">Solitary means a lot of thinking.</text>
+<circle cx="48" cy="514" r="16" fill="#33363b"/>
+<text x="48" y="521" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">7</text>
+<text x="78" y="522" font-family="Arial" font-size="18" fill="#111111">No fighting. Anyone who strikes an officer will meet several</text>
+<text x="78" y="545" font-family="Arial" font-size="18" fill="#111111">more of them, very quickly.</text>
+<circle cx="48" cy="576" r="16" fill="#33363b"/>
+<text x="48" y="583" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">8</text>
+<text x="78" y="584" font-family="Arial" font-size="18" fill="#111111">Soup is food. Soup is not money. Officers know the</text>
+<text x="78" y="607" font-family="Arial" font-size="18" fill="#111111">exchange rate anyway.</text>
+<circle cx="48" cy="638" r="16" fill="#33363b"/>
+<text x="48" y="645" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">9</text>
+<text x="78" y="646" font-family="Arial" font-size="18" fill="#111111">Crews, clubs and gangs are not recognised. That includes</text>
+<text x="78" y="669" font-family="Arial" font-size="18" fill="#111111">the Kettle Club, which is not a book club.</text>
+<circle cx="48" cy="700" r="16" fill="#33363b"/>
+<text x="48" y="707" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">10</text>
+<text x="78" y="708" font-family="Arial" font-size="18" fill="#111111">The laundry van is not transport. Inmates found inside sheets</text>
+<text x="78" y="731" font-family="Arial" font-size="18" fill="#111111">will be folded.</text>
+<circle cx="48" cy="762" r="16" fill="#33363b"/>
+<text x="48" y="769" font-family="'Arial Black', Arial" font-size="18" fill="#ffffff" text-anchor="middle">11</text>
+<text x="78" y="770" font-family="Arial" font-size="18" fill="#111111">Gates stay shut. If you find a gate open, stand still and tell an</text>
+<text x="78" y="793" font-family="Arial" font-size="18" fill="#111111">officer. That is the whole rule.</text>
+<rect x="30" y="830" width="540" height="2" fill="#33363b"/>
+<text x="300" y="860" font-family="Arial" font-size="14.6" fill="#33363b" text-anchor="middle" font-style="italic">By order of the Warden. Ignorance of these rules is not a defence, but it is common.</text>
+</svg>

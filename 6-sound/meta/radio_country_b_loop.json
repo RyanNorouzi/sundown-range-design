@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, country / highway station: night driving, the desert, Fort Redmesa",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "40 bars of 3/4 in A minor: tremolo-guitar theme (16), harmonica theme (16), low duet ending on E7 back to Am (8)",
+ "station": "country",
+ "style": "western waltz in 3/4: tremolo guitar, nylon strum, brushes, harmonica, steel swells",
+ "key": "A minor",
+ "loop": {
+  "bars": 40,
+  "beats_per_bar": 3,
+  "bpm": 96.0,
+  "bar_length_s": 1.875,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 40 bars",
+  "start_sample": 0,
+  "end_sample": 3307500,
+  "start_s": 0.0,
+  "end_s": 75.0
+ },
+ "id": "radio_country_b_loop",
+ "file": "music/radio_country_b_loop.wav",
+ "is_loop": true
+}

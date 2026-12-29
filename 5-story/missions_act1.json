@@ -1,0 +1,278 @@
+{
+  "act": 1,
+  "act_title": "Honest Work",
+  "act_summary": "The player wakes in a penthouse they can't remember renting, with a friend who won't say how. Three honest jobs, and the first parcels that aren't honest at all.",
+  "missions": [
+    {
+      "id": "m01_morning_after",
+      "title": "The Morning After",
+      "giver": "mason",
+      "type": "tutorial",
+      "summary": "Wake in the Halcyon Tower penthouse, take a lift to the street, drive Mason to Shed 4.",
+      "places": ["Halcyon Tower penthouse", "Halcyon Tower lobby", "Shed 4, Ashford Port"],
+      "steps": [
+        "Get out of bed in the penthouse.",
+        "Take a lift down to the lobby.",
+        "Get in the car at the kerb; Mason sits beside you.",
+        "Drive north through Ashford City to Shed 4 on the docks."
+      ],
+      "fail": ["Mason dies.", "The car is wrecked before Shed 4."],
+      "pay": { "cash": 100, "note": "Mason's 'float'. He asks for it back later." },
+      "wanted_stars": 0,
+      "uses": ["tower bed and lifts", "car at CAR_SPOT", "Mason as passenger", "DEPOT marker"],
+      "new_glue": "A mission trigger at bed wake-up and an arrival check at DEPOT.",
+      "lines": [
+        { "who": "mason", "text": "You're awake. Good. The car's downstairs. So is a parking ticket. Anyway." },
+        { "who": "player", "text": "Whose flat is this?" },
+        { "who": "mason", "text": "Ours. Sort of. Let's talk about it never." },
+        { "who": "mason", "text": "The wardrobe's good. Change your shirt and the police forget your face. I've tested it." },
+        { "who": "mason", "text": "Shed 4. Gus is hiring drivers. You can drive. Mostly." },
+        { "who": "mason", "text": "That was a red light. It was very red. Eight out of ten red." },
+        { "who": "mason", "text": "Here. A hundred. It's a loan. It's a gift. It's a loan." }
+      ]
+    },
+    {
+      "id": "m02_rule_two",
+      "title": "Rule Two",
+      "giver": "gus_marrow",
+      "type": "courier",
+      "summary": "A first Ashford Parcel shift: load at Shed 4 and deliver to four doors on time.",
+      "places": ["Shed 4, Ashford Port", "four street addresses in Ashford City"],
+      "steps": [
+        "Start a COURIER shift on the phone [M].",
+        "Load at Shed 4 with the car.",
+        "Deliver to the four doors on the marker, on time."
+      ],
+      "fail": ["The shift ends (phone, death, or police).", "Fewer than three of four drops on time."],
+      "pay": { "cash": 350, "note": "Plus the normal courier pay; less for a dented car." },
+      "wanted_stars": 0,
+      "uses": ["courier shift in src/road/jobs", "on-time and dent pay rules"],
+      "new_glue": "Count on-time drops in the current shift.",
+      "lines": [
+        { "who": "gus_marrow", "text": "Four doors, driver. Rule two: the door is where the parcel goes, not near it." },
+        { "who": "gus_marrow", "text": "Rule one is 'show up'. You did. Don't make it your best work." },
+        { "who": "gus_marrow", "text": "That box weighs two kilos and is worth more than your car. Don't shake it." },
+        { "who": "gus_marrow", "text": "You were nine minutes late. The customer aged. I aged." },
+        { "who": "gus_marrow", "text": "On time and undented. Don't let it go to your head. It's a small head." },
+        { "who": "gus_marrow", "text": "Three late out of four. That's not a shift, driver. That's a hobby." }
+      ]
+    },
+    {
+      "id": "m03_fragile_allegedly",
+      "title": "Fragile, Allegedly",
+      "giver": "gus_marrow",
+      "type": "courier",
+      "summary": "One unmarked parcel, triple pay, to the Meridian Tower lobby. A grey saloon follows you the whole way.",
+      "places": ["Shed 4, Ashford Port", "Meridian Tower lobby, Meridian Plaza"],
+      "steps": [
+        "Collect the unmarked parcel at Shed 4.",
+        "Drive to Meridian Tower without denting the car more than lightly.",
+        "Walk it into the lobby and hand it to the man at the lifts.",
+        "Notice the grey saloon that was behind you all the way. Do nothing about it."
+      ],
+      "fail": ["Car damage over the light-dent threshold.", "Over 4 minutes.", "Any wanted star."],
+      "pay": { "cash": 900, "note": "Cash in an envelope with a bank's watermark: Ashford Savings & Trust." },
+      "wanted_stars": 0,
+      "uses": ["courier load at DEPOT", "car damage state", "city traffic (a civcar told to follow)", "Meridian Tower lobby"],
+      "new_glue": "A civilian car that keeps 30 m behind; a handover prompt in the lobby.",
+      "lines": [
+        { "who": "gus_marrow", "text": "No sender. No return address. Triple pay. Rule nine: we don't ask." },
+        { "who": "gus_marrow", "text": "If it ticks, it's a clock. We deliver clocks. Go." },
+        { "who": "mason", "text": "Grey car behind us since the docks. Could be nothing. It's not nothing." },
+        { "who": "mason", "text": "Don't speed up. People who speed up look like people with parcels." },
+        { "who": "npc_courier_contact", "text": "You're early. Nobody's ever early. I'll have to report that." },
+        { "who": "gus_marrow", "text": "The client says thank you. He said it like a man counting." }
+      ]
+    },
+    {
+      "id": "m04_night_owl",
+      "title": "Night Owl",
+      "giver": "rollo_pike",
+      "type": "taxi",
+      "summary": "A Copper Cab night shift: three fares after dark, all of them tipped.",
+      "places": ["Ashford City streets after dark"],
+      "steps": [
+        "Start a TAXI shift on the phone after 20:00.",
+        "Pick up three passengers at the kerb (stop within 13 m).",
+        "Drive smoothly enough that each one tips."
+      ],
+      "fail": ["A passenger walks out after a wreck.", "Shift ends before three tipped fares.", "Dawn."],
+      "pay": { "cash": 300, "note": "Bonus on top of fares and tips." },
+      "wanted_stars": 0,
+      "uses": ["taxi shift and tips", "time of day (sky.night)"],
+      "new_glue": "Count tipped fares while sky.night is on.",
+      "lines": [
+        { "who": "rollo_pike", "text": "Sunshine! Welcome to nights. Nights are days with worse decisions." },
+        { "who": "rollo_pike", "text": "Fare on Mesa St, nice lady, hates speed bumps. Who doesn't. Copy, copy." },
+        { "who": "rollo_pike", "text": "Tip of the night: smooth hands, big tips. Rough hands, walking home." },
+        { "who": "rollo_pike", "text": "Traffic on the Boulevard is moving like a funeral that lost the address." },
+        { "who": "rollo_pike", "text": "Three tips! I'm putting you on the board. We don't have a board. I'll buy one." },
+        { "who": "rollo_pike", "text": "They walked, Sunshine. On foot. At night. That's a review." }
+      ]
+    },
+    {
+      "id": "m05_grey_suit",
+      "title": "The Man in the Grey Suit",
+      "giver": "rollo_pike",
+      "type": "taxi",
+      "summary": "A special fare: a polite banker from Ashford Savings & Trust to the Velvet Mirage on the highway. Quill introduces himself.",
+      "places": ["Ashford Savings & Trust steps", "the highway", "Velvet Mirage car park"],
+      "steps": [
+        "Pick up the passenger outside Ashford Savings & Trust.",
+        "Drive out of the city onto the highway without a scratch.",
+        "Drop him at the Velvet Mirage.",
+        "He gives you a card instead of a tip, then a tip as well."
+      ],
+      "fail": ["Any car damage.", "The passenger walks out.", "Any wanted star."],
+      "pay": { "cash": 1200, "note": "Fare plus a tip folded inside Quill's card." },
+      "wanted_stars": 0,
+      "uses": ["taxi passenger who walks over and sits beside you", "bank exterior", "Velvet Mirage"],
+      "new_glue": "A named passenger with a fixed destination outside the city.",
+      "lines": [
+        { "who": "rollo_pike", "text": "VIP at the bank, Sunshine. He asked for you by name. I didn't give it. Mostly." },
+        { "who": "teodor_quill", "text": "Good evening. The Mirage, please. At a speed that respects the upholstery." },
+        { "who": "teodor_quill", "text": "You're new. New is good. New has no history to subpoena." },
+        { "who": "teodor_quill", "text": "I manage other people's money. It's like driving other people's cars." },
+        { "who": "teodor_quill", "text": "My card. If you ever want work that pays in more than coins, call." },
+        { "who": "teodor_quill", "text": "A scratch. How disappointing. I'll walk. I enjoy the desert at night." },
+        { "who": "mason", "text": "I didn't like him. He smelled like a vault. That's not a compliment." }
+      ]
+    },
+    {
+      "id": "m06_alongside",
+      "title": "Alongside",
+      "giver": "delphine_vasko",
+      "type": "harbour",
+      "summary": "A Bay Supply Co. shift: take a boat from the marina and come alongside three vessels in the bay.",
+      "places": ["The Marina", "Ashford bay", "the moored trawlers and the freighter at the quay"],
+      "steps": [
+        "Sign on as HARBOUR RUNNER at the marina.",
+        "Take any boat.",
+        "Stop alongside each vessel named on the phone, three times.",
+        "Return the boat to the marina."
+      ],
+      "fail": ["The boat is lost or sunk.", "The shift ends.", "Mason falls in and you leave without him."],
+      "pay": { "cash": 400, "note": "Plus harbour runner pay." },
+      "wanted_stars": 0,
+      "uses": ["harbour runner shift", "Fleet boats", "boat controls"],
+      "new_glue": "Check the boat is back at MARINA.",
+      "lines": [
+        { "who": "delphine_vasko", "text": "Take any boat with fuel in it. Bring it back with some. Steady." },
+        { "who": "delphine_vasko", "text": "Come alongside. Alongside means beside, not inside." },
+        { "who": "mason", "text": "I'm fine. The sea is fine. Everything is moving and that's fine." },
+        { "who": "delphine_vasko", "text": "That trawler's skipper owes me a crate of lemons. Don't mention it." },
+        { "who": "delphine_vasko", "text": "You came back dry. That's a promotion where I'm from." },
+        { "who": "delphine_vasko", "text": "You lost a boat. Boats aren't lost. They're just somewhere wet." }
+      ]
+    },
+    {
+      "id": "m07_fog_by_0400",
+      "title": "Fog by 0400",
+      "giver": "delphine_vasko",
+      "type": "harbour",
+      "summary": "At night, take a speedboat past the rock moles to the trawler on its round, collect a crate, and come back without passing near the harbour launch.",
+      "places": ["The Marina", "the rock moles", "open bay north of the port"],
+      "steps": [
+        "After 22:00, take a speedboat from the marina.",
+        "Leave the harbour between the two rock moles.",
+        "Catch the trawler sailing its round and stop alongside.",
+        "Step onto its deck and take the crate.",
+        "Return to the marina; keep 60 m from the launch on its round."
+      ],
+      "fail": ["The launch comes within 60 m with the crate aboard.", "The boat sinks.", "Daylight (06:00)."],
+      "pay": { "cash": 1500, "note": "Delphine 'doesn't know' what was in the crate." },
+      "wanted_stars": 0,
+      "uses": ["speedboats at the marina", "trawler round in FLEET", "walking on decks", "launch round in FLEET"],
+      "new_glue": "A crate pick-up on the trawler deck; distance check to the launch.",
+      "lines": [
+        { "who": "delphine_vasko", "text": "Wind from the west, fog by 0400, a bad mood by 0500. Mine." },
+        { "who": "delphine_vasko", "text": "The trawler won't stop for you. You stop for it. That's the sea." },
+        { "who": "delphine_vasko", "text": "The launch on its round is the harbour's eyes. Give it a wide berth." },
+        { "who": "mason", "text": "Is the crate supposed to be humming? Don't answer. Drive the boat." },
+        { "who": "delphine_vasko", "text": "Crate's in. Log says you were fishing. Caught nothing. Very sad." },
+        { "who": "delphine_vasko", "text": "The launch saw you. Dump the crate. The sea keeps secrets better than you." }
+      ]
+    },
+    {
+      "id": "m08_crane_watch",
+      "title": "Crane Watch",
+      "giver": "delphine_vasko",
+      "type": "follow",
+      "summary": "Wait on the quay until a crane sets a Corvane container on a lorry, then follow the lorry through town without being noticed.",
+      "places": ["Ashford Port quay and cranes", "the lorry round through Ashford City"],
+      "steps": [
+        "Wait near the quay until a crane lifts a Corvane box from the freighter.",
+        "Watch it set the box on a waiting lorry.",
+        "Follow the lorry on its round. Keep between 20 and 120 m.",
+        "Note where it stops. Text the place to Delphine on the phone map."
+      ],
+      "fail": ["Closer than 20 m for 5 s (the driver notices).", "Further than 120 m for 10 s.", "Any star."],
+      "pay": { "cash": 800, "note": "Delphine pays from a different ledger than usual." },
+      "wanted_stars": 0,
+      "uses": ["cranes loading lorries (port.js, trucks.js)", "the two lorry rounds", "map marker"],
+      "new_glue": "Watch for a Corvane box on a lorry; follow-distance checks; mark the stop.",
+      "lines": [
+        { "who": "delphine_vasko", "text": "Corvane boxes don't usually go to town. They go to warehouses. Watch one." },
+        { "who": "delphine_vasko", "text": "Cranes are slow. Slow is honest. It's the lorries that lie." },
+        { "who": "mason", "text": "We're following a lorry. On purpose. I want that written down." },
+        { "who": "mason", "text": "Too close. He's checking his mirror. I'd check my mirror." },
+        { "who": "delphine_vasko", "text": "That stop isn't on the manifest. Neither are you. Good work." },
+        { "who": "delphine_vasko", "text": "He saw you. Now Corvane knows somebody's curious. That's bad weather." }
+      ]
+    },
+    {
+      "id": "m09_rail_fare",
+      "title": "Ten-Dollar Fare",
+      "giver": "wren_calloway",
+      "type": "train",
+      "summary": "A reporter asks to meet on the Desert Sun Railway shuttle. Board at Ashford Central, ride to the Sundown Airport stop, listen.",
+      "places": ["Ashford Central (elevated)", "the shuttle", "Sundown Airport station"],
+      "steps": [
+        "Climb the stairs to the Ashford Central platform.",
+        "Board the eastbound shuttle ($10 fare).",
+        "Sit through the ride while Wren talks.",
+        "Get off at Sundown Airport station."
+      ],
+      "fail": ["Missing the train twice.", "Getting off before Sundown Airport.", "Any star (she won't talk)."],
+      "pay": { "cash": 250, "note": "A 'source fee' from Wren's own pocket. She'd like a receipt." },
+      "wanted_stars": 0,
+      "uses": ["Ashford Central stairs", "boarding [Q] and $10 fare", "seated views and fast-forward", "get off [Q]"],
+      "new_glue": "Wren's lines shown during the ride; a check of the station you get off at.",
+      "lines": [
+        { "who": "wren_calloway", "text": "Sit. Don't look at me. Look at the desert. It's very interesting." },
+        { "who": "wren_calloway", "text": "That parcel you took to Meridian Tower? It went straight into a bank car." },
+        { "who": "wren_calloway", "text": "Three questions. One: did you. Two: why. Three: can I come next time?" },
+        { "who": "mason", "text": "I'll take the window seat. Somebody has to watch the window." },
+        { "who": "wren_calloway", "text": "Teodor Quill. Remember it. Then forget I said it. Then remember it." },
+        { "who": "wren_calloway", "text": "This is my stop. Well, your stop. I'm going round again. Cheaper than an office." }
+      ]
+    },
+    {
+      "id": "m10_bad_directions",
+      "title": "Bad Directions",
+      "giver": "rollo_pike",
+      "type": "taxi",
+      "summary": "A fare wants Salt Creek station, fast. Halfway there, a patrol car lights up. He was the reason. Lose one star and drop him.",
+      "places": ["Ashford City", "the highway west", "Salt Creek station"],
+      "steps": [
+        "Pick up the fare on Canyon St.",
+        "Head west on the highway towards Salt Creek.",
+        "A patrol car gives you one star. Lose it without crashing out the passenger.",
+        "Drop him at Salt Creek station's gravel drive."
+      ],
+      "fail": ["Arrested.", "The passenger walks out.", "Reaching two stars."],
+      "pay": { "cash": 1000, "note": "He pays in exact change. A lot of exact change." },
+      "wanted_stars": 1,
+      "uses": ["taxi passenger", "police 1 star (patrol car tries to arrest)", "Salt Creek station drive and sign"],
+      "new_glue": "Set one star on a timer during the ride; destination outside the city.",
+      "lines": [
+        { "who": "rollo_pike", "text": "Out-of-town fare, Sunshine. Salt Creek. He says he's in a hurry. Everyone is." },
+        { "who": "npc_fare_tobias", "text": "Salt Creek station. Don't stop. Not for lights. Not for anything." },
+        { "who": "npc_fare_tobias", "text": "That police car? Coincidence. I'm a coincidence magnet." },
+        { "who": "opal_reyes", "text": "Unit four, Copper Cab heading west. Passenger looks familiar. Pull them." },
+        { "who": "npc_fare_tobias", "text": "Nice driving. Here. Coins. I've been saving them for a getaway." },
+        { "who": "rollo_pike", "text": "I hear sirens on your side, Sunshine. I'm sure that's unrelated." }
+      ]
+    }
+  ]
+}

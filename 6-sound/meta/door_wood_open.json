@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "apartment, bar and office doors: opening",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "handle turns, latch clicks, the wooden leaf creaks on a dry hinge",
+ "id": "door_wood_open",
+ "file": "sfx/door_wood_open.wav",
+ "is_loop": false
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "Fort Redmesa and prison: steel cell or security door slamming, bolt thrown",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "steel leaf, ringing plate modes, sliding bolt, long concrete-corridor reverb",
+ "id": "door_metal_slam",
+ "file": "sfx/door_metal_slam.wav",
+ "is_loop": false
+}

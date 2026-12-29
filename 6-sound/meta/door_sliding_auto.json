@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "Sundown Regional Airport terminal, shops and hotel lobbies: automatic sliding glass door opening",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "motor whine rising and falling, belt rumble, roller ticks, soft end stop; play reversed or again for closing",
+ "id": "door_sliding_auto",
+ "file": "sfx/door_sliding_auto.wav",
+ "is_loop": false
+}

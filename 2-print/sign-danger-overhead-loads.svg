@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+<rect x="0" y="0" width="600" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="600" height="450" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="0" y="0" width="600" height="110" fill="#111111"/>
+<ellipse cx="300" cy="55" rx="228" ry="40" fill="#c8102e"/>
+<ellipse cx="300" cy="55" rx="228" ry="40" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="300" y="77" font-family="'Arial Black', Arial" font-size="60" fill="#ffffff" text-anchor="middle">DANGER</text>
+<rect x="30" y="130" width="180" height="180" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<polyline points="120,140 120,166" stroke="#111111" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<polyline points="120,168 123.8,168.8 127.1,170.9 129.2,174.2 130,178 129.2,181.8 127.1,185.1 123.8,187.2 120,188 116.2,187.2 112.9,185.1 110.8,181.8 110,178" stroke="#111111" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<rect x="70" y="190" width="100" height="48" fill="#111111"/>
+<rect x="78" y="194" width="4" height="40" fill="#ffffff"/>
+<rect x="93" y="194" width="4" height="40" fill="#ffffff"/>
+<rect x="108" y="194" width="4" height="40" fill="#ffffff"/>
+<rect x="123" y="194" width="4" height="40" fill="#ffffff"/>
+<rect x="138" y="194" width="4" height="40" fill="#ffffff"/>
+<rect x="153" y="194" width="4" height="40" fill="#ffffff"/>
+<circle cx="120" cy="252.5" r="5.5" fill="#111111"/>
+<polygon points="112.3,260.2 127.7,260.2 129.9,280 125.5,280 125,302 120.5,302 120,283.3 119.5,302 115,302 114.5,280 110.1,280" fill="#111111"/>
+<polygon points="96,250 144,250 120,258" fill="#c8102e"/>
+<text x="230" y="170" font-family="'Arial Black', Arial" font-size="44" fill="#111111">OVERHEAD</text>
+<text x="230" y="219.3" font-family="'Arial Black', Arial" font-size="44" fill="#111111">LOADS</text>
+<text x="230" y="274.6" font-family="Arial" font-size="18" fill="#111111">Do not stand or walk under suspended</text>
+<text x="230" y="298" font-family="Arial" font-size="18" fill="#111111">containers. The crane driver cannot see</text>
+<text x="230" y="321.4" font-family="Arial" font-size="18" fill="#111111">you, and has stopped trying.</text>
+<rect x="0" y="380" width="600" height="70" fill="#2c6480"/>
+<circle cx="50" cy="415" r="26" fill="#2c6480" stroke="#ffffff" stroke-width="1.6"/>
+<polygon points="50,398.9 60,420.6 55.8,420.6 53.5,415.8 46.5,415.8 44.2,420.6 40,420.6" fill="#ffffff"/>
+<polygon points="50,408.2 52.1,413.1 47.9,413.1" fill="#2c6480"/>
+<polyline points="29.8,423.4 31.5,423.9 33.2,424.2 34.9,424.3 36.6,424.2 38.2,423.9 39.9,423.4 41.6,422.9 43.3,422.5 45,422.4 46.6,422.5 48.3,422.9 50,423.4 51.7,423.9 53.4,424.2 55,424.3 56.7,424.2 58.4,423.9 60.1,423.4 61.8,422.9 63.4,422.5 65.1,422.4 66.8,422.5 68.5,422.9 70.2,423.4" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+<polyline points="33.9,427.6 35.2,428.1 36.6,428.4 37.9,428.5 39.3,428.4 40.6,428.1 41.9,427.6 43.3,427.1 44.6,426.7 46,426.6 47.3,426.7 48.7,427.1 50,427.6 51.3,428.1 52.7,428.4 54,428.5 55.4,428.4 56.7,428.1 58.1,427.6 59.4,427.1 60.7,426.7 62.1,426.6 63.4,426.7 64.8,427.1 66.1,427.6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+<text x="92" y="424" font-family="Arial" font-size="17.8" fill="#ffffff" font-weight="bold">ASHFORD PORT AUTHORITY  ·  CONTAINER TERMINAL</text>
+<circle cx="14" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="14" r="2" fill="#555"/>
+<circle cx="586" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="586" cy="14" r="2" fill="#555"/>
+<circle cx="14" cy="436" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="436" r="2" fill="#555"/>
+<circle cx="586" cy="436" r="4" fill="#9aa0a6"/>
+<circle cx="586" cy="436" r="2" fill="#555"/>
+</svg>

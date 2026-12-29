@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="400" fill="#0f3b2e"/>
+<rect x="0" y="0" width="1200" height="10" fill="#d8c27a"/>
+<rect x="0" y="390" width="1200" height="10" fill="#d8c27a"/>
+<polygon points="819.5,117.5 1000,41.5 1180.5,117.5" fill="#d8c27a"/>
+<rect x="829" y="122.2" width="342" height="17.1" fill="#d8c27a"/>
+<rect x="851.8" y="146" width="30.4" height="180.5" fill="#d8c27a"/>
+<rect x="857.5" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="865.1" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="872.7" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="918.3" y="146" width="30.4" height="180.5" fill="#d8c27a"/>
+<rect x="924" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="931.6" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="939.2" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="984.8" y="146" width="30.4" height="180.5" fill="#d8c27a"/>
+<rect x="990.5" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="998.1" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1005.7" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1051.3" y="146" width="30.4" height="180.5" fill="#d8c27a"/>
+<rect x="1057" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1064.6" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1072.2" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1117.8" y="146" width="30.4" height="180.5" fill="#d8c27a"/>
+<rect x="1123.5" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1131.1" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="1138.7" y="153.6" width="2.8" height="163.4" fill="#0f3b2e" opacity="0.5"/>
+<rect x="810" y="326.5" width="380" height="19" fill="#d8c27a"/>
+<circle cx="1000" cy="96.6" r="13.3" fill="#0f3b2e"/>
+<text x="50" y="70" font-family="Georgia" font-size="28" fill="#d8c27a" font-weight="bold" letter-spacing="4">ASHFORD SAVINGS &amp; TRUST</text>
+<rect x="50" y="86" width="520" height="2" fill="#d8c27a"/>
+<text x="50" y="180" font-family="Georgia" font-size="82" fill="#ffffff" font-weight="bold">YOUR MONEY.</text>
+<text x="50" y="270" font-family="Georgia" font-size="82" fill="#ffffff" font-weight="bold">RIGHT WHERE</text>
+<text x="50" y="345" font-family="Georgia" font-size="64" fill="#d8c27a" font-weight="bold">YOU LEFT IT.</text>
+<text x="1180" y="380" font-family="Arial" font-size="11" fill="#a6b8a8" text-anchor="end">Vault inspected weekly. Please ignore the drill marks.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#ffffff" stroke-width="0.6" opacity="0.06"/>
+</svg>

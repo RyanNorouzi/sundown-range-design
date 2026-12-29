@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450">
+<rect x="0" y="0" width="900" height="450" fill="#c8102e"/>
+<rect x="18" y="18" width="864" height="414" fill="none" stroke="#ffffff" stroke-width="6"/>
+<circle cx="140" cy="225" r="70" fill="#ffffff"/>
+<circle cx="140" cy="225" r="48" fill="#c8102e"/>
+<circle cx="140" cy="225" r="14" fill="#ffffff"/>
+<polygon points="220,167 290,161 290,173 220,175" fill="#ffffff"/>
+<polygon points="220,197 310,193 310,205 220,205" fill="#ffffff"/>
+<polygon points="220,227 330,225 330,237 220,235" fill="#ffffff"/>
+<polygon points="220,257 310,257 310,269 220,265" fill="#ffffff"/>
+<polygon points="220,287 290,289 290,301 220,295" fill="#ffffff"/>
+<text x="600" y="170" font-family="'Arial Black', Arial" font-size="70" fill="#ffffff" text-anchor="middle">DANGER</text>
+<text x="600" y="260" font-family="'Arial Black', Arial" font-size="81.9" fill="#ffffff" text-anchor="middle">JET BLAST</text>
+<text x="600" y="322" font-family="'Arial Black', Arial" font-size="40" fill="#ffffff" text-anchor="middle">ENGINES RUNNING</text>
+<text x="600" y="362" font-family="Arial" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">Keep behind the yellow line. Hold on to your hat,</text>
+<text x="600" y="386" font-family="Arial" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">your luggage and your trolley, in that order.</text>
+<text x="60" y="420" font-family="Arial" font-size="13" fill="#ffffff" font-weight="bold" letter-spacing="2">SUNDOWN REGIONAL AIRPORT  ·  AIRSIDE</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+ "kind": "ambience",
+ "where_used": "Sundown Regional Airport terminal: before an announcement",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "four rising vibraphone-like notes A4 D5 F#5 A5 through a ceiling speaker, large hall reverb",
+ "id": "tannoy_chime_airport",
+ "file": "ambience/tannoy_chime_airport.wav",
+ "is_loop": false
+}

@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, synth / night-drive station: Ashford City at night, the coast road",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "32 bars in A minor: intro (4), verse (8), chorus with strings (8), tom-fill bridge (4), last chorus ending on E back to Am (8)",
+ "station": "synth",
+ "style": "night-drive synthwave: gated snare, octave saw bass, 16th arpeggio, lush pads, saw lead",
+ "key": "A minor",
+ "loop": {
+  "bars": 32,
+  "beats_per_bar": 4,
+  "bpm": 100.0,
+  "bar_length_s": 2.4,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 32 bars",
+  "start_sample": 0,
+  "end_sample": 3386880,
+  "start_s": 0.0,
+  "end_s": 76.8
+ },
+ "id": "radio_synth_a_loop",
+ "file": "music/radio_synth_a_loop.wav",
+ "is_loop": true
+}

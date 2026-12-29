@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "Ashford Port, warehouses, Bay Supply Co. yard: large wooden crate smashed (shot, rammed)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "low impact, splitting planks, boards clattering down with bounces, a nail tick or two",
+ "id": "crate_break_large",
+ "file": "sfx/crate_break_large.wav",
+ "is_loop": false
+}

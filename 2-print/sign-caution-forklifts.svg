@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+<rect x="0" y="0" width="600" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="600" height="450" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="0" y="0" width="600" height="110" fill="#f7c600"/>
+<polygon points="40,88 80,22 120,88" fill="#111111"/>
+<polygon points="54,80 80,36 106,80" fill="#f7c600"/>
+<rect x="77" y="48" width="6" height="18" fill="#111111"/>
+<rect x="77" y="70" width="6" height="6" fill="#111111"/>
+<text x="340" y="80" font-family="'Arial Black', Arial" font-size="66" fill="#111111" text-anchor="middle">CAUTION</text>
+<rect x="30" y="130" width="180" height="180" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<polygon points="120,145 200,295 40,295" fill="#f7c600" stroke="#111111" stroke-width="8" stroke-linejoin="round"/>
+<rect x="70" y="249.2" width="49.2" height="21.3" fill="#111111"/>
+<polygon points="78.2,249.2 83.1,221.3 107.7,221.3 107.7,249.2" fill="none" stroke="#111111" stroke-width="4.1" stroke-linejoin="round"/>
+<rect x="120.8" y="208.2" width="4.9" height="73.8" fill="#111111"/>
+<rect x="125.8" y="275.4" width="29.5" height="4.9" fill="#111111"/>
+<circle cx="81.5" cy="275.4" r="8.2" fill="#111111"/>
+<circle cx="111" cy="275.4" r="8.2" fill="#111111"/>
+<text x="230" y="170" font-family="'Arial Black', Arial" font-size="38" fill="#111111">FORKLIFT</text>
+<text x="230" y="212.6" font-family="'Arial Black', Arial" font-size="38" fill="#111111">TRUCKS</text>
+<text x="230" y="255.1" font-family="'Arial Black', Arial" font-size="38" fill="#111111">OPERATING</text>
+<text x="230" y="303.7" font-family="Arial" font-size="18" fill="#111111">Pedestrians use the marked walkways.</text>
+<text x="230" y="327.1" font-family="Arial" font-size="18" fill="#111111">Forklifts give way to nobody, and do not</text>
+<text x="230" y="350.5" font-family="Arial" font-size="18" fill="#111111">brake for optimism.</text>
+<rect x="0" y="380" width="600" height="70" fill="#111111"/>
+<polygon points="-80,450 -60,450 10,380 -10,380" fill="#f7c600"/>
+<polygon points="-40,450 -20,450 50,380 30,380" fill="#f7c600"/>
+<polygon points="0,450 20,450 90,380 70,380" fill="#f7c600"/>
+<polygon points="40,450 60,450 130,380 110,380" fill="#f7c600"/>
+<polygon points="80,450 100,450 170,380 150,380" fill="#f7c600"/>
+<polygon points="120,450 140,450 210,380 190,380" fill="#f7c600"/>
+<polygon points="160,450 180,450 250,380 230,380" fill="#f7c600"/>
+<polygon points="200,450 220,450 290,380 270,380" fill="#f7c600"/>
+<polygon points="240,450 260,450 330,380 310,380" fill="#f7c600"/>
+<polygon points="280,450 300,450 370,380 350,380" fill="#f7c600"/>
+<polygon points="320,450 340,450 410,380 390,380" fill="#f7c600"/>
+<polygon points="360,450 380,450 450,380 430,380" fill="#f7c600"/>
+<polygon points="400,450 420,450 490,380 470,380" fill="#f7c600"/>
+<polygon points="440,450 460,450 530,380 510,380" fill="#f7c600"/>
+<polygon points="480,450 500,450 570,380 550,380" fill="#f7c600"/>
+<polygon points="520,450 540,450 610,380 590,380" fill="#f7c600"/>
+<polygon points="560,450 580,450 650,380 630,380" fill="#f7c600"/>
+<polygon points="600,450 620,450 690,380 670,380" fill="#f7c600"/>
+<polygon points="640,450 660,450 730,380 710,380" fill="#f7c600"/>
+<polygon points="680,450 700,450 770,380 750,380" fill="#f7c600"/>
+<polygon points="720,450 740,450 810,380 790,380" fill="#f7c600"/>
+<polygon points="760,450 780,450 850,380 830,380" fill="#f7c600"/>
+<polygon points="800,450 820,450 890,380 870,380" fill="#f7c600"/>
+<polygon points="840,450 860,450 930,380 910,380" fill="#f7c600"/>
+<circle cx="14" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="14" r="2" fill="#555"/>
+<circle cx="586" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="586" cy="14" r="2" fill="#555"/>
+<circle cx="14" cy="436" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="436" r="2" fill="#555"/>
+<circle cx="586" cy="436" r="4" fill="#9aa0a6"/>
+<circle cx="586" cy="436" r="2" fill="#555"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+<rect x="0" y="0" width="200" height="140" fill="#ffffff"/>
+<rect x="0" y="0" width="200" height="30" fill="#b8632f"/>
+<text x="100" y="20" font-family="'Arial Black', Arial" font-size="13" fill="#ffffff" text-anchor="middle">COPPER CAB  ·  FARES</text>
+<text x="12" y="44" font-family="Arial" font-size="7.2" fill="#111">Flag fare (on entry)</text>
+<text x="188" y="44" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">$3.20</text>
+<text x="76.2" y="44" font-family="Arial" font-size="7.2" fill="#111" textLength="91" lengthAdjust="spacing">......................</text>
+<text x="12" y="55" font-family="Arial" font-size="7.2" fill="#111">Each 1/5 mile</text>
+<text x="188" y="55" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">$0.55</text>
+<text x="58.5" y="55" font-family="Arial" font-size="7.2" fill="#111" textLength="108.6" lengthAdjust="spacing">...........................</text>
+<text x="12" y="66" font-family="Arial" font-size="7.2" fill="#111">Each minute waiting</text>
+<text x="188" y="66" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">$0.40</text>
+<text x="79.2" y="66" font-family="Arial" font-size="7.2" fill="#111" textLength="87.9" lengthAdjust="spacing">......................</text>
+<text x="12" y="77" font-family="Arial" font-size="7.2" fill="#111">Airport surcharge</text>
+<text x="188" y="77" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">$4.00</text>
+<text x="70.1" y="77" font-family="Arial" font-size="7.2" fill="#111" textLength="97" lengthAdjust="spacing">........................</text>
+<text x="12" y="88" font-family="Arial" font-size="7.2" fill="#111">Each extra passenger</text>
+<text x="188" y="88" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">$1.00</text>
+<text x="84.9" y="88" font-family="Arial" font-size="7.2" fill="#111" textLength="82.2" lengthAdjust="spacing">....................</text>
+<text x="12" y="99" font-family="Arial" font-size="7.2" fill="#111">Luggage</text>
+<text x="188" y="99" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">free</text>
+<text x="42.9" y="99" font-family="Arial" font-size="7.2" fill="#111" textLength="129.8" lengthAdjust="spacing">................................</text>
+<text x="12" y="110" font-family="Arial" font-size="7.2" fill="#111">Soiling the cab</text>
+<text x="188" y="110" font-family="Arial" font-size="7.2" fill="#111" text-anchor="end">$100.00</text>
+<text x="62" y="110" font-family="Arial" font-size="7.2" fill="#111" textLength="97.1" lengthAdjust="spacing">........................</text>
+<rect x="0" y="122" width="200" height="18" fill="#1a1410"/>
+<text x="100" y="130" font-family="Arial" font-size="4.8" fill="#f6e7c8" text-anchor="middle">Licence 0471  ·  Complaints: 555-0142  ·  Compliments: also 555-0142</text>
+<text x="100" y="137" font-family="Arial" font-size="4.6" fill="#d8b79a" text-anchor="middle" font-style="italic">The driver chooses the music. You choose the tip.</text>
+</svg>

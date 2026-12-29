@@ -1,0 +1,16 @@
+{
+ "kind": "ambience",
+ "where_used": "the desert highway, Fort Redmesa, the airport apron, rooftops (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "steady wind with slow gusts: roar rises in pitch with each gust, a faint whistle and sand hiss at the peaks; 40 s",
+ "id": "wind_desert_loop",
+ "file": "ambience/wind_desert_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 1764000,
+  "start_s": 0.0,
+  "end_s": 40.0
+ }
+}

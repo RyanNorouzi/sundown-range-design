@@ -1,0 +1,1639 @@
+[
+ {
+  "id": "block_painted_prison",
+  "file": "tiles/block_painted_prison_color.png",
+  "kind": "tile",
+  "where_used": "Prison cell blocks and corridors, Fort Redmesa barracks, service corridors",
+  "real_size_metres": [
+   1.6,
+   1.6
+  ],
+  "colours": [
+   "#a7b59e",
+   "#a2af99",
+   "#a4b19b",
+   "#99a590"
+  ],
+  "notes": "390x190 mm concrete blocks in running bond with flush struck joints, under thick coats of pale green institutional paint; open pores, scuffs, grime.",
+  "maps": {
+   "color": "tiles/block_painted_prison_color.png",
+   "height": "tiles/block_painted_prison_height.png",
+   "roughness": "tiles/block_painted_prison_rough.png",
+   "preview_3x3": "tiles/block_painted_prison_3x3.png",
+   "preview_lit": "tiles/block_painted_prison_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.07,
+    1.02
+   ],
+   "height": [
+    1.05,
+    1.05
+   ],
+   "rough": [
+    1.17,
+    1.07
+   ]
+  },
+  "bytes": {
+   "color": 1368057,
+   "height": 644612,
+   "rough": 301532
+  }
+ },
+ {
+  "id": "brick_common_whitewashed",
+  "file": "tiles/brick_common_whitewashed_color.png",
+  "kind": "tile",
+  "where_used": "Seaside cafes, beach hut backs, bar courtyards, motel walls",
+  "real_size_metres": [
+   1.8,
+   1.8
+  ],
+  "colours": [
+   "#ccc4b6",
+   "#d5cdbf",
+   "#e2dacc",
+   "#bbae9f"
+  ],
+  "notes": "Common (American) bond with a header course every sixth course, painted off-white and peeling in a few patches to show the red brick underneath, dirty run-off streaks. (colour map low 2 bits dropped to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/brick_common_whitewashed_color.png",
+   "height": "tiles/brick_common_whitewashed_height.png",
+   "roughness": "tiles/brick_common_whitewashed_rough.png",
+   "preview_3x3": "tiles/brick_common_whitewashed_3x3.png",
+   "preview_lit": "tiles/brick_common_whitewashed_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.35,
+    0.97
+   ],
+   "height": [
+    0.98,
+    0.98
+   ],
+   "rough": [
+    1.36,
+    1.4
+   ]
+  },
+  "bytes": {
+   "color": 1353331,
+   "height": 760142,
+   "rough": 169649
+  }
+ },
+ {
+  "id": "brick_english_engineering",
+  "file": "tiles/brick_english_engineering_color.png",
+  "kind": "tile",
+  "where_used": "Container port warehouses, rail sheds, Fort Redmesa outbuildings, prison outer wall",
+  "real_size_metres": [
+   1.8,
+   1.8
+  ],
+  "colours": [
+   "#5d3b31",
+   "#432620",
+   "#5a2e25",
+   "#5f483f"
+  ],
+  "notes": "English bond (alternate stretcher and header courses), dark engineering bricks with clinker blacks, sooty industrial grime, grey cement mortar. (colour map low 2 bits dropped to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/brick_english_engineering_color.png",
+   "height": "tiles/brick_english_engineering_height.png",
+   "roughness": "tiles/brick_english_engineering_rough.png",
+   "preview_3x3": "tiles/brick_english_engineering_3x3.png",
+   "preview_lit": "tiles/brick_english_engineering_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.92,
+    1.02
+   ],
+   "height": [
+    0.94,
+    1.01
+   ],
+   "rough": [
+    1.39,
+    2.04
+   ]
+  },
+  "bytes": {
+   "color": 1393569,
+   "height": 763169,
+   "rough": 463235
+  }
+ },
+ {
+  "id": "brick_flemish_buff",
+  "file": "tiles/brick_flemish_buff_color.png",
+  "kind": "tile",
+  "where_used": "Old seafront buildings, the Ashford Herald building, harbour master's house",
+  "real_size_metres": [
+   1.35,
+   1.35
+  ],
+  "colours": [
+   "#a28260",
+   "#96724f",
+   "#b59671",
+   "#7e5433"
+  ],
+  "notes": "Flemish bond: stretcher + header in every course, buff/yellow stock bricks with darker burnt headers (a classic decorative look), lime mortar. 4 pairs x 18 courses per tile. (colour map saved as 256-colour palette PNG to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/brick_flemish_buff_color.png",
+   "height": "tiles/brick_flemish_buff_height.png",
+   "roughness": "tiles/brick_flemish_buff_rough.png",
+   "preview_3x3": "tiles/brick_flemish_buff_3x3.png",
+   "preview_lit": "tiles/brick_flemish_buff_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.98,
+    0.99
+   ],
+   "height": [
+    0.97,
+    0.98
+   ],
+   "rough": [
+    1.5,
+    1.09
+   ]
+  },
+  "bytes": {
+   "color": 849213,
+   "height": 746897,
+   "rough": 445366
+  }
+ },
+ {
+  "id": "brick_stretcher_red",
+  "file": "tiles/brick_stretcher_red_color.png",
+  "kind": "tile",
+  "where_used": "Ashford City terraces, shop backs, bar exteriors, alley walls",
+  "real_size_metres": [
+   1.8,
+   1.8
+  ],
+  "colours": [
+   "#8a5541",
+   "#874632",
+   "#8a6656",
+   "#6b3b2c"
+  ],
+  "notes": "Running (stretcher) bond, 215x65 mm red-brown bricks, 10 mm recessed grey mortar, fire-flashed ends, chipped arrises, rain grime streaks. 8 bricks x 24 courses per tile. (colour map saved as 256-colour palette PNG to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/brick_stretcher_red_color.png",
+   "height": "tiles/brick_stretcher_red_height.png",
+   "roughness": "tiles/brick_stretcher_red_rough.png",
+   "preview_3x3": "tiles/brick_stretcher_red_3x3.png",
+   "preview_lit": "tiles/brick_stretcher_red_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.96,
+    0.98
+   ],
+   "height": [
+    0.98,
+    1.01
+   ],
+   "rough": [
+    1.16,
+    0.81
+   ]
+  },
+  "bytes": {
+   "color": 910737,
+   "height": 755863,
+   "rough": 452596
+  }
+ },
+ {
+  "id": "carpet_hotel_sunburst",
+  "file": "tiles/carpet_hotel_sunburst_color.png",
+  "kind": "tile",
+  "where_used": "Hotel corridors, the casino-style back room of the Velvet Mirage, cinema, airport lounge",
+  "real_size_metres": [
+   0.9,
+   0.9
+  ],
+  "colours": [
+   "#5a1622",
+   "#877252",
+   "#5f2627",
+   "#4c141d"
+  ],
+  "notes": "Original art-deco carpet: burgundy field, gold double diamond lattice, sunburst medallions with teal centres, cream pips. Tufted edges, cut-pile fibre noise, pile shading. (colour map low 2 bits dropped to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/carpet_hotel_sunburst_color.png",
+   "height": "tiles/carpet_hotel_sunburst_height.png",
+   "roughness": "tiles/carpet_hotel_sunburst_rough.png",
+   "preview_3x3": "tiles/carpet_hotel_sunburst_3x3.png",
+   "preview_lit": "tiles/carpet_hotel_sunburst_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.94,
+    1.01
+   ],
+   "height": [
+    0.93,
+    1.03
+   ],
+   "rough": [
+    0.93,
+    1.03
+   ]
+  },
+  "bytes": {
+   "color": 1466582,
+   "height": 933287,
+   "rough": 620779
+  }
+ },
+ {
+  "id": "carpet_office_loop",
+  "file": "tiles/carpet_office_loop_color.png",
+  "kind": "tile",
+  "where_used": "Ashford Parcel depot office, police station, bank back office, airport admin, fort HQ",
+  "real_size_metres": [
+   1.0,
+   1.0
+  ],
+  "colours": [
+   "#4c5159",
+   "#4f555d",
+   "#4a5056",
+   "#484d53"
+  ],
+  "notes": "Grey heather loop-pile carpet tiles, 500 mm, laid quarter-turn so the loop rows alternate direction and every other tile reads slightly darker; blue flecks, traffic soiling, no spills (add stains as decals so they do not repeat). (colour map saved as 256-colour palette PNG to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/carpet_office_loop_color.png",
+   "height": "tiles/carpet_office_loop_height.png",
+   "roughness": "tiles/carpet_office_loop_rough.png",
+   "preview_3x3": "tiles/carpet_office_loop_3x3.png",
+   "preview_lit": "tiles/carpet_office_loop_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.74,
+    0.58
+   ],
+   "height": [
+    0.66,
+    0.65
+   ],
+   "rough": [
+    1.0,
+    0.96
+   ]
+  },
+  "bytes": {
+   "color": 1027483,
+   "height": 884494,
+   "rough": 570580
+  }
+ },
+ {
+  "id": "container_panel_blue",
+  "file": "tiles/container_panel_blue_color.png",
+  "kind": "tile",
+  "where_used": "Ashford Port stacks, freight yard, prison yard storage, smugglers' lots",
+  "real_size_metres": [
+   2.224,
+   2.224
+  ],
+  "colours": [
+   "#2e4d6f",
+   "#2e4866",
+   "#374f6a",
+   "#37475d"
+  ],
+  "notes": "Deep blue painted container side panel: trapezoid corrugations (vertical, 278 mm pitch), sun-faded paint, rectangular repaint patches, grime streaks, forklift scrapes to primer and steel, rust spots bleeding down. No line markings so any container line logo can go on top as a decal.",
+  "maps": {
+   "color": "tiles/container_panel_blue_color.png",
+   "height": "tiles/container_panel_blue_height.png",
+   "roughness": "tiles/container_panel_blue_rough.png",
+   "preview_3x3": "tiles/container_panel_blue_3x3.png",
+   "preview_lit": "tiles/container_panel_blue_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.96,
+    0.98
+   ],
+   "height": [
+    1.06,
+    0.94
+   ],
+   "rough": [
+    0.91,
+    0.87
+   ]
+  },
+  "bytes": {
+   "color": 1313059,
+   "height": 131804,
+   "rough": 329876
+  }
+ },
+ {
+  "id": "container_panel_green",
+  "file": "tiles/container_panel_green_color.png",
+  "kind": "tile",
+  "where_used": "Ashford Port stacks, freight yard, prison yard storage, smugglers' lots",
+  "real_size_metres": [
+   2.224,
+   2.224
+  ],
+  "colours": [
+   "#465a45",
+   "#405942",
+   "#40533e",
+   "#47523c"
+  ],
+  "notes": "Bottle green painted container side panel: trapezoid corrugations (vertical, 278 mm pitch), sun-faded paint, rectangular repaint patches, grime streaks, forklift scrapes to primer and steel, rust spots bleeding down. No line markings so any container line logo can go on top as a decal.",
+  "maps": {
+   "color": "tiles/container_panel_green_color.png",
+   "height": "tiles/container_panel_green_height.png",
+   "roughness": "tiles/container_panel_green_rough.png",
+   "preview_3x3": "tiles/container_panel_green_3x3.png",
+   "preview_lit": "tiles/container_panel_green_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.03,
+    1.01
+   ],
+   "height": [
+    1.09,
+    0.97
+   ],
+   "rough": [
+    1.09,
+    1.15
+   ]
+  },
+  "bytes": {
+   "color": 1234906,
+   "height": 138342,
+   "rough": 318687
+  }
+ },
+ {
+  "id": "container_panel_red",
+  "file": "tiles/container_panel_red_color.png",
+  "kind": "tile",
+  "where_used": "Ashford Port stacks, freight yard, prison yard storage, smugglers' lots",
+  "real_size_metres": [
+   2.224,
+   2.224
+  ],
+  "colours": [
+   "#863023",
+   "#81372b",
+   "#7c3023",
+   "#803225"
+  ],
+  "notes": "Oxide red painted container side panel: trapezoid corrugations (vertical, 278 mm pitch), sun-faded paint, rectangular repaint patches, grime streaks, forklift scrapes to primer and steel, rust spots bleeding down. No line markings so any container line logo can go on top as a decal.",
+  "maps": {
+   "color": "tiles/container_panel_red_color.png",
+   "height": "tiles/container_panel_red_height.png",
+   "roughness": "tiles/container_panel_red_rough.png",
+   "preview_3x3": "tiles/container_panel_red_3x3.png",
+   "preview_lit": "tiles/container_panel_red_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.97,
+    0.92
+   ],
+   "height": [
+    1.07,
+    0.94
+   ],
+   "rough": [
+    0.88,
+    0.88
+   ]
+  },
+  "bytes": {
+   "color": 1151535,
+   "height": 131632,
+   "rough": 317647
+  }
+ },
+ {
+  "id": "corrugated_galvanised",
+  "file": "tiles/corrugated_galvanised_color.png",
+  "kind": "tile",
+  "where_used": "Port sheds, desert shacks, fuel station canopies, Fort Redmesa stores, fences",
+  "real_size_metres": [
+   1.52,
+   1.52
+  ],
+  "colours": [
+   "#8d8e8c",
+   "#969896",
+   "#a2a5a3",
+   "#807d79"
+  ],
+  "notes": "Galvanised corrugated sheet, 76 mm pitch, corrugations vertical. Zinc spangle grains, white-rust blooms, dirt in troughs, one row of screw fasteners per tile with rust runs below. Height map holds the full sine profile (use as bump or displacement).",
+  "maps": {
+   "color": "tiles/corrugated_galvanised_color.png",
+   "height": "tiles/corrugated_galvanised_height.png",
+   "roughness": "tiles/corrugated_galvanised_rough.png",
+   "preview_3x3": "tiles/corrugated_galvanised_3x3.png",
+   "preview_lit": "tiles/corrugated_galvanised_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.89,
+    0.93
+   ],
+   "height": [
+    1.0,
+    1.06
+   ],
+   "rough": [
+    0.76,
+    0.93
+   ]
+  },
+  "bytes": {
+   "color": 913603,
+   "height": 119227,
+   "rough": 329409
+  }
+ },
+ {
+  "id": "paving_herringbone_clay",
+  "file": "tiles/paving_herringbone_clay_color.png",
+  "kind": "tile",
+  "where_used": "Pedestrian streets, Ashford plaza, bar terraces, airport forecourt",
+  "real_size_metres": [
+   1.6,
+   1.6
+  ],
+  "colours": [
+   "#84543e",
+   "#8c614a",
+   "#a96d50",
+   "#734432"
+  ],
+  "notes": "90-degree herringbone clay pavers 200x100 mm, sand-swept joints, worn smooth where people walk, a few flattened gum spots. (colour map saved as 256-colour palette PNG to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/paving_herringbone_clay_color.png",
+   "height": "tiles/paving_herringbone_clay_height.png",
+   "roughness": "tiles/paving_herringbone_clay_rough.png",
+   "preview_3x3": "tiles/paving_herringbone_clay_3x3.png",
+   "preview_lit": "tiles/paving_herringbone_clay_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.02,
+    1.12
+   ],
+   "height": [
+    0.83,
+    0.8
+   ],
+   "rough": [
+    0.79,
+    0.86
+   ]
+  },
+  "bytes": {
+   "color": 892084,
+   "height": 750310,
+   "rough": 475778
+  }
+ },
+ {
+  "id": "shutter_galvanised",
+  "file": "tiles/shutter_galvanised_color.png",
+  "kind": "tile",
+  "where_used": "Shop fronts after closing, garages, bar back doors, port warehouse doors",
+  "real_size_metres": [
+   1.232,
+   1.232
+  ],
+  "colours": [
+   "#959796",
+   "#8a8b8a",
+   "#9fa2a3",
+   "#797774"
+  ],
+  "notes": "Roller shutter of 77 mm galvanised slats with hinge grooves, rain streaks, dirt in the joints, scuffs and a little rust. Slats horizontal.",
+  "maps": {
+   "color": "tiles/shutter_galvanised_color.png",
+   "height": "tiles/shutter_galvanised_height.png",
+   "roughness": "tiles/shutter_galvanised_rough.png",
+   "preview_3x3": "tiles/shutter_galvanised_3x3.png",
+   "preview_lit": "tiles/shutter_galvanised_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.91,
+    0.51
+   ],
+   "height": [
+    0.97,
+    0.5
+   ],
+   "rough": [
+    0.97,
+    0.8
+   ]
+  },
+  "bytes": {
+   "color": 971580,
+   "height": 30972,
+   "rough": 472060
+  }
+ },
+ {
+  "id": "shutter_painted_green",
+  "file": "tiles/shutter_painted_green_color.png",
+  "kind": "tile",
+  "where_used": "Ashford City corner shops, pawn shop, closed kiosks, fort stores",
+  "real_size_metres": [
+   1.232,
+   1.232
+  ],
+  "colours": [
+   "#536c5d",
+   "#4e6456",
+   "#5c7567",
+   "#4a594c"
+  ],
+  "notes": "Roller shutter painted a faded municipal green, flaking back to galvanised steel along the hinge grooves, grime, scuffs and rust.",
+  "maps": {
+   "color": "tiles/shutter_painted_green_color.png",
+   "height": "tiles/shutter_painted_green_height.png",
+   "roughness": "tiles/shutter_painted_green_rough.png",
+   "preview_3x3": "tiles/shutter_painted_green_3x3.png",
+   "preview_lit": "tiles/shutter_painted_green_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.93,
+    0.53
+   ],
+   "height": [
+    1.17,
+    0.47
+   ],
+   "rough": [
+    0.94,
+    0.73
+   ]
+  },
+  "bytes": {
+   "color": 671961,
+   "height": 31096,
+   "rough": 337413
+  }
+ },
+ {
+  "id": "terrazzo_airport_grey",
+  "file": "tiles/terrazzo_airport_grey_color.png",
+  "kind": "tile",
+  "where_used": "Sundown Regional Airport concourse, bank hall, Halcyon Tower lobby, city hall",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#b5b1a7",
+   "#c1bdb4",
+   "#ccc8c0",
+   "#9a958d"
+  ],
+  "notes": "Polished cement terrazzo, light grey matrix with white marble, black, grey, buff and a few slate-blue and red chips; brass divider strips on the tile edges (a 1.2 m grid), grinder swirls in the roughness map. (colour map saved as 256-colour palette PNG to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/terrazzo_airport_grey_color.png",
+   "height": "tiles/terrazzo_airport_grey_height.png",
+   "roughness": "tiles/terrazzo_airport_grey_rough.png",
+   "preview_3x3": "tiles/terrazzo_airport_grey_3x3.png",
+   "preview_lit": "tiles/terrazzo_airport_grey_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.99,
+    1.0
+   ],
+   "height": [
+    0.88,
+    0.96
+   ],
+   "rough": [
+    0.0,
+    0.0
+   ]
+  },
+  "bytes": {
+   "color": 911441,
+   "height": 174809,
+   "rough": 345188
+  }
+ },
+ {
+  "id": "terrazzo_rose_bar",
+  "file": "tiles/terrazzo_rose_bar_color.png",
+  "kind": "tile",
+  "where_used": "Velvet Mirage club floor, old cinema foyer, hotel bar, diner entrance",
+  "real_size_metres": [
+   1.0,
+   1.0
+  ],
+  "colours": [
+   "#c0998a",
+   "#b68e81",
+   "#8d635b",
+   "#cbac9f"
+  ],
+  "notes": "Warm rose-pink terrazzo with cream, oxblood, near-black and sand chips, larger chip mix, no divider strips. (colour map saved as 256-colour palette PNG to fit 1.5 MB)",
+  "maps": {
+   "color": "tiles/terrazzo_rose_bar_color.png",
+   "height": "tiles/terrazzo_rose_bar_height.png",
+   "roughness": "tiles/terrazzo_rose_bar_rough.png",
+   "preview_3x3": "tiles/terrazzo_rose_bar_3x3.png",
+   "preview_lit": "tiles/terrazzo_rose_bar_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.91,
+    0.94
+   ],
+   "height": [
+    0.77,
+    0.71
+   ],
+   "rough": [
+    0.87,
+    0.89
+   ]
+  },
+  "bytes": {
+   "color": 804327,
+   "height": 113397,
+   "rough": 245094
+  }
+ },
+ {
+  "id": "tile_checker_diner",
+  "file": "tiles/tile_checker_diner_color.png",
+  "kind": "tile",
+  "where_used": "Diners, bar floors, the Velvet Mirage washrooms, barber shop",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#e1dcce",
+   "#21201e",
+   "#2c2a26",
+   "#ccc6b9"
+  ],
+  "notes": "300 mm black and cream glazed floor tiles in a checkerboard, dirty grout, foot-worn matte zones, fine scratches and black heel scuffs on the light squares.",
+  "maps": {
+   "color": "tiles/tile_checker_diner_color.png",
+   "height": "tiles/tile_checker_diner_height.png",
+   "roughness": "tiles/tile_checker_diner_rough.png",
+   "preview_3x3": "tiles/tile_checker_diner_3x3.png",
+   "preview_lit": "tiles/tile_checker_diner_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.44,
+    0.48
+   ],
+   "height": [
+    0.32,
+    0.3
+   ],
+   "rough": [
+    0.01,
+    0.02
+   ]
+  },
+  "bytes": {
+   "color": 517743,
+   "height": 214621,
+   "rough": 278050
+  }
+ },
+ {
+  "id": "tile_octagon_terracotta",
+  "file": "tiles/tile_octagon_terracotta_color.png",
+  "kind": "tile",
+  "where_used": "Desert diners and motels on the highway, Mexican-style cantina floors, courtyard patios",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#ac5e37",
+   "#8a492c",
+   "#c27042",
+   "#786354"
+  ],
+  "notes": "Hand-made terracotta octagons (300 mm) with small teal glazed dot inserts, wide grey grout, clouding, burn marks and lime pops, patchy worn sealer (roughness varies).",
+  "maps": {
+   "color": "tiles/tile_octagon_terracotta_color.png",
+   "height": "tiles/tile_octagon_terracotta_height.png",
+   "roughness": "tiles/tile_octagon_terracotta_rough.png",
+   "preview_3x3": "tiles/tile_octagon_terracotta_3x3.png",
+   "preview_lit": "tiles/tile_octagon_terracotta_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.89,
+    0.97
+   ],
+   "height": [
+    0.86,
+    0.97
+   ],
+   "rough": [
+    0.52,
+    0.74
+   ]
+  },
+  "bytes": {
+   "color": 1172146,
+   "height": 376462,
+   "rough": 236256
+  }
+ },
+ {
+  "id": "tile_pool_mosaic",
+  "file": "tiles/tile_pool_mosaic_color.png",
+  "kind": "tile",
+  "where_used": "Penthouse pool, hotel pools, seaside showers, bar back splash",
+  "real_size_metres": [
+   0.6,
+   0.6
+  ],
+  "colours": [
+   "#358fae",
+   "#568188",
+   "#307c97",
+   "#5b96a4"
+  ],
+  "notes": "25 mm glass mosaic in eight blues, laid in 300 mm sheets that sit slightly out of line (visible as faint grout jogs), greenish grout, glassy flecks.",
+  "maps": {
+   "color": "tiles/tile_pool_mosaic_color.png",
+   "height": "tiles/tile_pool_mosaic_height.png",
+   "roughness": "tiles/tile_pool_mosaic_rough.png",
+   "preview_3x3": "tiles/tile_pool_mosaic_3x3.png",
+   "preview_lit": "tiles/tile_pool_mosaic_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.8,
+    0.93
+   ],
+   "height": [
+    1.04,
+    0.93
+   ],
+   "rough": [
+    0.32,
+    0.01
+   ]
+  },
+  "bytes": {
+   "color": 971443,
+   "height": 377078,
+   "rough": 101188
+  }
+ },
+ {
+  "id": "tile_subway_white",
+  "file": "tiles/tile_subway_white_color.png",
+  "kind": "tile",
+  "where_used": "Bar toilets and kitchens, diner back walls, metro-style underpasses, prison showers",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#e4e0d7",
+   "#b3afa5",
+   "#ebe8e0",
+   "#d1cdc3"
+  ],
+  "notes": "150x75 mm glazed white wall tiles, running bond, cushion edges, greyed grout, faint crazing on a few tiles, glaze waviness in the height map for wobbly reflections.",
+  "maps": {
+   "color": "tiles/tile_subway_white_color.png",
+   "height": "tiles/tile_subway_white_height.png",
+   "roughness": "tiles/tile_subway_white_rough.png",
+   "preview_3x3": "tiles/tile_subway_white_3x3.png",
+   "preview_lit": "tiles/tile_subway_white_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.52,
+    0.47
+   ],
+   "height": [
+    0.35,
+    0.32
+   ],
+   "rough": [
+    0.01,
+    0.01
+   ]
+  },
+  "bytes": {
+   "color": 645744,
+   "height": 259617,
+   "rough": 110937
+  }
+ },
+ {
+  "id": "wallpaper_damask_oxblood",
+  "file": "tiles/wallpaper_damask_oxblood_color.png",
+  "kind": "tile",
+  "where_used": "Velvet Mirage lounge, hotel rooms, Mason's mother's front room, old bank boardroom",
+  "real_size_metres": [
+   0.53,
+   0.53
+  ],
+  "colours": [
+   "#5a2125",
+   "#782c2e",
+   "#581d23",
+   "#632327"
+  ],
+  "notes": "Original mirror-symmetric damask ornament in raised oxblood flock on a deep red ground, half-drop repeat, faded patches, one vertical roll seam per 0.53 m width (slightly lifted).",
+  "maps": {
+   "color": "tiles/wallpaper_damask_oxblood_color.png",
+   "height": "tiles/wallpaper_damask_oxblood_height.png",
+   "roughness": "tiles/wallpaper_damask_oxblood_rough.png",
+   "preview_3x3": "tiles/wallpaper_damask_oxblood_3x3.png",
+   "preview_lit": "tiles/wallpaper_damask_oxblood_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.13,
+    0.94
+   ],
+   "height": [
+    1.12,
+    1.02
+   ],
+   "rough": [
+    0.0,
+    1.25
+   ]
+  },
+  "bytes": {
+   "color": 1179463,
+   "height": 559315,
+   "rough": 74512
+  }
+ },
+ {
+  "id": "wallpaper_geo_seventies",
+  "file": "tiles/wallpaper_geo_seventies_color.png",
+  "kind": "tile",
+  "where_used": "Ashford Parcel break room, cheap flats, the bait shop back room, old radio studio",
+  "real_size_metres": [
+   0.53,
+   0.53
+  ],
+  "colours": [
+   "#e2d2b1",
+   "#814a29",
+   "#bf6d33",
+   "#d4a75c"
+  ],
+  "notes": "Original 1970s-style vinyl wallpaper: interlocking quarter-circle rings and target discs in orange, brown and mustard on cream, slightly off-register print, faded, roll seam at tile edge.",
+  "maps": {
+   "color": "tiles/wallpaper_geo_seventies_color.png",
+   "height": "tiles/wallpaper_geo_seventies_height.png",
+   "roughness": "tiles/wallpaper_geo_seventies_rough.png",
+   "preview_3x3": "tiles/wallpaper_geo_seventies_3x3.png",
+   "preview_lit": "tiles/wallpaper_geo_seventies_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.1,
+    0.99
+   ],
+   "height": [
+    1.07,
+    1.0
+   ],
+   "rough": [
+    0.97,
+    1.0
+   ]
+  },
+  "bytes": {
+   "color": 1321347,
+   "height": 573988,
+   "rough": 618009
+  }
+ },
+ {
+  "id": "wallpaper_motel_stripe",
+  "file": "tiles/wallpaper_motel_stripe_color.png",
+  "kind": "tile",
+  "where_used": "Highway motel rooms, diner back office, taxi firm waiting room, prison visitors' room",
+  "real_size_metres": [
+   0.53,
+   0.53
+  ],
+  "colours": [
+   "#c7a152",
+   "#e3d5b4",
+   "#b49049",
+   "#d5be8d"
+  ],
+  "notes": "Regency-style stripe in mustard and cream with brown pinstripes and small printed diamonds, sun-faded in soft vertical bands, nicotine-yellowed, roll seam at the tile edge.",
+  "maps": {
+   "color": "tiles/wallpaper_motel_stripe_color.png",
+   "height": "tiles/wallpaper_motel_stripe_height.png",
+   "roughness": "tiles/wallpaper_motel_stripe_rough.png",
+   "preview_3x3": "tiles/wallpaper_motel_stripe_3x3.png",
+   "preview_lit": "tiles/wallpaper_motel_stripe_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.56,
+    0.97
+   ],
+   "height": [
+    1.12,
+    0.97
+   ],
+   "rough": [
+    1.04,
+    0.97
+   ]
+  },
+  "bytes": {
+   "color": 1251537,
+   "height": 610194,
+   "rough": 609164
+  }
+ },
+ {
+  "id": "wood_clapboard_painted",
+  "file": "tiles/wood_clapboard_painted_color.png",
+  "kind": "tile",
+  "where_used": "Seaside houses, beach huts, bait shop, old railway halt, desert ranch house",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#b3bcb8",
+   "#bbc5c2",
+   "#c5d1cf",
+   "#9aa09b"
+  ],
+  "notes": "Lapped weatherboards (150 mm exposure) painted a sea-faded duck-egg blue, cracking along the grain, peeling at the lower lips to grey timber, staggered butt joints, shadow line under each lap.",
+  "maps": {
+   "color": "tiles/wood_clapboard_painted_color.png",
+   "height": "tiles/wood_clapboard_painted_height.png",
+   "roughness": "tiles/wood_clapboard_painted_rough.png",
+   "preview_3x3": "tiles/wood_clapboard_painted_3x3.png",
+   "preview_lit": "tiles/wood_clapboard_painted_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.11,
+    1.01
+   ],
+   "height": [
+    1.17,
+    1.15
+   ],
+   "rough": [
+    1.35,
+    0.55
+   ]
+  },
+  "bytes": {
+   "color": 1156073,
+   "height": 165171,
+   "rough": 54419
+  }
+ },
+ {
+  "id": "wood_deck_weathered",
+  "file": "tiles/wood_deck_weathered_color.png",
+  "kind": "tile",
+  "where_used": "Ashford pier and boardwalk, harbour jetties, beach bar terrace, desert motel porch",
+  "real_size_metres": [
+   1.752,
+   1.752
+  ],
+  "colours": [
+   "#877e73",
+   "#7c7368",
+   "#968d81",
+   "#544d45"
+  ],
+  "notes": "Sun- and salt-silvered hardwood deck boards (140 mm + 6 mm gaps) running along U, staggered butt joints, nail pairs over joists, end checks, knots, gull droppings.",
+  "maps": {
+   "color": "tiles/wood_deck_weathered_color.png",
+   "height": "tiles/wood_deck_weathered_height.png",
+   "roughness": "tiles/wood_deck_weathered_rough.png",
+   "preview_3x3": "tiles/wood_deck_weathered_3x3.png",
+   "preview_lit": "tiles/wood_deck_weathered_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.95,
+    0.94
+   ],
+   "height": [
+    0.98,
+    1.06
+   ],
+   "rough": [
+    1.0,
+    1.13
+   ]
+  },
+  "bytes": {
+   "color": 502708,
+   "height": 152525,
+   "rough": 159623
+  }
+ },
+ {
+  "id": "wood_panel_varnished",
+  "file": "tiles/wood_panel_varnished_color.png",
+  "kind": "tile",
+  "where_used": "Bar and pub walls, the Velvet Mirage booths, Ashford Herald offices, prison chapel",
+  "real_size_metres": [
+   0.76,
+   0.76
+  ],
+  "colours": [
+   "#58371f",
+   "#633e24",
+   "#73492c",
+   "#492d19"
+  ],
+  "notes": "Vertical tongue-and-groove pine boards (95 mm) with V-grooves and a centre bead, deep amber varnish yellowed by years of smoke, fine scratches. Glossy (roughness ~0.3).",
+  "maps": {
+   "color": "tiles/wood_panel_varnished_color.png",
+   "height": "tiles/wood_panel_varnished_height.png",
+   "roughness": "tiles/wood_panel_varnished_rough.png",
+   "preview_3x3": "tiles/wood_panel_varnished_3x3.png",
+   "preview_lit": "tiles/wood_panel_varnished_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    0.86,
+    0.99
+   ],
+   "height": [
+    0.69,
+    0.94
+   ],
+   "rough": [
+    0.56,
+    0.82
+   ]
+  },
+  "bytes": {
+   "color": 607051,
+   "height": 161350,
+   "rough": 230795
+  }
+ },
+ {
+  "id": "wood_parquet_oak",
+  "file": "tiles/wood_parquet_oak_color.png",
+  "kind": "tile",
+  "where_used": "Halcyon Tower penthouse, hotel lobby, bank manager's office, airport VIP lounge",
+  "real_size_metres": [
+   1.12,
+   1.12
+  ],
+  "colours": [
+   "#8a633f",
+   "#815c3a",
+   "#976d46",
+   "#745233"
+  ],
+  "notes": "Oak block parquet (70x140 mm) in 90-degree herringbone, lacquered, with ray flecks, a few lighter scratched paths and duller worn zones in the roughness map.",
+  "maps": {
+   "color": "tiles/wood_parquet_oak_color.png",
+   "height": "tiles/wood_parquet_oak_height.png",
+   "roughness": "tiles/wood_parquet_oak_rough.png",
+   "preview_3x3": "tiles/wood_parquet_oak_3x3.png",
+   "preview_lit": "tiles/wood_parquet_oak_lit.png"
+  },
+  "seam_ratio_xy": {
+   "color": [
+    1.02,
+    0.94
+   ],
+   "height": [
+    0.92,
+    0.86
+   ],
+   "rough": [
+    0.85,
+    0.87
+   ]
+  },
+  "bytes": {
+   "color": 770239,
+   "height": 164330,
+   "rough": 159494
+  }
+ },
+ {
+  "id": "bullet_chips_concrete_atlas",
+  "file": "decals/bullet_chips_concrete_atlas.png",
+  "kind": "decal",
+  "where_used": "Walls, pillars and kerbs hit by gunfire: bank, prison, bars, fort, port",
+  "real_size_metres": [
+   0.5,
+   0.5
+  ],
+  "colours": [
+   "#e0dcd4",
+   "#cbc6bd",
+   "#dbd6ce",
+   "#a7a29a"
+  ],
+  "notes": "2x2 atlas, each cell 0.25 m: spalled craters with a dark hole, fresh grey aggregate, pale dust ring and hairline cracks. Use UV offsets 0/0.5 to pick a cell.",
+  "bytes": 462999
+ },
+ {
+  "id": "bullet_glass_crack",
+  "file": "decals/bullet_glass_crack.png",
+  "kind": "decal",
+  "where_used": "Shop windows, car windscreens, bar mirrors, airport glazing, the bank counter screen",
+  "real_size_metres": [
+   0.8,
+   0.8
+  ],
+  "colours": [
+   "#f2f4f2",
+   "#e6eae8",
+   "#f1f4f2",
+   "#c6cac8"
+  ],
+  "notes": "Bullet strike in glass: crushed white star, radial and ring cracks, small dark hole.",
+  "bytes": 83408
+ },
+ {
+  "id": "bullet_holes_metal_atlas",
+  "file": "decals/bullet_holes_metal_atlas.png",
+  "kind": "decal",
+  "where_used": "Car doors, containers, shutters, signs, fuel tanks, the Leviathan truck",
+  "real_size_metres": [
+   0.4,
+   0.4
+  ],
+  "colours": [
+   "#7a7b78",
+   "#050505",
+   "#443d38",
+   "#858683"
+  ],
+  "notes": "2x2 atlas, each cell 0.2 m: punched holes with torn bright steel lips, chipped paint ring and dent shadow; bottom-right hole is old and rusty.",
+  "bytes": 76930
+ },
+ {
+  "id": "bullet_spray_concrete",
+  "file": "decals/bullet_spray_concrete.png",
+  "kind": "decal",
+  "where_used": "Burst of automatic fire across a wall: shootouts at the bank, bars, port, prison break",
+  "real_size_metres": [
+   2.0,
+   1.0
+  ],
+  "colours": [
+   "#dad6cd",
+   "#cbc6bd",
+   "#e0dcd4",
+   "#a7a39a"
+  ],
+  "notes": "Sixteen small spall craters in a rising arc, as left by a burst.",
+  "bytes": 125244
+ },
+ {
+  "id": "graffiti_piece_ravlo",
+  "file": "decals/graffiti_piece_ravlo.png",
+  "kind": "decal-graffiti",
+  "where_used": "Big legal-wall pieces: the skate spot under the highway, rail yard, port perimeter wall",
+  "real_size_metres": [
+   4.0,
+   2.0
+  ],
+  "colours": [
+   "#308bb2",
+   "#794a66",
+   "#94b098"
+  ],
+  "notes": "Full-colour piece of the invented word RAVLO: yellow-orange-pink fade fill, purple 3D drop, black and white outlines, arrows, shine marks and sparkles on a blue cloud.",
+  "bytes": 481008
+ },
+ {
+  "id": "graffiti_stencil_drifto",
+  "file": "decals/graffiti_stencil_drifto.png",
+  "kind": "decal-graffiti",
+  "where_used": "Electrical boxes, bus shelters, pillars, the bar district, airport car park",
+  "real_size_metres": [
+   1.0,
+   1.0
+  ],
+  "colours": [
+   "#121212"
+  ],
+  "notes": "Original one-colour stencil: a grinning setting sun in sunglasses over the horizon with a cactus, and the invented word DRIFTO in bridged stencil letters; slight double print.",
+  "bytes": 213695
+ },
+ {
+  "id": "graffiti_tag_cluster",
+  "file": "decals/graffiti_tag_cluster.png",
+  "kind": "decal-graffiti",
+  "where_used": "Bar toilet doors, phone boxes, bus shelters, prison cell walls, the back of road signs",
+  "real_size_metres": [
+   1.0,
+   1.0
+  ],
+  "colours": [
+   "#171414",
+   "#81819e",
+   "#b21f2a",
+   "#030201"
+  ],
+  "notes": "Layered marker and spray tags of invented names (VOSK, ONO, KWEB, BLIMS 26, ZARV, DUSKO) plus one scratched tag. Use small (around 1 m) on doors and booths.",
+  "bytes": 332104
+ },
+ {
+  "id": "graffiti_tag_dusko",
+  "file": "decals/graffiti_tag_dusko.png",
+  "kind": "decal-graffiti",
+  "where_used": "Alley walls, shutters, train sides, bar back doors, underpasses",
+  "real_size_metres": [
+   2.0,
+   1.0
+  ],
+  "colours": [
+   "#161616",
+   "#141414",
+   "#131313",
+   "#121212"
+  ],
+  "notes": "Black spray-can hand style tag of the invented writer name DUSKO, slanted, with underline swoosh, arrow tip and drips.",
+  "bytes": 147274
+ },
+ {
+  "id": "graffiti_tag_zarv_chrome",
+  "file": "decals/graffiti_tag_zarv_chrome.png",
+  "kind": "decal-graffiti",
+  "where_used": "Container sides, port fences, rail sheds, highway bridge piers",
+  "real_size_metres": [
+   1.6,
+   0.8
+  ],
+  "colours": [
+   "#bcbfc3",
+   "#c5c8cd",
+   "#d0d3d8",
+   "#afb2b6"
+  ],
+  "notes": "Chrome (silver) spray tag of the invented writer name ZARV, rounder hand, swoosh underline.",
+  "bytes": 205970
+ },
+ {
+  "id": "graffiti_throwup_molk",
+  "file": "decals/graffiti_throwup_molk.png",
+  "kind": "decal-graffiti",
+  "where_used": "Long walls, freight containers, roller shutters, the rail cutting, highway sound walls",
+  "real_size_metres": [
+   3.0,
+   1.5
+  ],
+  "colours": [
+   "#b7babf",
+   "#b0b3b8",
+   "#1b1b1c",
+   "#c7cace"
+  ],
+  "notes": "Silver bubble-letter throw-up of the invented name MOLK, each letter outlined in black and overlapping the one before, quick diagonal fill passes and white shine marks.",
+  "bytes": 344898
+ },
+ {
+  "id": "leak_aircon_drip",
+  "file": "decals/leak_aircon_drip.png",
+  "kind": "decal",
+  "where_used": "Under wall-mounted air conditioners, pipes and overflow spouts on city buildings and motels",
+  "real_size_metres": [
+   0.5,
+   1.0
+  ],
+  "colours": [
+   "#2f2b25",
+   "#2f2d25",
+   "#313026",
+   "#323527"
+  ],
+  "notes": "Dark damp streak with green algae growth lower down; source at the top centre.",
+  "bytes": 63732
+ },
+ {
+  "id": "leak_water_stain",
+  "file": "decals/leak_water_stain.png",
+  "kind": "decal",
+  "where_used": "Ceilings and walls under leaks: motel rooms, prison cells, bar toilets, old offices",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#6e502a",
+   "#664926",
+   "#6b4d28",
+   "#563c1e"
+  ],
+  "notes": "Tide-mark water stain: brown rings where the water dried, pale fill, a few drip trails.",
+  "bytes": 552076
+ },
+ {
+  "id": "moss_patch",
+  "file": "decals/moss_patch.png",
+  "kind": "decal",
+  "where_used": "Roof tiles, stone steps, harbour bollards, garden walls, old concrete on the coast",
+  "real_size_metres": [
+   0.5,
+   0.5
+  ],
+  "colours": [
+   "#41501f",
+   "#39481d",
+   "#33421c",
+   "#787f35"
+  ],
+  "notes": "Cushion of moss with lighter tips and satellite specks around it.",
+  "bytes": 522170
+ },
+ {
+  "id": "moss_wall_base",
+  "file": "decals/moss_wall_base.png",
+  "kind": "decal",
+  "where_used": "Along the bottom of walls near the sea, harbour walls, shady alleys, the prison yard drain side",
+  "real_size_metres": [
+   2.0,
+   1.0
+  ],
+  "colours": [
+   "#2f2c24",
+   "#55632a",
+   "#3e4226",
+   "#312f24"
+  ],
+  "notes": "Damp dark band rising from the ground with moss clumps at the base. Bottom edge is the ground line.",
+  "bytes": 442223
+ },
+ {
+  "id": "oil_spill_fresh",
+  "file": "decals/oil_spill_fresh.png",
+  "kind": "decal",
+  "where_used": "Crash sites, the port quay, under the Leviathan truck, garage forecourts",
+  "real_size_metres": [
+   2.0,
+   2.0
+  ],
+  "colours": [
+   "#0b0a09",
+   "#0d0a0b",
+   "#252725",
+   "#0b0a0a"
+  ],
+  "notes": "Fresh glossy oil puddle with a rainbow thin-film rim and two tyre drags leading right. Use low roughness under it in game (wet).",
+  "bytes": 229694
+ },
+ {
+  "id": "oil_stain_old",
+  "file": "decals/oil_stain_old.png",
+  "kind": "decal",
+  "where_used": "Parking bays, garages, fuel stations, under parked trucks at the port, taxi rank",
+  "real_size_metres": [
+   0.8,
+   0.8
+  ],
+  "colours": [
+   "#2b2318",
+   "#261f16",
+   "#221c14",
+   "#1b1611"
+  ],
+  "notes": "Old soaked-in oil drip stain with darker tide rings and scattered drops.",
+  "bytes": 67547
+ },
+ {
+  "id": "peeling_paint_generic",
+  "file": "decals/peeling_paint_generic.png",
+  "kind": "decal",
+  "where_used": "Any painted render or concrete wall: motels, the prison, fort barracks, city back streets",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#8d877e",
+   "#757169",
+   "#a9a398",
+   "#514d47"
+  ],
+  "notes": "Paint loss revealing grey render, dark lifted-edge shadows and hairline cracks around the patch. Has no paint colour of its own, so it sits on any wall colour.",
+  "bytes": 1387604
+ },
+ {
+  "id": "peeling_paint_green",
+  "file": "decals/peeling_paint_green.png",
+  "kind": "decal",
+  "where_used": "Old green-painted doors, railings, kiosk walls, the railway halt, prison corridors",
+  "real_size_metres": [
+   1.0,
+   1.0
+  ],
+  "colours": [
+   "#848275",
+   "#9a9788",
+   "#bbb3a3",
+   "#615e55"
+  ],
+  "notes": "Green gloss paint curling back from a pale plaster undercoat, with lit flake edges and shadows. Match it to green walls only.",
+  "bytes": 1405938
+ },
+ {
+  "id": "rust_run_bolt",
+  "file": "decals/rust_run_bolt.png",
+  "kind": "decal",
+  "where_used": "Below bolts and brackets on containers, shed walls, ship hulls, fuel tanks, signs",
+  "real_size_metres": [
+   0.25,
+   1.0
+  ],
+  "colours": [
+   "#683519",
+   "#5b2e16",
+   "#4e2613",
+   "#7e4420"
+  ],
+  "notes": "Rust runs hanging from a single fixing; the fixing sits at 7% from the top centre.",
+  "bytes": 85468
+ },
+ {
+  "id": "rust_run_ledge",
+  "file": "decals/rust_run_ledge.png",
+  "kind": "decal",
+  "where_used": "Under steel ledges, gantry beams, crane rails, balcony rails, window grilles",
+  "real_size_metres": [
+   1.6,
+   1.6
+  ],
+  "colours": [
+   "#7e431f",
+   "#723b1b",
+   "#904e25",
+   "#613116"
+  ],
+  "notes": "Wide rust band with many runs below a horizontal steel member at the top edge.",
+  "bytes": 1047299
+ },
+ {
+  "id": "scorch_blast",
+  "file": "decals/scorch_blast.png",
+  "kind": "decal",
+  "where_used": "Ground and walls after explosions, burnt car wrecks, the fort firing range, molotov hits",
+  "real_size_metres": [
+   3.0,
+   3.0
+  ],
+  "colours": [
+   "#463324",
+   "#13100e",
+   "#241c15",
+   "#38291e"
+  ],
+  "notes": "Radial blast scorch with a black core, brown fringe, rays and ash flecks.",
+  "bytes": 753745
+ },
+ {
+  "id": "soot_vent",
+  "file": "decals/soot_vent.png",
+  "kind": "decal",
+  "where_used": "Above kitchen vents, burnt-out windows, exhaust stacks, fireplaces, the fort generator shed",
+  "real_size_metres": [
+   1.6,
+   1.6
+  ],
+  "colours": [
+   "#2a241e",
+   "#332b23",
+   "#241f1a",
+   "#1d1916"
+  ],
+  "notes": "Soot plume rising from an opening at the bottom centre (opening ~0.7 m wide).",
+  "bytes": 1007137
+ },
+ {
+  "id": "sticker_atlas",
+  "file": "decals/sticker_atlas.png",
+  "kind": "decal-sticker",
+  "where_used": "Lamp posts, bus stops, bar mirrors, phone boxes, car bumpers, bins (pick one cell)",
+  "real_size_metres": [
+   0.3,
+   0.2
+  ],
+  "colours": [
+   "#29444d",
+   "#f2f1eb",
+   "#c8b07a",
+   "#c85062"
+  ],
+  "notes": "3x2 atlas of six original stickers, each cell 341 px ~ 10 cm: GRAVY MOTH (band), NOPE CLUB, FIZZWICK! (soda), a blue-header label with a DUSKO tag, HALIBUT SUNDAY, MOLK. Lightly sun-faded and scratched.",
+  "bytes": 433899
+ },
+ {
+  "id": "sticker_cluster_pole",
+  "file": "decals/sticker_cluster_pole.png",
+  "kind": "decal-sticker",
+  "where_used": "Lamp posts and sign poles in the bar district, the pier railings, bus shelter frames",
+  "real_size_metres": [
+   0.25,
+   0.5
+  ],
+  "colours": [
+   "#ededea",
+   "#753f43",
+   "#83778e",
+   "#b7b6a0"
+  ],
+  "notes": "Layered, rotated, torn and sun-bleached stickers from the atlas plus scraped-off white backing remnants, as found on a busy lamp post.",
+  "bytes": 482270
+ },
+ {
+  "id": "tyre_donuts",
+  "file": "decals/tyre_donuts.png",
+  "kind": "decal",
+  "where_used": "Car parks, the airport apron, desert crossroads, empty lots, the fort parade ground",
+  "real_size_metres": [
+   8.0,
+   8.0
+  ],
+  "colours": [
+   "#151413"
+  ],
+  "notes": "Overlapping burnout circles from both rear tyres (track 1.5 m).",
+  "bytes": 389396
+ },
+ {
+  "id": "tyre_skid_straight",
+  "file": "decals/tyre_skid_straight.png",
+  "kind": "decal",
+  "where_used": "Highway, junctions, the police chase routes, airport perimeter road, port yard",
+  "real_size_metres": [
+   2.0,
+   4.0
+  ],
+  "colours": [
+   "#141312"
+  ],
+  "notes": "Pair of locked-wheel skid marks 1.5 m apart, faint at the start, abrupt stop at the end.",
+  "bytes": 45790
+ },
+ {
+  "id": "tyre_track_dirt",
+  "file": "decals/tyre_track_dirt.png",
+  "kind": "decal",
+  "where_used": "Where trucks leave desert tracks onto the highway, port gates, fort gate, building sites",
+  "real_size_metres": [
+   0.5,
+   4.0
+  ],
+  "colours": [
+   "#786045",
+   "#6d563e",
+   "#725a41",
+   "#66513a"
+  ],
+  "notes": "Muddy chevron tread print fading out over 4 m after a tyre leaves dirt onto tarmac.",
+  "bytes": 132111
+ }
+]

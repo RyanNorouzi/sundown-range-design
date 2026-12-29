@@ -1,0 +1,623 @@
+[
+ {
+  "id": "mason",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "Beside your car at the kerb outside Halcyon Tower; then wherever you are.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'ally'. The player's friend and partner. Rides along, fights beside you, never asks the big question."
+ },
+ {
+  "id": "gus_marrow",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "Shed 4, Ashford Port, behind a clipboard that has outlived three managers.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'city'. Depot manager, Ashford Parcel, Shed 4 on the docks. Your first employer."
+ },
+ {
+  "id": "rollo_pike",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "On the cab radio. His booth is somewhere off Copper St; nobody has found it.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'civ'. Night dispatcher at Copper Cab. Voice on the radio, never seen out of his booth."
+ },
+ {
+  "id": "delphine_vasko",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "The marina office, under a barometer she taps for luck.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'crew'. Dispatcher for Bay Supply Co. at the marina; ex-merchant navy, unimpressed by land."
+ },
+ {
+  "id": "teodor_quill",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "His office off the bank hall, and later anywhere he can be quoted saying nothing.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'city'. Senior manager, Ashford Savings & Trust. The story's antagonist. Courteous to a fault."
+ },
+ {
+  "id": "opal_reyes",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "A patrol car outside the diner, the prison intake desk, the radio.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'cop'. Sundown County Sheriff's sergeant. Has seen everything twice and filed it once."
+ },
+ {
+  "id": "nico_saltash",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "Jackal Customs on the turf, or the couch by the barbecue, or the Leviathan's lounge.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'jackal'. Lieutenant of the Copper Jackals; minds the turf, the chop shop and the Leviathan."
+ },
+ {
+  "id": "wren_calloway",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "Halcyon Tower's newsroom floor, the bench at Meridian Plaza, anywhere with smoke.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'city'. Junior reporter, Ashford Herald. Stuck on the weather page; wants the front."
+ },
+ {
+  "id": "hollis_dunmore",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "The armoury office at Fort Redmesa; the gate booth when there's a deal on.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'soldier'. Quartermaster at Fort Redmesa, 4th Desert Armored Brigade. Sells what isn't nailed down."
+ },
+ {
+  "id": "lupe_ortega",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "The bar at the Velvet Mirage, beside the VIP rope.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'city'. Manager of the Velvet Mirage off the highway. Hears everything, repeats nothing for free."
+ },
+ {
+  "id": "kettle_abernathy",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "The mess hall's corner table, or the library, which he calls the office.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'inmate'. Long-serving inmate at Sundown County Prison; runs the Kettle Club and the soup economy."
+ },
+ {
+  "id": "ines_varga",
+  "file": "characters.json",
+  "kind": "character",
+  "where_used": "The private-flight desk by the jet hangar, and the airstrip at Coyote Wells.",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Body kind 'city'. Charter pilot at the Sundown Regional Airport hangar desk. Calm in the air, broke on the ground."
+ },
+ {
+  "id": "m01_morning_after",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Halcyon Tower penthouse; Halcyon Tower lobby; Shed 4, Ashford Port",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver mason, 0 stars, $100. Needs: A mission trigger at bed wake-up and an arrival check at DEPOT."
+ },
+ {
+  "id": "m02_rule_two",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Shed 4, Ashford Port; four street addresses in Ashford City",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver gus_marrow, 0 stars, $350. Needs: Count on-time drops in the current shift."
+ },
+ {
+  "id": "m03_fragile_allegedly",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Shed 4, Ashford Port; Meridian Tower lobby, Meridian Plaza",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver gus_marrow, 0 stars, $900. Needs: A civilian car that keeps 30 m behind; a handover prompt in the lobby."
+ },
+ {
+  "id": "m04_night_owl",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Ashford City streets after dark",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver rollo_pike, 0 stars, $300. Needs: Count tipped fares while sky.night is on."
+ },
+ {
+  "id": "m05_grey_suit",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Ashford Savings & Trust steps; the highway; Velvet Mirage car park",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver rollo_pike, 0 stars, $1,200. Needs: A named passenger with a fixed destination outside the city."
+ },
+ {
+  "id": "m06_alongside",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "The Marina; Ashford bay; the moored trawlers and the freighter at the quay",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver delphine_vasko, 0 stars, $400. Needs: Check the boat is back at MARINA."
+ },
+ {
+  "id": "m07_fog_by_0400",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "The Marina; the rock moles; open bay north of the port",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver delphine_vasko, 0 stars, $1,500. Needs: A crate pick-up on the trawler deck; distance check to the launch."
+ },
+ {
+  "id": "m08_crane_watch",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Ashford Port quay and cranes; the lorry round through Ashford City",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver delphine_vasko, 0 stars, $800. Needs: Watch for a Corvane box on a lorry; follow-distance checks; mark the stop."
+ },
+ {
+  "id": "m09_rail_fare",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Ashford Central (elevated); the shuttle; Sundown Airport station",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver wren_calloway, 0 stars, $250. Needs: Wren's lines shown during the ride; a check of the station you get off at."
+ },
+ {
+  "id": "m10_bad_directions",
+  "file": "missions_act1.json",
+  "kind": "mission",
+  "where_used": "Ashford City; the highway west; Salt Creek station",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 1, giver rollo_pike, 1 stars, $1,000. Needs: Set one star on a timer during the ride; destination outside the city."
+ },
+ {
+  "id": "m11_picture_this",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Copper Jackals turf (z 126 street and the x 1360 street); Jackal Customs; the Jackals' bunker, x 468",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver nico_saltash, 0 stars, $2,000. Needs: Arrival check at BUNKER with a recruit in convoy."
+ },
+ {
+  "id": "m12_last_orders",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "the next roadside bar on the highway (Rustwater, The Bent Nail, etc.)",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver nico_saltash, 2 stars, $0. Needs: Take half of the back-office money on success."
+ },
+ {
+  "id": "m13_liquidity_event",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Ashford Savings & Trust hall; behind the teller counter; the city edge",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver teodor_quill, 1 stars, $0. Needs: Count drawers taken; fail if the drill prompt is used."
+ },
+ {
+  "id": "m14_something_to_drink",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Velvet Mirage bar and VIP lounge; the highway; Ashford Port gate",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver lupe_ortega, 0 stars, $1,000. Needs: A named driver NPC who leaves after the VIP minute; follow checks."
+ },
+ {
+  "id": "m15_visitor_pass",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Fort Redmesa main gate (x 6350); the level crossing; motor pool sheds",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver hollis_dunmore, 0 stars, $9,000. Needs: Dunmore placed at the motor pool; pass timer shown as objective."
+ },
+ {
+  "id": "m16_quiet_shelf",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Fort Redmesa HQ, commander's office; Fort Redmesa station; the shuttle; Coyote Wells station",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver hollis_dunmore, 2 stars, $20,000. Needs: Mark the briefcase as a mission item; meet Dunmore's man at Coyote Wells."
+ },
+ {
+  "id": "m17_honeymooners",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Sundown Regional Airport FBO desk and jet hangar; Coyote Wells airstrip counter",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver ines_varga, 0 stars, $10,000. Needs: An envelope pick-up prompt at the strip counter."
+ },
+ {
+  "id": "m18_kestrel_line",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "The Marina; the freighter at the quay; the tug and the launch nearby",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver delphine_vasko, 0 stars, $3,000. Needs: A pick-up on the freighter's deck."
+ },
+ {
+  "id": "m19_confidential",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Sundown Regional Airport frontage road and kerb; the highway; Halcyon Tower lobby",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver rollo_pike, 2 stars, $2,500. Needs: Named passenger; set two stars on the highway leg."
+ },
+ {
+  "id": "m20_wrong_box",
+  "file": "missions_act2.json",
+  "kind": "mission",
+  "where_used": "Shed 4; Halcyon Tower lobby and lifts; the newsroom floor",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 2, giver gus_marrow, 0 stars, $1,000. Needs: Swap the fourth address; lock the courier job for 10 minutes."
+ },
+ {
+  "id": "m21_thursday",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Ashford Savings & Trust hall; the vault door and vault room; Ashford City streets; the highway",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver teodor_quill, 3 stars, $185,000. Needs: None beyond a start and end check; the bank job already exists."
+ },
+ {
+  "id": "m22_somebody_buy_a_boat",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Ashford City streets; The Marina; between the rock moles; the open bay",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver mason, 2 stars, $0. Needs: Start and end checks only. To check in the game: whether cars on the quay keep seeing a boat 400 m out."
+ },
+ {
+  "id": "m23_linen_van",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "the prison truck; intake; cell block; laundry and laundry dock; sally port",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver kettle_abernathy, 0 stars, $0. Needs: Kettle as a talk target with this errand."
+ },
+ {
+  "id": "m24_soup_economy",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "cell block; mess hall; yard; workshop; gates",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver kettle_abernathy, 3 stars, $0. Needs: Kettle's lines on joining; a riot-started check."
+ },
+ {
+  "id": "m25_leviathan",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "the Leviathan's spot on the shoulder past the range gate; the highway; Copper Jackals turf; the Fort Redmesa access road",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver nico_saltash, 5 stars, $25,000. Needs: Arrival at the fort road; count crew cars in the bay."
+ },
+ {
+  "id": "m26_payroll",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Fort Redmesa main gate; the armoury; the fence; the highway",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver hollis_dunmore, 2 stars, $30,000. Needs: Dunmore standing at the armoury door; check he survives."
+ },
+ {
+  "id": "m27_container_seven",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Ashford Port quay and cranes; the lorry round through Ashford City; the drop point",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver delphine_vasko, 2 stars, $40,000. Needs: A marked box; an open-doors prompt at the lorry's stop; a money pick-up."
+ },
+ {
+  "id": "m28_wheels_up",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Sundown Regional jet hangar; runway 09/27; desert sky; Coyote Wells airstrip",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver ines_varga, 4 stars, $10,000. Needs: Landing check at STRIP."
+ },
+ {
+  "id": "m29_front_page",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Halcyon Tower lobby and lifts; the newsroom floor; the roof pad",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver wren_calloway, 3 stars, $5,000. Needs: Handover prompt to Wren on the newsroom floor."
+ },
+ {
+  "id": "m30_sundown",
+  "file": "missions_act3.json",
+  "kind": "mission",
+  "where_used": "Ashford Savings & Trust; the highway east; Sundown Regional Airport fence and gate; runway 09/27",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Act 3, giver mason, 3 stars, $50,000. Needs: Quill as a boarding passenger on a departure; a 90 s runway timer; clear stars at the end."
+ },
+ {
+  "id": "taxi_lines_pickup",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "25 lines, group \"pickup\""
+ },
+ {
+  "id": "taxi_lines_destination",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "20 lines, group \"destination\""
+ },
+ {
+  "id": "taxi_lines_chatter_day",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "30 lines, group \"chatter_day\""
+ },
+ {
+  "id": "taxi_lines_chatter_night",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "25 lines, group \"chatter_night\""
+ },
+ {
+  "id": "taxi_lines_smooth",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"smooth\""
+ },
+ {
+  "id": "taxi_lines_rough",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "25 lines, group \"rough\""
+ },
+ {
+  "id": "taxi_lines_crash",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"crash\""
+ },
+ {
+  "id": "taxi_lines_police",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "20 lines, group \"police\""
+ },
+ {
+  "id": "taxi_lines_tip",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"tip\""
+ },
+ {
+  "id": "taxi_lines_no_tip",
+  "file": "taxi_lines.json",
+  "kind": "taxi_lines",
+  "where_used": "Copper Cab passenger seat, during taxi shifts",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "10 lines, group \"no_tip\""
+ },
+ {
+  "id": "passersby_idle_city",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "25 lines, group \"idle_city\""
+ },
+ {
+  "id": "passersby_idle_port",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"idle_port\""
+ },
+ {
+  "id": "passersby_idle_beach",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "10 lines, group \"idle_beach\""
+ },
+ {
+  "id": "passersby_idle_airport",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "10 lines, group \"idle_airport\""
+ },
+ {
+  "id": "passersby_idle_night",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"idle_night\""
+ },
+ {
+  "id": "passersby_bumped",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"bumped\""
+ },
+ {
+  "id": "passersby_gun_drawn",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"gun_drawn\""
+ },
+ {
+  "id": "passersby_shots_nearby",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"shots_nearby\""
+ },
+ {
+  "id": "passersby_car_near_miss",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"car_near_miss\""
+ },
+ {
+  "id": "passersby_player_wanted",
+  "file": "passersby.json",
+  "kind": "passerby_remarks",
+  "where_used": "People on the streets, port, beach and airport",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "15 lines, group \"player_wanted\""
+ },
+ {
+  "id": "police_radio",
+  "file": "police_radio.json",
+  "kind": "police_radio",
+  "where_used": "Radio line on screen while wanted",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "60 calls keyed by event"
+ },
+ {
+  "id": "news",
+  "file": "news.json",
+  "kind": "news",
+  "where_used": "Phone, radio bulletins, newspapers in the world (text only)",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "40 items, each with a trigger"
+ },
+ {
+  "id": "radio_ksun",
+  "file": "radio.json",
+  "kind": "radio_station",
+  "where_used": "Car, boat and penthouse radio",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "KSUN Sundown Gold 98.4 FM: Dusty desert country: slide guitar, slow shuffle, brushed drums, pedal steel. Songs about trucks and leaving."
+ },
+ {
+  "id": "radio_tide",
+  "file": "radio.json",
+  "kind": "radio_station",
+  "where_used": "Car, boat and penthouse radio",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "The Tide 101.7 FM: Late-night harbour jazz and lounge: upright bass, soft brushes, muted trumpet, a piano bar at closing time."
+ },
+ {
+  "id": "radio_static",
+  "file": "radio.json",
+  "kind": "radio_station",
+  "where_used": "Car, boat and penthouse radio",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Static 88 88.1 FM: Garage punk and scrappy indie from a bedroom studio: fuzzed guitars, fast drums, songs under two minutes."
+ },
+ {
+  "id": "radio_talk1140",
+  "file": "radio.json",
+  "kind": "radio_station",
+  "where_used": "Car, boat and penthouse radio",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Ashford Talk 1140 1140 AM: Talk radio between short brassy stingers and a news jingle; hold music that is mostly a single cheerful chord."
+ },
+ {
+  "id": "radio_mirage",
+  "file": "radio.json",
+  "kind": "radio_station",
+  "where_used": "Car, boat and penthouse radio",
+  "real_size_metres": null,
+  "colours": null,
+  "notes": "Mirage FM 104.2 FM: Glossy synth-pop and slow electronic dance: pulsing bass, shimmering pads, a beat for driving at night with the windows down."
+ }
+]

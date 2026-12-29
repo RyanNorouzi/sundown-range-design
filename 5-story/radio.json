@@ -1,0 +1,202 @@
+{
+  "about": "Five radio stations for the car, boats and penthouse. Text only: the host lines and adverts appear as subtitles between tracks. 'music' describes the style so the sound agent's loops can be matched to a station; it names no real artist or song. Every line under 90 characters. Advertisers are businesses already in the game (city SHOPS, the jobs, the airlines in airport/liveries.js) or invented here.",
+  "stations": [
+    {
+      "id": "ksun",
+      "name": "KSUN Sundown Gold",
+      "frequency": "98.4 FM",
+      "music": "Dusty desert country: slide guitar, slow shuffle, brushed drums, pedal steel. Songs about trucks and leaving.",
+      "idents": [
+        "KSUN, Sundown Gold, 98.4. Songs older than the highway, and kinder.",
+        "You're on KSUN. If your radio's dusty, you're tuned in right.",
+        "98.4, Sundown Gold. We don't play new music. We wait till it's old."
+      ],
+      "hosts": [
+        {
+          "name": "Lyle Pruett",
+          "voice": "Slow, warm, folksy. Long pauses. Every story starts with a relative and ends nowhere.",
+          "lines": [
+            "Evening, drivers. Lyle Pruett here, and the sun's going down like it means it.",
+            "My granddad drove this highway in a truck with no doors. Said it was 'airy'.",
+            "That one was about a man who lost his dog and his truck. Got the dog back.",
+            "Heat's up to a hundred and four. Dogs are lying in the shade, and so am I.",
+            "Somebody robbed a bar out east last night. Sad. Good jukebox in that place.",
+            "If you're out there with a broken heart and a full tank, this one's yours.",
+            "Folks keep calling about tanks on the highway. Army tanks. Drive careful, now.",
+            "Here's one for the night shift at the port. Those cranes need a song too.",
+            "I had a horse called Thursday once. Never came when you called it. Like Thursdays.",
+            "Lyle Pruett, KSUN. Keep your eyes on the road and your hands on something steady.",
+            "They say the bank lost two million. I've lost my glasses. We all lose things.",
+            "Next song's a slow one. Like me. Like this town in August."
+          ]
+        }
+      ],
+      "adverts": [
+        { "advertiser": "Redrock Diner", "lines": ["Redrock Diner. Open all night, on the Boulevard.", "Pie so good the cops come in off-duty. And on-duty.", "Redrock. Bring your appetite. Leave your troubles in the car park."] },
+        { "advertiser": "Pico Hardware", "lines": ["Pico Hardware. Hammers, hinges and locks that actually lock.", "This month: deadbolts at half price. Ask why. We won't tell you.", "Pico. If it's broken, we sell the bit. If it's you, try the diner."] },
+        { "advertiser": "Sierra Surplus", "lines": ["Sierra Surplus. Boots, tents and jackets the army didn't miss.", "Everything's genuine. Where it came from is a long story.", "Sierra Surplus, on the edge of town. Cash preferred. Questions not."] },
+        { "advertiser": "Desert Sun Railway", "lines": ["The Desert Sun Railway. Salt Creek to Coyote Wells, ten dollars.", "No traffic. No roadblocks. Just the desert going by at its own pace.", "Desert Sun. Sit down, look out, get off. That's the whole timetable."] }
+      ]
+    },
+    {
+      "id": "tide",
+      "name": "The Tide",
+      "frequency": "101.7 FM",
+      "music": "Late-night harbour jazz and lounge: upright bass, soft brushes, muted trumpet, a piano bar at closing time.",
+      "idents": [
+        "101.7, The Tide. Music for the hour when the port goes quiet.",
+        "The Tide. Low, slow, and coming in.",
+        "You're listening to The Tide, from a small room near a big sea."
+      ],
+      "hosts": [
+        {
+          "name": "Marguerite Bell",
+          "voice": "Velvet, unhurried, poetic. Reads the shipping forecast like a love letter.",
+          "lines": [
+            "Good evening, Ashford. Marguerite Bell, with the lights of the bay for company.",
+            "The forecast: wind from the west, fog by four, and sweet regret by five.",
+            "A freighter's been at the quay three days. Ships wait for things. So do we.",
+            "This next piece sounds like rain on a crane. That's a compliment.",
+            "Corvane, Ostrea, Halbrecht. Even the container lines sound like poetry tonight.",
+            "Somewhere a taxi is driving slowly. I like to think it's playing this.",
+            "There were sirens over the viaduct an hour ago. Gone now. Like everything.",
+            "The lighthouse blinks. It doesn't know why. It just keeps faith.",
+            "To the night shift at Shed 4: you're not invisible. I see you. In spirit.",
+            "Pour something. Sit by the window. Let the city do the talking for once.",
+            "Marguerite Bell, The Tide. The sea comes in, the sea goes out, the music stays.",
+            "Someone called to ask if the bank robbers listen. Darling, everyone listens."
+          ]
+        }
+      ],
+      "adverts": [
+        { "advertiser": "Halcyon Hotel", "lines": ["The Halcyon Hotel. Rooms with a view of the bay. And of your choices.", "Room service until three. Discretion until forever.", "The Halcyon. Stay the night. Nobody needs to know which night."] },
+        { "advertiser": "Bay Supply Co.", "lines": ["Bay Supply Co. Fuel, rope, lemons. Brought alongside, never inside.", "Ships at anchor? We come to you, in a boat, with a clipboard.", "Bay Supply Co., at the marina. Hiring runners. Must not fear water."] },
+        { "advertiser": "Moonrise Cafe", "lines": ["Moonrise Cafe. Coffee for people who are still up, or already up.", "Try the midnight toast. It's toast. At midnight. It's wonderful.", "Moonrise. We're open when you are."] },
+        { "advertiser": "Vespera", "lines": ["Vespera. Evening flights from Sundown Regional, gate six.", "Leave the desert behind. Come back when it's cooled down.", "Vespera. The sunset looks better from above."] }
+      ]
+    },
+    {
+      "id": "static",
+      "name": "Static 88",
+      "frequency": "88.1 FM",
+      "music": "Garage punk and scrappy indie from a bedroom studio: fuzzed guitars, fast drums, songs under two minutes.",
+      "idents": [
+        "Static 88! Broadcasting from a garage, legally, we think.",
+        "88.1 Static. Turn it up. Then turn it up again. Then call a doctor.",
+        "This is Static 88. Our transmitter is a toaster with ambition."
+      ],
+      "hosts": [
+        {
+          "name": "Pip Arden",
+          "voice": "Fast, excitable, half of everything is a rant about landlords.",
+          "lines": [
+            "Static 88! That was 'Rent Is A Crime' by The Overdrafts. Facts.",
+            "Somebody robbed a bank today. Not us. We can't afford the bus there.",
+            "Shout out to whoever drove a truck with rockets on it past our garage. Rude.",
+            "Our landlord put the rent up. The garage now costs more than a car. In it.",
+            "Next song's ninety seconds long. If it was longer it'd be jazz.",
+            "Gig on Saturday at the Ironwood Tavern. Bring earplugs. Bring friends. Bring bail."
+          ]
+        },
+        {
+          "name": "Ozzie Venn",
+          "voice": "Deadpan, slow, the straight man. Disagrees with Pip about everything, kindly.",
+          "lines": [
+            "Pip, it was a bank. Banks are allowed to be robbed. That's how they know they're banks.",
+            "That band recorded their album in a lift at Halcyon Tower. You can hear floor twelve.",
+            "We got a letter. It says 'turn it down'. It's from the sea.",
+            "I'd like to dedicate this to the police helicopter. It's been above us all week.",
+            "Weather: hot. Traffic: angry. Static 88: still here. Somehow.",
+            "That's all for this hour. The toaster needs a rest."
+          ]
+        }
+      ],
+      "adverts": [
+        { "advertiser": "Dune Records", "lines": ["Dune Records. Vinyl, tapes, and opinions. Mostly opinions.", "We've got that album you lost in a breakup. Twice.", "Dune Records. If we don't have it, it was bad anyway."] },
+        { "advertiser": "Ninefold Noodles", "lines": ["Ninefold Noodles. Spicy, hot, and open until somebody stops us.", "Try the number nine. Nobody's finished the number nine.", "Ninefold. Slurp loudly. It's polite here."] },
+        { "advertiser": "Copper Cab", "lines": ["Copper Cab is hiring drivers! Must have a licence. Or a car. Or both.", "Smooth hands, big tips. Rough hands, a long walk home.", "Copper Cab. Ask for Rollo. Actually, he'll find you."] },
+        { "advertiser": "Atlas Laundry", "lines": ["Atlas Laundry. Wash, dry, fold, and never ask about the stains.", "Open twenty-four hours, because trouble keeps odd hours.", "Atlas Laundry. Your clothes will be clean. Your past is your business."] }
+      ]
+    },
+    {
+      "id": "talk1140",
+      "name": "Ashford Talk 1140",
+      "frequency": "1140 AM",
+      "music": "Talk radio between short brassy stingers and a news jingle; hold music that is mostly a single cheerful chord.",
+      "idents": [
+        "Ashford Talk 1140. The city's voice. Usually shouting.",
+        "1140 AM. Talk, news, and callers who should probably be asleep.",
+        "You're listening to Ashford Talk. Opinions are free. Ours are louder."
+      ],
+      "hosts": [
+        {
+          "name": "Gordon Thale",
+          "voice": "Indignant, theatrical, always 'just asking questions'. Loves the word 'frankly'.",
+          "lines": [
+            "Gordon Thale, Ashford Talk. Frankly, I've had it with this city. Lines are open.",
+            "A bank robbed. A bar robbed. A fort robbed. Who robs a fort? I'm asking.",
+            "They want to put a new crossing on Mesa St. Over my dead body. Or a car's.",
+            "Caller says there's a truck with rockets on the highway. Sir, that's the news.",
+            "I've got the sheriff's office on line two. They hung up. Frankly, rude.",
+            "Mr Quill from the bank says everything's fine. I've never felt less fine.",
+            "Frankly, the trains are too punctual. What are they hiding?",
+            "We'll be right back after this. Don't go anywhere. Especially not to the bank."
+          ]
+        },
+        {
+          "name": "Callers",
+          "voice": "A rotating cast; each line is a different caller.",
+          "lines": [
+            "Hi Gordon. My neighbour's helicopter is too loud. It's the police one. Every night.",
+            "Gordon, I saw the bank robbers. They paid for a train ticket. Polite, I thought.",
+            "Hello? Am I on? I just want to say the gulls at the beach are organised now.",
+            "Gordon, I work at the airport. Somebody parked on the runway. I'm still at work.",
+            "My son drives a cab. He says the tips are good if you don't hit things.",
+            "Gordon, about the tanks. Do I need a permit to have one in my drive? Asking for me."
+          ]
+        }
+      ],
+      "adverts": [
+        { "advertiser": "Ashford Savings & Trust", "lines": ["Ashford Savings & Trust. Your money is safe with us. Mostly in the building.", "Talk to Mr Quill about our new 'Flexible Futures' account.", "Ashford Savings & Trust. A vault you can believe in. On Thursdays, especially."] },
+        { "advertiser": "Lumen Pharmacy", "lines": ["Lumen Pharmacy. For headaches, heartaches and helicopter noise.", "Ask our pharmacist. She's seen worse. She's seen this city.", "Lumen Pharmacy, open late. Feel better. Or at least feel less."] },
+        { "advertiser": "Fort Redmesa recruiting", "lines": ["The 4th Desert Armored Brigade. Iron in the Sun.", "Learn a trade. See the desert. See more of the desert.", "Visit Fort Redmesa's gate today. Visitor passes available. Not cheap."] },
+        { "advertiser": "Ashford Parcel", "lines": ["Ashford Parcel. On time, undented, or we'll hear about it from Gus.", "Shed 4 on the docks. Drivers wanted. Rule one: show up.", "Ashford Parcel. We don't ask what's in the box. You shouldn't either."] }
+      ]
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage FM",
+      "frequency": "104.2 FM",
+      "music": "Glossy synth-pop and slow electronic dance: pulsing bass, shimmering pads, a beat for driving at night with the windows down.",
+      "idents": [
+        "Mirage FM, 104.2. Live from the highway, where the lights never sleep.",
+        "104.2 Mirage. Night drives, neon, no speed limit on the beat.",
+        "Mirage FM. If you can see it shimmering, you're nearly there."
+      ],
+      "hosts": [
+        {
+          "name": "Nadia Starling",
+          "voice": "Smooth, playful, a whisper that knows a secret. Speaks to one listener at a time.",
+          "lines": [
+            "Nadia Starling, Mirage FM. It's late, you're driving, and this one's for you.",
+            "The desert at night is just the city with the volume turned down.",
+            "Somebody out there is being chased right now. Here's a song with a fast beat.",
+            "Lights on the highway, lights in the sky. One of them's a police helicopter. Wave.",
+            "This track was made for a car with the windows down and a reason to leave.",
+            "Live from near the Velvet Mirage. No, you can't come in. Well. Maybe.",
+            "If you've just done something you shouldn't, take the coast road. It's prettier.",
+            "The city's a mirror ball tonight. Spin with it.",
+            "Text me your dedications. I won't read them. But I'll feel them.",
+            "Nadia Starling. Mirage FM. Stay out of trouble. Or at least make it look good."
+          ]
+        }
+      ],
+      "adverts": [
+        { "advertiser": "Velvet Mirage", "lines": ["The Velvet Mirage. Off the highway, open till late.", "Drinks at the bar. Bottle service at the rope. Music that doesn't stop.", "Velvet Mirage. Dress code: arrive. Gun code: don't."] },
+        { "advertiser": "Northstar Gym", "lines": ["Northstar Gym. Get fit. Get strong. Get away from the police faster.", "Open twenty-four hours. Our treadmills have seen everything.", "Northstar. Your new body is waiting. It's just under the old one."] },
+        { "advertiser": "Arroyo Airways", "lines": ["Arroyo Airways. Daily departures from Sundown Regional.", "Free biscuit on every flight. Loyalty has been built on less.", "Arroyo Airways. Up, over, and away from it all."] },
+        { "advertiser": "Halcyon Tower Residences", "lines": ["Halcyon Tower. A penthouse with a terrace, a hot tub, and a safe.", "Live above it all. Twenty-four floors above it all.", "Halcyon Tower. Wake up somewhere spectacular. Remember how later."] }
+      ]
+    }
+  ]
+}

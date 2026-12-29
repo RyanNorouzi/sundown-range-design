@@ -1,0 +1,3962 @@
+[
+ {
+  "id": "copper-cab-logo",
+  "file": "copper-cab/copper-cab-logo.svg",
+  "kind": "logo",
+  "brand": "Copper Cab",
+  "business": "taxi firm",
+  "era": "1974, repainted often",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Copper Cab office and rank in Ashford City; taxi job; airport minibus.",
+  "real_size_metres": null,
+  "colours": [
+   "#b8642e",
+   "#17140f",
+   "#f1e3c0"
+  ],
+  "notes": "Disc with a checker belt, the way 1970s cab firms marked their doors. Italic Arial Black, never set straight.",
+  "bytes": 3014,
+  "problems": []
+ },
+ {
+  "id": "copper-cab-sign",
+  "file": "copper-cab/copper-cab-sign.svg",
+  "kind": "sign",
+  "brand": "Copper Cab",
+  "business": "taxi firm",
+  "era": "1974, repainted often",
+  "where_used": "shopfront fascia over the entrance. Copper Cab office and rank in Ashford City; taxi job; airport minibus.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#b8642e",
+   "#17140f",
+   "#f1e3c0"
+  ],
+  "notes": "",
+  "bytes": 16433,
+  "problems": []
+ },
+ {
+  "id": "copper-cab-hanging",
+  "file": "copper-cab/copper-cab-hanging.svg",
+  "kind": "hanging",
+  "brand": "Copper Cab",
+  "business": "taxi firm",
+  "era": "1974, repainted often",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Copper Cab office and rank in Ashford City; taxi job; airport minibus.",
+  "real_size_metres": [
+   0.68,
+   0.46
+  ],
+  "colours": [
+   "#b8642e",
+   "#17140f",
+   "#f1e3c0"
+  ],
+  "notes": "",
+  "bytes": 4673,
+  "problems": []
+ },
+ {
+  "id": "copper-cab-palette",
+  "file": "copper-cab/copper-cab-palette.svg",
+  "kind": "palette",
+  "brand": "Copper Cab",
+  "business": "taxi firm",
+  "era": "1974, repainted often",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#b8642e",
+   "#17140f",
+   "#f1e3c0"
+  ],
+  "notes": "",
+  "bytes": 8803,
+  "problems": []
+ },
+ {
+  "id": "copper-cab-vehicle",
+  "file": "copper-cab/copper-cab-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Copper Cab",
+  "business": "taxi firm",
+  "era": "1974, repainted often",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Copper Cab office and rank in Ashford City; taxi job; airport minibus.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#b8642e",
+   "#17140f",
+   "#f1e3c0"
+  ],
+  "notes": "",
+  "bytes": 21329,
+  "problems": []
+ },
+ {
+  "id": "ashford-parcel-logo",
+  "file": "ashford-parcel/ashford-parcel-logo.svg",
+  "kind": "logo",
+  "brand": "Ashford Parcel",
+  "business": "courier and parcel shops",
+  "era": "2012 rebrand",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Shed 4 courier depot, parcel-shop counters, the courier job vans.",
+  "real_size_metres": null,
+  "colours": [
+   "#1d2a44",
+   "#f6c21c",
+   "#ffffff"
+  ],
+  "notes": "Flat 2010s identity: an isometric box whose face becomes an arrow. Lowercase Arial bold wordmark.",
+  "bytes": 3763,
+  "problems": []
+ },
+ {
+  "id": "ashford-parcel-sign",
+  "file": "ashford-parcel/ashford-parcel-sign.svg",
+  "kind": "sign",
+  "brand": "Ashford Parcel",
+  "business": "courier and parcel shops",
+  "era": "2012 rebrand",
+  "where_used": "shopfront fascia over the entrance. Shed 4 courier depot, parcel-shop counters, the courier job vans.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1d2a44",
+   "#f6c21c",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 10388,
+  "problems": []
+ },
+ {
+  "id": "ashford-parcel-hanging",
+  "file": "ashford-parcel/ashford-parcel-hanging.svg",
+  "kind": "hanging",
+  "brand": "Ashford Parcel",
+  "business": "courier and parcel shops",
+  "era": "2012 rebrand",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Shed 4 courier depot, parcel-shop counters, the courier job vans.",
+  "real_size_metres": [
+   0.45,
+   0.62
+  ],
+  "colours": [
+   "#1d2a44",
+   "#f6c21c",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 4290,
+  "problems": []
+ },
+ {
+  "id": "ashford-parcel-palette",
+  "file": "ashford-parcel/ashford-parcel-palette.svg",
+  "kind": "palette",
+  "brand": "Ashford Parcel",
+  "business": "courier and parcel shops",
+  "era": "2012 rebrand",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1d2a44",
+   "#f6c21c",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 7955,
+  "problems": []
+ },
+ {
+  "id": "ashford-parcel-vehicle",
+  "file": "ashford-parcel/ashford-parcel-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Ashford Parcel",
+  "business": "courier and parcel shops",
+  "era": "2012 rebrand",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Shed 4 courier depot, parcel-shop counters, the courier job vans.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1d2a44",
+   "#f6c21c",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 11890,
+  "problems": []
+ },
+ {
+  "id": "bay-supply-logo",
+  "file": "bay-supply/bay-supply-logo.svg",
+  "kind": "logo",
+  "brand": "Bay Supply Co.",
+  "business": "chandlery and hardware merchant",
+  "era": "1961, hand-painted",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Harbour-side store near the port; supply runs.",
+  "real_size_metres": null,
+  "colours": [
+   "#1f4e5a",
+   "#efe4c8",
+   "#b3362c"
+  ],
+  "notes": "Sign-writer's job from 1961: rope ring and anchor, Georgia capitals with a red drop shadow, chipped paint.",
+  "bytes": 11737,
+  "problems": []
+ },
+ {
+  "id": "bay-supply-sign",
+  "file": "bay-supply/bay-supply-sign.svg",
+  "kind": "sign",
+  "brand": "Bay Supply Co.",
+  "business": "chandlery and hardware merchant",
+  "era": "1961, hand-painted",
+  "where_used": "shopfront fascia over the entrance. Harbour-side store near the port; supply runs.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1f4e5a",
+   "#efe4c8",
+   "#b3362c"
+  ],
+  "notes": "",
+  "bytes": 24878,
+  "problems": []
+ },
+ {
+  "id": "bay-supply-hanging",
+  "file": "bay-supply/bay-supply-hanging.svg",
+  "kind": "hanging",
+  "brand": "Bay Supply Co.",
+  "business": "chandlery and hardware merchant",
+  "era": "1961, hand-painted",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Harbour-side store near the port; supply runs.",
+  "real_size_metres": [
+   0.5,
+   0.62
+  ],
+  "colours": [
+   "#1f4e5a",
+   "#efe4c8",
+   "#b3362c"
+  ],
+  "notes": "",
+  "bytes": 6175,
+  "problems": []
+ },
+ {
+  "id": "bay-supply-palette",
+  "file": "bay-supply/bay-supply-palette.svg",
+  "kind": "palette",
+  "brand": "Bay Supply Co.",
+  "business": "chandlery and hardware merchant",
+  "era": "1961, hand-painted",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1f4e5a",
+   "#efe4c8",
+   "#b3362c"
+  ],
+  "notes": "",
+  "bytes": 9252,
+  "problems": []
+ },
+ {
+  "id": "bay-supply-vehicle",
+  "file": "bay-supply/bay-supply-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Bay Supply Co.",
+  "business": "chandlery and hardware merchant",
+  "era": "1961, hand-painted",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Harbour-side store near the port; supply runs.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1f4e5a",
+   "#efe4c8",
+   "#b3362c"
+  ],
+  "notes": "",
+  "bytes": 38191,
+  "problems": []
+ },
+ {
+  "id": "velvet-mirage-logo",
+  "file": "velvet-mirage/velvet-mirage-logo.svg",
+  "kind": "logo",
+  "brand": "Velvet Mirage",
+  "business": "nightclub and cocktail lounge",
+  "era": "1986 neon, kept alive",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. The club off the highway before the city (src/road/club).",
+  "real_size_metres": null,
+  "colours": [
+   "#2a0f2e",
+   "#e0338e",
+   "#f2c14e"
+  ],
+  "notes": "Mid-80s neon: a gold deco arch with heat-shimmer lines. Neon drawn as layered strokes, no filters.",
+  "bytes": 4950,
+  "problems": []
+ },
+ {
+  "id": "velvet-mirage-sign",
+  "file": "velvet-mirage/velvet-mirage-sign.svg",
+  "kind": "sign",
+  "brand": "Velvet Mirage",
+  "business": "nightclub and cocktail lounge",
+  "era": "1986 neon, kept alive",
+  "where_used": "shopfront fascia over the entrance. The club off the highway before the city (src/road/club).",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#2a0f2e",
+   "#e0338e",
+   "#f2c14e"
+  ],
+  "notes": "",
+  "bytes": 12907,
+  "problems": []
+ },
+ {
+  "id": "velvet-mirage-hanging",
+  "file": "velvet-mirage/velvet-mirage-hanging.svg",
+  "kind": "hanging",
+  "brand": "Velvet Mirage",
+  "business": "nightclub and cocktail lounge",
+  "era": "1986 neon, kept alive",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. The club off the highway before the city (src/road/club).",
+  "real_size_metres": [
+   0.56,
+   0.56
+  ],
+  "colours": [
+   "#2a0f2e",
+   "#e0338e",
+   "#f2c14e"
+  ],
+  "notes": "",
+  "bytes": 3306,
+  "problems": []
+ },
+ {
+  "id": "velvet-mirage-palette",
+  "file": "velvet-mirage/velvet-mirage-palette.svg",
+  "kind": "palette",
+  "brand": "Velvet Mirage",
+  "business": "nightclub and cocktail lounge",
+  "era": "1986 neon, kept alive",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#2a0f2e",
+   "#e0338e",
+   "#f2c14e"
+  ],
+  "notes": "",
+  "bytes": 8477,
+  "problems": []
+ },
+ {
+  "id": "velvet-mirage-vehicle",
+  "file": "velvet-mirage/velvet-mirage-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Velvet Mirage",
+  "business": "nightclub and cocktail lounge",
+  "era": "1986 neon, kept alive",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). The club off the highway before the city (src/road/club).",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#2a0f2e",
+   "#e0338e",
+   "#f2c14e"
+  ],
+  "notes": "",
+  "bytes": 21977,
+  "problems": []
+ },
+ {
+  "id": "arroyo-airways-logo",
+  "file": "arroyo-airways/arroyo-airways-logo.svg",
+  "kind": "logo",
+  "brand": "Arroyo Airways",
+  "business": "regional airline",
+  "era": "1994 identity",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Sundown Regional Airport: check-in desks, gates, catering trucks; matches the ARROYO AIRWAYS jet livery.",
+  "real_size_metres": null,
+  "colours": [
+   "#173a6b",
+   "#d4683a",
+   "#f3b63a"
+  ],
+  "notes": "Early-90s airline: a sun behind a terracotta swoosh that doubles as a dry riverbed. Wide italic capitals.",
+  "bytes": 2903,
+  "problems": []
+ },
+ {
+  "id": "arroyo-airways-sign",
+  "file": "arroyo-airways/arroyo-airways-sign.svg",
+  "kind": "sign",
+  "brand": "Arroyo Airways",
+  "business": "regional airline",
+  "era": "1994 identity",
+  "where_used": "shopfront fascia over the entrance. Sundown Regional Airport: check-in desks, gates, catering trucks; matches the ARROYO AIRWAYS jet livery.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#173a6b",
+   "#d4683a",
+   "#f3b63a"
+  ],
+  "notes": "",
+  "bytes": 5019,
+  "problems": []
+ },
+ {
+  "id": "arroyo-airways-hanging",
+  "file": "arroyo-airways/arroyo-airways-hanging.svg",
+  "kind": "hanging",
+  "brand": "Arroyo Airways",
+  "business": "regional airline",
+  "era": "1994 identity",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Sundown Regional Airport: check-in desks, gates, catering trucks; matches the ARROYO AIRWAYS jet livery.",
+  "real_size_metres": [
+   0.6,
+   0.34
+  ],
+  "colours": [
+   "#173a6b",
+   "#d4683a",
+   "#f3b63a"
+  ],
+  "notes": "",
+  "bytes": 5506,
+  "problems": []
+ },
+ {
+  "id": "arroyo-airways-palette",
+  "file": "arroyo-airways/arroyo-airways-palette.svg",
+  "kind": "palette",
+  "brand": "Arroyo Airways",
+  "business": "regional airline",
+  "era": "1994 identity",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#173a6b",
+   "#d4683a",
+   "#f3b63a"
+  ],
+  "notes": "",
+  "bytes": 8416,
+  "problems": []
+ },
+ {
+  "id": "arroyo-airways-vehicle",
+  "file": "arroyo-airways/arroyo-airways-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Arroyo Airways",
+  "business": "regional airline",
+  "era": "1994 identity",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Sundown Regional Airport: check-in desks, gates, catering trucks; matches the ARROYO AIRWAYS jet livery.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#173a6b",
+   "#d4683a",
+   "#f3b63a"
+  ],
+  "notes": "",
+  "bytes": 7272,
+  "problems": []
+ },
+ {
+  "id": "ashford-savings-logo",
+  "file": "ashford-savings/ashford-savings-logo.svg",
+  "kind": "logo",
+  "brand": "Ashford Savings & Trust",
+  "business": "bank",
+  "era": "1963 modernist refit",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. The bank in Ashford City (bank job); branch fascia, ATM lobby, cash van.",
+  "real_size_metres": null,
+  "colours": [
+   "#1e4a3a",
+   "#e7e1d2",
+   "#b8923a"
+  ],
+  "notes": "Arch of seven stones with a bronze keystone: safe, old, solid. Tracked Georgia capitals, bronze on stone.",
+  "bytes": 8406,
+  "problems": []
+ },
+ {
+  "id": "ashford-savings-sign",
+  "file": "ashford-savings/ashford-savings-sign.svg",
+  "kind": "sign",
+  "brand": "Ashford Savings & Trust",
+  "business": "bank",
+  "era": "1963 modernist refit",
+  "where_used": "shopfront fascia over the entrance. The bank in Ashford City (bank job); branch fascia, ATM lobby, cash van.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1e4a3a",
+   "#e7e1d2",
+   "#b8923a"
+  ],
+  "notes": "",
+  "bytes": 8836,
+  "problems": []
+ },
+ {
+  "id": "ashford-savings-hanging",
+  "file": "ashford-savings/ashford-savings-hanging.svg",
+  "kind": "hanging",
+  "brand": "Ashford Savings & Trust",
+  "business": "bank",
+  "era": "1963 modernist refit",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. The bank in Ashford City (bank job); branch fascia, ATM lobby, cash van.",
+  "real_size_metres": [
+   0.5,
+   0.56
+  ],
+  "colours": [
+   "#1e4a3a",
+   "#e7e1d2",
+   "#b8923a"
+  ],
+  "notes": "",
+  "bytes": 4461,
+  "problems": []
+ },
+ {
+  "id": "ashford-savings-palette",
+  "file": "ashford-savings/ashford-savings-palette.svg",
+  "kind": "palette",
+  "brand": "Ashford Savings & Trust",
+  "business": "bank",
+  "era": "1963 modernist refit",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1e4a3a",
+   "#e7e1d2",
+   "#b8923a"
+  ],
+  "notes": "",
+  "bytes": 10018,
+  "problems": []
+ },
+ {
+  "id": "ashford-savings-vehicle",
+  "file": "ashford-savings/ashford-savings-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Ashford Savings & Trust",
+  "business": "bank",
+  "era": "1963 modernist refit",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). The bank in Ashford City (bank job); branch fascia, ATM lobby, cash van.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1e4a3a",
+   "#e7e1d2",
+   "#b8923a"
+  ],
+  "notes": "",
+  "bytes": 20424,
+  "problems": []
+ },
+ {
+  "id": "ironwood-tavern-logo",
+  "file": "ironwood-tavern/ironwood-tavern-logo.svg",
+  "kind": "logo",
+  "brand": "Ironwood Tavern",
+  "business": "bar",
+  "era": "1978, carved and gilded",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Bar with guards (bar jobs); matches the IRONWOOD TAVERN flyer already on city walls.",
+  "real_size_metres": null,
+  "colours": [
+   "#3b2618",
+   "#d99a3e",
+   "#2f5a3a"
+  ],
+  "notes": "Carved-board bar sign: a gnarled desert ironwood tree, gilded Georgia capitals on dark planks.",
+  "bytes": 12491,
+  "problems": []
+ },
+ {
+  "id": "ironwood-tavern-sign",
+  "file": "ironwood-tavern/ironwood-tavern-sign.svg",
+  "kind": "sign",
+  "brand": "Ironwood Tavern",
+  "business": "bar",
+  "era": "1978, carved and gilded",
+  "where_used": "shopfront fascia over the entrance. Bar with guards (bar jobs); matches the IRONWOOD TAVERN flyer already on city walls.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#3b2618",
+   "#d99a3e",
+   "#2f5a3a"
+  ],
+  "notes": "",
+  "bytes": 20901,
+  "problems": []
+ },
+ {
+  "id": "ironwood-tavern-hanging",
+  "file": "ironwood-tavern/ironwood-tavern-hanging.svg",
+  "kind": "hanging",
+  "brand": "Ironwood Tavern",
+  "business": "bar",
+  "era": "1978, carved and gilded",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Bar with guards (bar jobs); matches the IRONWOOD TAVERN flyer already on city walls.",
+  "real_size_metres": [
+   0.56,
+   0.6
+  ],
+  "colours": [
+   "#3b2618",
+   "#d99a3e",
+   "#2f5a3a"
+  ],
+  "notes": "",
+  "bytes": 5455,
+  "problems": []
+ },
+ {
+  "id": "ironwood-tavern-palette",
+  "file": "ironwood-tavern/ironwood-tavern-palette.svg",
+  "kind": "palette",
+  "brand": "Ironwood Tavern",
+  "business": "bar",
+  "era": "1978, carved and gilded",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#3b2618",
+   "#d99a3e",
+   "#2f5a3a"
+  ],
+  "notes": "",
+  "bytes": 9152,
+  "problems": []
+ },
+ {
+  "id": "ironwood-tavern-vehicle",
+  "file": "ironwood-tavern/ironwood-tavern-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Ironwood Tavern",
+  "business": "bar",
+  "era": "1978, carved and gilded",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Bar with guards (bar jobs); matches the IRONWOOD TAVERN flyer already on city walls.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#3b2618",
+   "#d99a3e",
+   "#2f5a3a"
+  ],
+  "notes": "",
+  "bytes": 22001,
+  "problems": []
+ },
+ {
+  "id": "grounded-coffee-logo",
+  "file": "grounded-coffee/grounded-coffee-logo.svg",
+  "kind": "logo",
+  "brand": "Grounded Coffee",
+  "business": "coffee bar",
+  "era": "2017",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Coffee bar (the GROUNDED COFFEE sign in the game); cart at the airport.",
+  "real_size_metres": null,
+  "colours": [
+   "#26231f",
+   "#f4f1ea",
+   "#c45a3b"
+  ],
+  "notes": "Line-art horizon with a bean rising like the sun. Thin lowercase Arial, lots of empty space.",
+  "bytes": 3671,
+  "problems": []
+ },
+ {
+  "id": "grounded-coffee-sign",
+  "file": "grounded-coffee/grounded-coffee-sign.svg",
+  "kind": "sign",
+  "brand": "Grounded Coffee",
+  "business": "coffee bar",
+  "era": "2017",
+  "where_used": "shopfront fascia over the entrance. Coffee bar (the GROUNDED COFFEE sign in the game); cart at the airport.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#26231f",
+   "#f4f1ea",
+   "#c45a3b"
+  ],
+  "notes": "",
+  "bytes": 6009,
+  "problems": []
+ },
+ {
+  "id": "grounded-coffee-hanging",
+  "file": "grounded-coffee/grounded-coffee-hanging.svg",
+  "kind": "hanging",
+  "brand": "Grounded Coffee",
+  "business": "coffee bar",
+  "era": "2017",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Coffee bar (the GROUNDED COFFEE sign in the game); cart at the airport.",
+  "real_size_metres": [
+   0.45,
+   0.45
+  ],
+  "colours": [
+   "#26231f",
+   "#f4f1ea",
+   "#c45a3b"
+  ],
+  "notes": "",
+  "bytes": 1127,
+  "problems": []
+ },
+ {
+  "id": "grounded-coffee-palette",
+  "file": "grounded-coffee/grounded-coffee-palette.svg",
+  "kind": "palette",
+  "brand": "Grounded Coffee",
+  "business": "coffee bar",
+  "era": "2017",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#26231f",
+   "#f4f1ea",
+   "#c45a3b"
+  ],
+  "notes": "",
+  "bytes": 8960,
+  "problems": []
+ },
+ {
+  "id": "grounded-coffee-vehicle",
+  "file": "grounded-coffee/grounded-coffee-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Grounded Coffee",
+  "business": "coffee bar",
+  "era": "2017",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Coffee bar (the GROUNDED COFFEE sign in the game); cart at the airport.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#26231f",
+   "#f4f1ea",
+   "#c45a3b"
+  ],
+  "notes": "",
+  "bytes": 6479,
+  "problems": []
+ },
+ {
+  "id": "halcyon-hotel-logo",
+  "file": "halcyon-hotel/halcyon-hotel-logo.svg",
+  "kind": "logo",
+  "brand": "Halcyon Hotel",
+  "business": "old city hotel",
+  "era": "1960s enamel, from a 1931 house",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. The old Halcyon Hotel (its ghost sign is already painted on city brick); hotel shuttle.",
+  "real_size_metres": null,
+  "colours": [
+   "#1c2a44",
+   "#e8dfc8",
+   "#7a2b20"
+  ],
+  "notes": "Halcyon means kingfisher: a diving kingfisher in a lozenge. Navy, cream and maroon match the ghost sign.",
+  "bytes": 5504,
+  "problems": []
+ },
+ {
+  "id": "halcyon-hotel-sign",
+  "file": "halcyon-hotel/halcyon-hotel-sign.svg",
+  "kind": "sign",
+  "brand": "Halcyon Hotel",
+  "business": "old city hotel",
+  "era": "1960s enamel, from a 1931 house",
+  "where_used": "shopfront fascia over the entrance. The old Halcyon Hotel (its ghost sign is already painted on city brick); hotel shuttle.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1c2a44",
+   "#e8dfc8",
+   "#7a2b20"
+  ],
+  "notes": "",
+  "bytes": 11651,
+  "problems": []
+ },
+ {
+  "id": "halcyon-hotel-hanging",
+  "file": "halcyon-hotel/halcyon-hotel-hanging.svg",
+  "kind": "hanging",
+  "brand": "Halcyon Hotel",
+  "business": "old city hotel",
+  "era": "1960s enamel, from a 1931 house",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. The old Halcyon Hotel (its ghost sign is already painted on city brick); hotel shuttle.",
+  "real_size_metres": [
+   0.48,
+   0.52
+  ],
+  "colours": [
+   "#1c2a44",
+   "#e8dfc8",
+   "#7a2b20"
+  ],
+  "notes": "",
+  "bytes": 3905,
+  "problems": []
+ },
+ {
+  "id": "halcyon-hotel-palette",
+  "file": "halcyon-hotel/halcyon-hotel-palette.svg",
+  "kind": "palette",
+  "brand": "Halcyon Hotel",
+  "business": "old city hotel",
+  "era": "1960s enamel, from a 1931 house",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1c2a44",
+   "#e8dfc8",
+   "#7a2b20"
+  ],
+  "notes": "",
+  "bytes": 8573,
+  "problems": []
+ },
+ {
+  "id": "halcyon-hotel-vehicle",
+  "file": "halcyon-hotel/halcyon-hotel-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Halcyon Hotel",
+  "business": "old city hotel",
+  "era": "1960s enamel, from a 1931 house",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). The old Halcyon Hotel (its ghost sign is already painted on city brick); hotel shuttle.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1c2a44",
+   "#e8dfc8",
+   "#7a2b20"
+  ],
+  "notes": "",
+  "bytes": 19040,
+  "problems": []
+ },
+ {
+  "id": "ashford-port-logo",
+  "file": "ashford-port/ashford-port-logo.svg",
+  "kind": "logo",
+  "brand": "Ashford Port",
+  "business": "port authority",
+  "era": "fixed logo; signage 2000s",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Container port gates, harbour office, port service trucks; harbour-runner job.",
+  "real_size_metres": null,
+  "colours": [
+   "#2c6480",
+   "#ffffff",
+   "#e8762b"
+  ],
+  "notes": "The fixed in-game logo: white A over waves on blue #2c6480. Drawn here, not changed.",
+  "bytes": 5946,
+  "problems": []
+ },
+ {
+  "id": "ashford-port-sign",
+  "file": "ashford-port/ashford-port-sign.svg",
+  "kind": "sign",
+  "brand": "Ashford Port",
+  "business": "port authority",
+  "era": "fixed logo; signage 2000s",
+  "where_used": "shopfront fascia over the entrance. Container port gates, harbour office, port service trucks; harbour-runner job.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#2c6480",
+   "#ffffff",
+   "#e8762b"
+  ],
+  "notes": "",
+  "bytes": 10367,
+  "problems": []
+ },
+ {
+  "id": "ashford-port-hanging",
+  "file": "ashford-port/ashford-port-hanging.svg",
+  "kind": "hanging",
+  "brand": "Ashford Port",
+  "business": "port authority",
+  "era": "fixed logo; signage 2000s",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Container port gates, harbour office, port service trucks; harbour-runner job.",
+  "real_size_metres": [
+   0.7,
+   0.3
+  ],
+  "colours": [
+   "#2c6480",
+   "#ffffff",
+   "#e8762b"
+  ],
+  "notes": "",
+  "bytes": 6859,
+  "problems": []
+ },
+ {
+  "id": "ashford-port-palette",
+  "file": "ashford-port/ashford-port-palette.svg",
+  "kind": "palette",
+  "brand": "Ashford Port",
+  "business": "port authority",
+  "era": "fixed logo; signage 2000s",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#2c6480",
+   "#ffffff",
+   "#e8762b"
+  ],
+  "notes": "",
+  "bytes": 8423,
+  "problems": []
+ },
+ {
+  "id": "ashford-port-vehicle",
+  "file": "ashford-port/ashford-port-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Ashford Port",
+  "business": "port authority",
+  "era": "fixed logo; signage 2000s",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Container port gates, harbour office, port service trucks; harbour-runner job.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#2c6480",
+   "#ffffff",
+   "#e8762b"
+  ],
+  "notes": "",
+  "bytes": 12230,
+  "problems": []
+ },
+ {
+  "id": "lucky-spoon-logo",
+  "file": "lucky-spoon/lucky-spoon-logo.svg",
+  "kind": "logo",
+  "brand": "Lucky Spoon Diner",
+  "business": "diner",
+  "era": "1962 googie",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Roadside diner on the desert highway and a city corner branch.",
+  "real_size_metres": null,
+  "colours": [
+   "#c8202f",
+   "#fbf0d9",
+   "#2bb3b1"
+  ],
+  "notes": "Space-age 1962: turquoise boomerang, starbursts, a tilted spoon; Georgia bold italic with white outline.",
+  "bytes": 5562,
+  "problems": []
+ },
+ {
+  "id": "lucky-spoon-sign",
+  "file": "lucky-spoon/lucky-spoon-sign.svg",
+  "kind": "sign",
+  "brand": "Lucky Spoon Diner",
+  "business": "diner",
+  "era": "1962 googie",
+  "where_used": "shopfront fascia over the entrance. Roadside diner on the desert highway and a city corner branch.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#c8202f",
+   "#fbf0d9",
+   "#2bb3b1"
+  ],
+  "notes": "",
+  "bytes": 8861,
+  "problems": []
+ },
+ {
+  "id": "lucky-spoon-hanging",
+  "file": "lucky-spoon/lucky-spoon-hanging.svg",
+  "kind": "hanging",
+  "brand": "Lucky Spoon Diner",
+  "business": "diner",
+  "era": "1962 googie",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Roadside diner on the desert highway and a city corner branch.",
+  "real_size_metres": [
+   0.55,
+   0.6
+  ],
+  "colours": [
+   "#c8202f",
+   "#fbf0d9",
+   "#2bb3b1"
+  ],
+  "notes": "",
+  "bytes": 2967,
+  "problems": []
+ },
+ {
+  "id": "lucky-spoon-palette",
+  "file": "lucky-spoon/lucky-spoon-palette.svg",
+  "kind": "palette",
+  "brand": "Lucky Spoon Diner",
+  "business": "diner",
+  "era": "1962 googie",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#c8202f",
+   "#fbf0d9",
+   "#2bb3b1"
+  ],
+  "notes": "",
+  "bytes": 9161,
+  "problems": []
+ },
+ {
+  "id": "lucky-spoon-vehicle",
+  "file": "lucky-spoon/lucky-spoon-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Lucky Spoon Diner",
+  "business": "diner",
+  "era": "1962 googie",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Roadside diner on the desert highway and a city corner branch.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#c8202f",
+   "#fbf0d9",
+   "#2bb3b1"
+  ],
+  "notes": "",
+  "bytes": 16235,
+  "problems": []
+ },
+ {
+  "id": "mesa-moon-logo",
+  "file": "mesa-moon/mesa-moon-logo.svg",
+  "kind": "logo",
+  "brand": "Mesa Moon Diner",
+  "business": "24-hour diner",
+  "era": "1984 neon",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. All-night diner on the highway at the city edge; lit at night.",
+  "real_size_metres": null,
+  "colours": [
+   "#14183a",
+   "#ff4f9a",
+   "#3ee8f0"
+  ],
+  "notes": "Neon on a dark raceway box: crescent moon over a mesa, monoline capitals. Readable at night first.",
+  "bytes": 5662,
+  "problems": []
+ },
+ {
+  "id": "mesa-moon-sign",
+  "file": "mesa-moon/mesa-moon-sign.svg",
+  "kind": "sign",
+  "brand": "Mesa Moon Diner",
+  "business": "24-hour diner",
+  "era": "1984 neon",
+  "where_used": "shopfront fascia over the entrance. All-night diner on the highway at the city edge; lit at night.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#14183a",
+   "#ff4f9a",
+   "#3ee8f0"
+  ],
+  "notes": "",
+  "bytes": 9258,
+  "problems": []
+ },
+ {
+  "id": "mesa-moon-hanging",
+  "file": "mesa-moon/mesa-moon-hanging.svg",
+  "kind": "hanging",
+  "brand": "Mesa Moon Diner",
+  "business": "24-hour diner",
+  "era": "1984 neon",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. All-night diner on the highway at the city edge; lit at night.",
+  "real_size_metres": [
+   0.6,
+   0.4
+  ],
+  "colours": [
+   "#14183a",
+   "#ff4f9a",
+   "#3ee8f0"
+  ],
+  "notes": "",
+  "bytes": 2725,
+  "problems": []
+ },
+ {
+  "id": "mesa-moon-palette",
+  "file": "mesa-moon/mesa-moon-palette.svg",
+  "kind": "palette",
+  "brand": "Mesa Moon Diner",
+  "business": "24-hour diner",
+  "era": "1984 neon",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#14183a",
+   "#ff4f9a",
+   "#3ee8f0"
+  ],
+  "notes": "",
+  "bytes": 8036,
+  "problems": []
+ },
+ {
+  "id": "mesa-moon-vehicle",
+  "file": "mesa-moon/mesa-moon-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Mesa Moon Diner",
+  "business": "24-hour diner",
+  "era": "1984 neon",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). All-night diner on the highway at the city edge; lit at night.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#14183a",
+   "#ff4f9a",
+   "#3ee8f0"
+  ],
+  "notes": "",
+  "bytes": 10999,
+  "problems": []
+ },
+ {
+  "id": "two-forks-logo",
+  "file": "two-forks/two-forks-logo.svg",
+  "kind": "logo",
+  "brand": "Two Forks Diner",
+  "business": "diner",
+  "era": "2008 farmhouse revival",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Breakfast diner in the city; a food van at the port gate.",
+  "real_size_metres": null,
+  "colours": [
+   "#5c6b3a",
+   "#e9dcc0",
+   "#d9a521"
+  ],
+  "notes": "Rubber-stamp roundel with crossed forks; condensed Arial Black on kraft planks. Self-consciously old.",
+  "bytes": 4890,
+  "problems": []
+ },
+ {
+  "id": "two-forks-sign",
+  "file": "two-forks/two-forks-sign.svg",
+  "kind": "sign",
+  "brand": "Two Forks Diner",
+  "business": "diner",
+  "era": "2008 farmhouse revival",
+  "where_used": "shopfront fascia over the entrance. Breakfast diner in the city; a food van at the port gate.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#5c6b3a",
+   "#e9dcc0",
+   "#d9a521"
+  ],
+  "notes": "",
+  "bytes": 17991,
+  "problems": []
+ },
+ {
+  "id": "two-forks-hanging",
+  "file": "two-forks/two-forks-hanging.svg",
+  "kind": "hanging",
+  "brand": "Two Forks Diner",
+  "business": "diner",
+  "era": "2008 farmhouse revival",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Breakfast diner in the city; a food van at the port gate.",
+  "real_size_metres": [
+   0.5,
+   0.5
+  ],
+  "colours": [
+   "#5c6b3a",
+   "#e9dcc0",
+   "#d9a521"
+  ],
+  "notes": "",
+  "bytes": 5784,
+  "problems": []
+ },
+ {
+  "id": "two-forks-palette",
+  "file": "two-forks/two-forks-palette.svg",
+  "kind": "palette",
+  "brand": "Two Forks Diner",
+  "business": "diner",
+  "era": "2008 farmhouse revival",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#5c6b3a",
+   "#e9dcc0",
+   "#d9a521"
+  ],
+  "notes": "",
+  "bytes": 9239,
+  "problems": []
+ },
+ {
+  "id": "two-forks-vehicle",
+  "file": "two-forks/two-forks-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Two Forks Diner",
+  "business": "diner",
+  "era": "2008 farmhouse revival",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Breakfast diner in the city; a food van at the port gate.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#5c6b3a",
+   "#e9dcc0",
+   "#d9a521"
+  ],
+  "notes": "",
+  "bytes": 26312,
+  "problems": []
+ },
+ {
+  "id": "spin-city-logo",
+  "file": "spin-city/spin-city-logo.svg",
+  "kind": "logo",
+  "brand": "Spin City Coin Laundry",
+  "business": "laundromat",
+  "era": "1973",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Laundromat on a city side street; open late, lit inside.",
+  "real_size_metres": null,
+  "colours": [
+   "#f07c22",
+   "#5a3418",
+   "#f6d24a"
+  ],
+  "notes": "Early-70s: triple stripes that swoop, a washing-machine porthole, fat round monoline capitals.",
+  "bytes": 4956,
+  "problems": []
+ },
+ {
+  "id": "spin-city-sign",
+  "file": "spin-city/spin-city-sign.svg",
+  "kind": "sign",
+  "brand": "Spin City Coin Laundry",
+  "business": "laundromat",
+  "era": "1973",
+  "where_used": "shopfront fascia over the entrance. Laundromat on a city side street; open late, lit inside.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#f07c22",
+   "#5a3418",
+   "#f6d24a"
+  ],
+  "notes": "",
+  "bytes": 10732,
+  "problems": []
+ },
+ {
+  "id": "spin-city-hanging",
+  "file": "spin-city/spin-city-hanging.svg",
+  "kind": "hanging",
+  "brand": "Spin City Coin Laundry",
+  "business": "laundromat",
+  "era": "1973",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Laundromat on a city side street; open late, lit inside.",
+  "real_size_metres": [
+   0.5,
+   0.5
+  ],
+  "colours": [
+   "#f07c22",
+   "#5a3418",
+   "#f6d24a"
+  ],
+  "notes": "",
+  "bytes": 3699,
+  "problems": []
+ },
+ {
+  "id": "spin-city-palette",
+  "file": "spin-city/spin-city-palette.svg",
+  "kind": "palette",
+  "brand": "Spin City Coin Laundry",
+  "business": "laundromat",
+  "era": "1973",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#f07c22",
+   "#5a3418",
+   "#f6d24a"
+  ],
+  "notes": "",
+  "bytes": 9568,
+  "problems": []
+ },
+ {
+  "id": "spin-city-vehicle",
+  "file": "spin-city/spin-city-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Spin City Coin Laundry",
+  "business": "laundromat",
+  "era": "1973",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Laundromat on a city side street; open late, lit inside.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#f07c22",
+   "#5a3418",
+   "#f6d24a"
+  ],
+  "notes": "",
+  "bytes": 14985,
+  "problems": []
+ },
+ {
+  "id": "tidewell-pharmacy-logo",
+  "file": "tidewell-pharmacy/tidewell-pharmacy-logo.svg",
+  "kind": "logo",
+  "brand": "Tidewell Pharmacy",
+  "business": "pharmacy",
+  "era": "1998 lightbox",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Corner pharmacy in Ashford City; a lit box sign and a green cross.",
+  "real_size_metres": null,
+  "colours": [
+   "#1c9a5b",
+   "#f7faf8",
+   "#1d3557"
+  ],
+  "notes": "Late-90s retail: rounded green cross split by a white wave; Arial bold in a backlit box.",
+  "bytes": 3529,
+  "problems": []
+ },
+ {
+  "id": "tidewell-pharmacy-sign",
+  "file": "tidewell-pharmacy/tidewell-pharmacy-sign.svg",
+  "kind": "sign",
+  "brand": "Tidewell Pharmacy",
+  "business": "pharmacy",
+  "era": "1998 lightbox",
+  "where_used": "shopfront fascia over the entrance. Corner pharmacy in Ashford City; a lit box sign and a green cross.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1c9a5b",
+   "#f7faf8",
+   "#1d3557"
+  ],
+  "notes": "",
+  "bytes": 8945,
+  "problems": []
+ },
+ {
+  "id": "tidewell-pharmacy-hanging",
+  "file": "tidewell-pharmacy/tidewell-pharmacy-hanging.svg",
+  "kind": "hanging",
+  "brand": "Tidewell Pharmacy",
+  "business": "pharmacy",
+  "era": "1998 lightbox",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Corner pharmacy in Ashford City; a lit box sign and a green cross.",
+  "real_size_metres": [
+   0.55,
+   0.55
+  ],
+  "colours": [
+   "#1c9a5b",
+   "#f7faf8",
+   "#1d3557"
+  ],
+  "notes": "",
+  "bytes": 1879,
+  "problems": []
+ },
+ {
+  "id": "tidewell-pharmacy-palette",
+  "file": "tidewell-pharmacy/tidewell-pharmacy-palette.svg",
+  "kind": "palette",
+  "brand": "Tidewell Pharmacy",
+  "business": "pharmacy",
+  "era": "1998 lightbox",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1c9a5b",
+   "#f7faf8",
+   "#1d3557"
+  ],
+  "notes": "",
+  "bytes": 9117,
+  "problems": []
+ },
+ {
+  "id": "tidewell-pharmacy-vehicle",
+  "file": "tidewell-pharmacy/tidewell-pharmacy-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Tidewell Pharmacy",
+  "business": "pharmacy",
+  "era": "1998 lightbox",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Corner pharmacy in Ashford City; a lit box sign and a green cross.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1c9a5b",
+   "#f7faf8",
+   "#1d3557"
+  ],
+  "notes": "",
+  "bytes": 14468,
+  "problems": []
+ },
+ {
+  "id": "silver-dollar-pawn-logo",
+  "file": "silver-dollar-pawn/silver-dollar-pawn-logo.svg",
+  "kind": "logo",
+  "brand": "Silver Dollar Pawn",
+  "business": "pawn shop",
+  "era": "1981, added to ever since",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Pawn shop on a rough city block; bars on the windows.",
+  "real_size_metres": null,
+  "colours": [
+   "#111111",
+   "#c0c4c8",
+   "#e0b040"
+  ],
+  "notes": "Chrome Impact capitals on black, a reeded silver coin with a star, three gold balls. Loud and a bit tired.",
+  "bytes": 11648,
+  "problems": []
+ },
+ {
+  "id": "silver-dollar-pawn-sign",
+  "file": "silver-dollar-pawn/silver-dollar-pawn-sign.svg",
+  "kind": "sign",
+  "brand": "Silver Dollar Pawn",
+  "business": "pawn shop",
+  "era": "1981, added to ever since",
+  "where_used": "shopfront fascia over the entrance. Pawn shop on a rough city block; bars on the windows.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#111111",
+   "#c0c4c8",
+   "#e0b040"
+  ],
+  "notes": "",
+  "bytes": 18143,
+  "problems": []
+ },
+ {
+  "id": "silver-dollar-pawn-hanging",
+  "file": "silver-dollar-pawn/silver-dollar-pawn-hanging.svg",
+  "kind": "hanging",
+  "brand": "Silver Dollar Pawn",
+  "business": "pawn shop",
+  "era": "1981, added to ever since",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Pawn shop on a rough city block; bars on the windows.",
+  "real_size_metres": [
+   0.5,
+   0.55
+  ],
+  "colours": [
+   "#111111",
+   "#c0c4c8",
+   "#e0b040"
+  ],
+  "notes": "",
+  "bytes": 1097,
+  "problems": []
+ },
+ {
+  "id": "silver-dollar-pawn-palette",
+  "file": "silver-dollar-pawn/silver-dollar-pawn-palette.svg",
+  "kind": "palette",
+  "brand": "Silver Dollar Pawn",
+  "business": "pawn shop",
+  "era": "1981, added to ever since",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#111111",
+   "#c0c4c8",
+   "#e0b040"
+  ],
+  "notes": "",
+  "bytes": 8198,
+  "problems": []
+ },
+ {
+  "id": "silver-dollar-pawn-vehicle",
+  "file": "silver-dollar-pawn/silver-dollar-pawn-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Silver Dollar Pawn",
+  "business": "pawn shop",
+  "era": "1981, added to ever since",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Pawn shop on a rough city block; bars on the windows.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#111111",
+   "#c0c4c8",
+   "#e0b040"
+  ],
+  "notes": "",
+  "bytes": 24739,
+  "problems": []
+ },
+ {
+  "id": "benton-bros-logo",
+  "file": "benton-bros/benton-bros-logo.svg",
+  "kind": "logo",
+  "brand": "Benton Bros. Garage",
+  "business": "garage and towing",
+  "era": "1966 enamel, badly rusted",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Old garage on the desert highway; tow truck that turns up at wrecks.",
+  "real_size_metres": null,
+  "colours": [
+   "#1b3a6b",
+   "#f4f1e8",
+   "#c62e2b"
+  ],
+  "notes": "Vitreous-enamel plate of 1966: cut corners, a cog with a B, heavy chips down to black iron and rust.",
+  "bytes": 7212,
+  "problems": []
+ },
+ {
+  "id": "benton-bros-sign",
+  "file": "benton-bros/benton-bros-sign.svg",
+  "kind": "sign",
+  "brand": "Benton Bros. Garage",
+  "business": "garage and towing",
+  "era": "1966 enamel, badly rusted",
+  "where_used": "shopfront fascia over the entrance. Old garage on the desert highway; tow truck that turns up at wrecks.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1b3a6b",
+   "#f4f1e8",
+   "#c62e2b"
+  ],
+  "notes": "",
+  "bytes": 16358,
+  "problems": []
+ },
+ {
+  "id": "benton-bros-hanging",
+  "file": "benton-bros/benton-bros-hanging.svg",
+  "kind": "hanging",
+  "brand": "Benton Bros. Garage",
+  "business": "garage and towing",
+  "era": "1966 enamel, badly rusted",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Old garage on the desert highway; tow truck that turns up at wrecks.",
+  "real_size_metres": [
+   0.5,
+   0.6
+  ],
+  "colours": [
+   "#1b3a6b",
+   "#f4f1e8",
+   "#c62e2b"
+  ],
+  "notes": "",
+  "bytes": 4004,
+  "problems": []
+ },
+ {
+  "id": "benton-bros-palette",
+  "file": "benton-bros/benton-bros-palette.svg",
+  "kind": "palette",
+  "brand": "Benton Bros. Garage",
+  "business": "garage and towing",
+  "era": "1966 enamel, badly rusted",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1b3a6b",
+   "#f4f1e8",
+   "#c62e2b"
+  ],
+  "notes": "",
+  "bytes": 9368,
+  "problems": []
+ },
+ {
+  "id": "benton-bros-vehicle",
+  "file": "benton-bros/benton-bros-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Benton Bros. Garage",
+  "business": "garage and towing",
+  "era": "1966 enamel, badly rusted",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Old garage on the desert highway; tow truck that turns up at wrecks.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1b3a6b",
+   "#f4f1e8",
+   "#c62e2b"
+  ],
+  "notes": "",
+  "bytes": 20529,
+  "problems": []
+ },
+ {
+  "id": "redline-auto-logo",
+  "file": "redline-auto/redline-auto-logo.svg",
+  "kind": "logo",
+  "brand": "Redline Auto Repair",
+  "business": "garage and tuning shop",
+  "era": "1993",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Tuning and repair garage in the city; where fast cars get fixed.",
+  "real_size_metres": null,
+  "colours": [
+   "#141414",
+   "#d8191f",
+   "#f2f2f2"
+  ],
+  "notes": "Early-90s tuner style: a rev counter needle in the red, wide slanted Arial Black, speed slashes.",
+  "bytes": 5380,
+  "problems": []
+ },
+ {
+  "id": "redline-auto-sign",
+  "file": "redline-auto/redline-auto-sign.svg",
+  "kind": "sign",
+  "brand": "Redline Auto Repair",
+  "business": "garage and tuning shop",
+  "era": "1993",
+  "where_used": "shopfront fascia over the entrance. Tuning and repair garage in the city; where fast cars get fixed.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#141414",
+   "#d8191f",
+   "#f2f2f2"
+  ],
+  "notes": "",
+  "bytes": 9847,
+  "problems": []
+ },
+ {
+  "id": "redline-auto-hanging",
+  "file": "redline-auto/redline-auto-hanging.svg",
+  "kind": "hanging",
+  "brand": "Redline Auto Repair",
+  "business": "garage and tuning shop",
+  "era": "1993",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Tuning and repair garage in the city; where fast cars get fixed.",
+  "real_size_metres": [
+   0.62,
+   0.34
+  ],
+  "colours": [
+   "#141414",
+   "#d8191f",
+   "#f2f2f2"
+  ],
+  "notes": "",
+  "bytes": 3330,
+  "problems": []
+ },
+ {
+  "id": "redline-auto-palette",
+  "file": "redline-auto/redline-auto-palette.svg",
+  "kind": "palette",
+  "brand": "Redline Auto Repair",
+  "business": "garage and tuning shop",
+  "era": "1993",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#141414",
+   "#d8191f",
+   "#f2f2f2"
+  ],
+  "notes": "",
+  "bytes": 8245,
+  "problems": []
+ },
+ {
+  "id": "redline-auto-vehicle",
+  "file": "redline-auto/redline-auto-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Redline Auto Repair",
+  "business": "garage and tuning shop",
+  "era": "1993",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Tuning and repair garage in the city; where fast cars get fixed.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#141414",
+   "#d8191f",
+   "#f2f2f2"
+  ],
+  "notes": "",
+  "bytes": 12537,
+  "problems": []
+ },
+ {
+  "id": "gila-tyre-logo",
+  "file": "gila-tyre/gila-tyre-logo.svg",
+  "kind": "logo",
+  "brand": "Gila Tyre & Lube",
+  "business": "tyre and quick-lube garage",
+  "era": "2004 vinyl",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Tyre shop on the highway at the city edge; mobile fitting truck.",
+  "real_size_metres": null,
+  "colours": [
+   "#f5c400",
+   "#111111",
+   "#e8501d"
+  ],
+  "notes": "Cheap 2000s cut-vinyl: a Gila monster wrapped round a tyre, Impact capitals with hard shadows, too many offers.",
+  "bytes": 7124,
+  "problems": []
+ },
+ {
+  "id": "gila-tyre-sign",
+  "file": "gila-tyre/gila-tyre-sign.svg",
+  "kind": "sign",
+  "brand": "Gila Tyre & Lube",
+  "business": "tyre and quick-lube garage",
+  "era": "2004 vinyl",
+  "where_used": "shopfront fascia over the entrance. Tyre shop on the highway at the city edge; mobile fitting truck.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#f5c400",
+   "#111111",
+   "#e8501d"
+  ],
+  "notes": "",
+  "bytes": 11372,
+  "problems": []
+ },
+ {
+  "id": "gila-tyre-hanging",
+  "file": "gila-tyre/gila-tyre-hanging.svg",
+  "kind": "hanging",
+  "brand": "Gila Tyre & Lube",
+  "business": "tyre and quick-lube garage",
+  "era": "2004 vinyl",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Tyre shop on the highway at the city edge; mobile fitting truck.",
+  "real_size_metres": [
+   0.5,
+   0.5
+  ],
+  "colours": [
+   "#f5c400",
+   "#111111",
+   "#e8501d"
+  ],
+  "notes": "",
+  "bytes": 4506,
+  "problems": []
+ },
+ {
+  "id": "gila-tyre-palette",
+  "file": "gila-tyre/gila-tyre-palette.svg",
+  "kind": "palette",
+  "brand": "Gila Tyre & Lube",
+  "business": "tyre and quick-lube garage",
+  "era": "2004 vinyl",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#f5c400",
+   "#111111",
+   "#e8501d"
+  ],
+  "notes": "",
+  "bytes": 9104,
+  "problems": []
+ },
+ {
+  "id": "gila-tyre-vehicle",
+  "file": "gila-tyre/gila-tyre-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Gila Tyre & Lube",
+  "business": "tyre and quick-lube garage",
+  "era": "2004 vinyl",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Tyre shop on the highway at the city edge; mobile fitting truck.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#f5c400",
+   "#111111",
+   "#e8501d"
+  ],
+  "notes": "",
+  "bytes": 15280,
+  "problems": []
+ },
+ {
+  "id": "seawall-hotel-logo",
+  "file": "seawall-hotel/seawall-hotel-logo.svg",
+  "kind": "logo",
+  "brand": "Seawall Hotel",
+  "business": "seafront hotel",
+  "era": "1968 modernist",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Concrete hotel on the seafront in Ashford City; airport minibus.",
+  "real_size_metres": null,
+  "colours": [
+   "#2e6f8e",
+   "#f6f3ec",
+   "#ee7b5c"
+  ],
+  "notes": "Swiss-school 1968: an S made of two half-circles over sea lines, lowercase sans, one coral dot.",
+  "bytes": 3073,
+  "problems": []
+ },
+ {
+  "id": "seawall-hotel-sign",
+  "file": "seawall-hotel/seawall-hotel-sign.svg",
+  "kind": "sign",
+  "brand": "Seawall Hotel",
+  "business": "seafront hotel",
+  "era": "1968 modernist",
+  "where_used": "shopfront fascia over the entrance. Concrete hotel on the seafront in Ashford City; airport minibus.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#2e6f8e",
+   "#f6f3ec",
+   "#ee7b5c"
+  ],
+  "notes": "",
+  "bytes": 7490,
+  "problems": []
+ },
+ {
+  "id": "seawall-hotel-hanging",
+  "file": "seawall-hotel/seawall-hotel-hanging.svg",
+  "kind": "hanging",
+  "brand": "Seawall Hotel",
+  "business": "seafront hotel",
+  "era": "1968 modernist",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Concrete hotel on the seafront in Ashford City; airport minibus.",
+  "real_size_metres": [
+   0.42,
+   0.42
+  ],
+  "colours": [
+   "#2e6f8e",
+   "#f6f3ec",
+   "#ee7b5c"
+  ],
+  "notes": "",
+  "bytes": 2846,
+  "problems": []
+ },
+ {
+  "id": "seawall-hotel-palette",
+  "file": "seawall-hotel/seawall-hotel-palette.svg",
+  "kind": "palette",
+  "brand": "Seawall Hotel",
+  "business": "seafront hotel",
+  "era": "1968 modernist",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#2e6f8e",
+   "#f6f3ec",
+   "#ee7b5c"
+  ],
+  "notes": "",
+  "bytes": 8744,
+  "problems": []
+ },
+ {
+  "id": "seawall-hotel-vehicle",
+  "file": "seawall-hotel/seawall-hotel-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Seawall Hotel",
+  "business": "seafront hotel",
+  "era": "1968 modernist",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Concrete hotel on the seafront in Ashford City; airport minibus.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#2e6f8e",
+   "#f6f3ec",
+   "#ee7b5c"
+  ],
+  "notes": "",
+  "bytes": 7269,
+  "problems": []
+ },
+ {
+  "id": "desert-rose-logo",
+  "file": "desert-rose/desert-rose-logo.svg",
+  "kind": "logo",
+  "brand": "Desert Rose Motel",
+  "business": "motor court motel",
+  "era": "1964",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Motel on the desert highway; bulb arrow and vacancy neon.",
+  "real_size_metres": null,
+  "colours": [
+   "#e56b8a",
+   "#1f7a7a",
+   "#f7d154"
+  ],
+  "notes": "Mid-60s motor court: a rose of pointed petals, Georgia italic plus neon capitals, a bulb arrow, VACANCY.",
+  "bytes": 1028,
+  "problems": []
+ },
+ {
+  "id": "desert-rose-sign",
+  "file": "desert-rose/desert-rose-sign.svg",
+  "kind": "sign",
+  "brand": "Desert Rose Motel",
+  "business": "motor court motel",
+  "era": "1964",
+  "where_used": "shopfront fascia over the entrance. Motel on the desert highway; bulb arrow and vacancy neon.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#e56b8a",
+   "#1f7a7a",
+   "#f7d154"
+  ],
+  "notes": "",
+  "bytes": 16688,
+  "problems": []
+ },
+ {
+  "id": "desert-rose-hanging",
+  "file": "desert-rose/desert-rose-hanging.svg",
+  "kind": "hanging",
+  "brand": "Desert Rose Motel",
+  "business": "motor court motel",
+  "era": "1964",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Motel on the desert highway; bulb arrow and vacancy neon.",
+  "real_size_metres": [
+   0.62,
+   0.3
+  ],
+  "colours": [
+   "#e56b8a",
+   "#1f7a7a",
+   "#f7d154"
+  ],
+  "notes": "",
+  "bytes": 3770,
+  "problems": []
+ },
+ {
+  "id": "desert-rose-palette",
+  "file": "desert-rose/desert-rose-palette.svg",
+  "kind": "palette",
+  "brand": "Desert Rose Motel",
+  "business": "motor court motel",
+  "era": "1964",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#e56b8a",
+   "#1f7a7a",
+   "#f7d154"
+  ],
+  "notes": "",
+  "bytes": 8505,
+  "problems": []
+ },
+ {
+  "id": "desert-rose-vehicle",
+  "file": "desert-rose/desert-rose-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Desert Rose Motel",
+  "business": "motor court motel",
+  "era": "1964",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Motel on the desert highway; bulb arrow and vacancy neon.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#e56b8a",
+   "#1f7a7a",
+   "#f7d154"
+  ],
+  "notes": "",
+  "bytes": 16245,
+  "problems": []
+ },
+ {
+  "id": "pinnacle-suites-logo",
+  "file": "pinnacle-suites/pinnacle-suites-logo.svg",
+  "kind": "logo",
+  "brand": "Pinnacle Suites",
+  "business": "business hotel",
+  "era": "2016",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Glass business hotel downtown near Halcyon Tower; airport shuttle.",
+  "real_size_metres": null,
+  "colours": [
+   "#2b2f36",
+   "#c9b38a",
+   "#ffffff"
+  ],
+  "notes": "Corporate 2010s: three thin peaks, wide-tracked capitals, champagne metal on graphite. Polite and forgettable on purpose.",
+  "bytes": 2858,
+  "problems": []
+ },
+ {
+  "id": "pinnacle-suites-sign",
+  "file": "pinnacle-suites/pinnacle-suites-sign.svg",
+  "kind": "sign",
+  "brand": "Pinnacle Suites",
+  "business": "business hotel",
+  "era": "2016",
+  "where_used": "shopfront fascia over the entrance. Glass business hotel downtown near Halcyon Tower; airport shuttle.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#2b2f36",
+   "#c9b38a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 6061,
+  "problems": []
+ },
+ {
+  "id": "pinnacle-suites-hanging",
+  "file": "pinnacle-suites/pinnacle-suites-hanging.svg",
+  "kind": "hanging",
+  "brand": "Pinnacle Suites",
+  "business": "business hotel",
+  "era": "2016",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Glass business hotel downtown near Halcyon Tower; airport shuttle.",
+  "real_size_metres": [
+   0.4,
+   0.55
+  ],
+  "colours": [
+   "#2b2f36",
+   "#c9b38a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 2875,
+  "problems": []
+ },
+ {
+  "id": "pinnacle-suites-palette",
+  "file": "pinnacle-suites/pinnacle-suites-palette.svg",
+  "kind": "palette",
+  "brand": "Pinnacle Suites",
+  "business": "business hotel",
+  "era": "2016",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#2b2f36",
+   "#c9b38a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 8884,
+  "problems": []
+ },
+ {
+  "id": "pinnacle-suites-vehicle",
+  "file": "pinnacle-suites/pinnacle-suites-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Pinnacle Suites",
+  "business": "business hotel",
+  "era": "2016",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Glass business hotel downtown near Halcyon Tower; airport shuttle.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#2b2f36",
+   "#c9b38a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 7282,
+  "problems": []
+ },
+ {
+  "id": "paloma-cinema-logo",
+  "file": "paloma-cinema/paloma-cinema-logo.svg",
+  "kind": "logo",
+  "brand": "Paloma Cinema",
+  "business": "cinema",
+  "era": "1965 marquee",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Single-screen cinema on a city avenue: marquee fascia and a vertical blade sign.",
+  "real_size_metres": null,
+  "colours": [
+   "#a3161f",
+   "#e9b949",
+   "#fff5dc"
+  ],
+  "notes": "A dove flying out of a film reel; tracked Georgia capitals ringed with bulbs; tall CINEMA blade.",
+  "bytes": 2826,
+  "problems": []
+ },
+ {
+  "id": "paloma-cinema-sign",
+  "file": "paloma-cinema/paloma-cinema-sign.svg",
+  "kind": "sign",
+  "brand": "Paloma Cinema",
+  "business": "cinema",
+  "era": "1965 marquee",
+  "where_used": "shopfront fascia over the entrance. Single-screen cinema on a city avenue: marquee fascia and a vertical blade sign.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#a3161f",
+   "#e9b949",
+   "#fff5dc"
+  ],
+  "notes": "",
+  "bytes": 24909,
+  "problems": []
+ },
+ {
+  "id": "paloma-cinema-hanging",
+  "file": "paloma-cinema/paloma-cinema-hanging.svg",
+  "kind": "hanging",
+  "brand": "Paloma Cinema",
+  "business": "cinema",
+  "era": "1965 marquee",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Single-screen cinema on a city avenue: marquee fascia and a vertical blade sign.",
+  "real_size_metres": [
+   0.4,
+   1.2
+  ],
+  "colours": [
+   "#a3161f",
+   "#e9b949",
+   "#fff5dc"
+  ],
+  "notes": "",
+  "bytes": 9259,
+  "problems": []
+ },
+ {
+  "id": "paloma-cinema-palette",
+  "file": "paloma-cinema/paloma-cinema-palette.svg",
+  "kind": "palette",
+  "brand": "Paloma Cinema",
+  "business": "cinema",
+  "era": "1965 marquee",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#a3161f",
+   "#e9b949",
+   "#fff5dc"
+  ],
+  "notes": "",
+  "bytes": 8694,
+  "problems": []
+ },
+ {
+  "id": "paloma-cinema-vehicle",
+  "file": "paloma-cinema/paloma-cinema-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Paloma Cinema",
+  "business": "cinema",
+  "era": "1965 marquee",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Single-screen cinema on a city avenue: marquee fascia and a vertical blade sign.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#a3161f",
+   "#e9b949",
+   "#fff5dc"
+  ],
+  "notes": "",
+  "bytes": 18526,
+  "problems": []
+ },
+ {
+  "id": "kesslers-bakery-logo",
+  "file": "kesslers-bakery/kesslers-bakery-logo.svg",
+  "kind": "logo",
+  "brand": "Kessler's Bakery",
+  "business": "bakery",
+  "era": "1967",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Family bakery in the old part of Ashford City; bread van does the morning round.",
+  "real_size_metres": null,
+  "colours": [
+   "#6b3e1f",
+   "#f6e3b0",
+   "#2f5b8a"
+  ],
+  "notes": "Old-country bakery: the guild pretzel, scalloped blue edging, Georgia italic with a cream outline.",
+  "bytes": 3827,
+  "problems": []
+ },
+ {
+  "id": "kesslers-bakery-sign",
+  "file": "kesslers-bakery/kesslers-bakery-sign.svg",
+  "kind": "sign",
+  "brand": "Kessler's Bakery",
+  "business": "bakery",
+  "era": "1967",
+  "where_used": "shopfront fascia over the entrance. Family bakery in the old part of Ashford City; bread van does the morning round.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#6b3e1f",
+   "#f6e3b0",
+   "#2f5b8a"
+  ],
+  "notes": "",
+  "bytes": 17794,
+  "problems": []
+ },
+ {
+  "id": "kesslers-bakery-hanging",
+  "file": "kesslers-bakery/kesslers-bakery-hanging.svg",
+  "kind": "hanging",
+  "brand": "Kessler's Bakery",
+  "business": "bakery",
+  "era": "1967",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Family bakery in the old part of Ashford City; bread van does the morning round.",
+  "real_size_metres": [
+   0.6,
+   0.55
+  ],
+  "colours": [
+   "#6b3e1f",
+   "#f6e3b0",
+   "#2f5b8a"
+  ],
+  "notes": "",
+  "bytes": 2785,
+  "problems": []
+ },
+ {
+  "id": "kesslers-bakery-palette",
+  "file": "kesslers-bakery/kesslers-bakery-palette.svg",
+  "kind": "palette",
+  "brand": "Kessler's Bakery",
+  "business": "bakery",
+  "era": "1967",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#6b3e1f",
+   "#f6e3b0",
+   "#2f5b8a"
+  ],
+  "notes": "",
+  "bytes": 9248,
+  "problems": []
+ },
+ {
+  "id": "kesslers-bakery-vehicle",
+  "file": "kesslers-bakery/kesslers-bakery-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Kessler's Bakery",
+  "business": "bakery",
+  "era": "1967",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Family bakery in the old part of Ashford City; bread van does the morning round.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#6b3e1f",
+   "#f6e3b0",
+   "#2f5b8a"
+  ],
+  "notes": "",
+  "bytes": 23326,
+  "problems": []
+ },
+ {
+  "id": "dunmore-hardware-logo",
+  "file": "dunmore-hardware/dunmore-hardware-logo.svg",
+  "kind": "logo",
+  "brand": "Dunmore Hardware",
+  "business": "hardware shop and timber yard",
+  "era": "1976",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Hardware shop in the city; timber lorry on building sites.",
+  "real_size_metres": null,
+  "colours": [
+   "#e06a1b",
+   "#3e2a1e",
+   "#f1e7d0"
+  ],
+  "notes": "Mid-70s: a hex nut with a D punched through and a spanner behind; chunky lowercase Arial Black.",
+  "bytes": 4376,
+  "problems": []
+ },
+ {
+  "id": "dunmore-hardware-sign",
+  "file": "dunmore-hardware/dunmore-hardware-sign.svg",
+  "kind": "sign",
+  "brand": "Dunmore Hardware",
+  "business": "hardware shop and timber yard",
+  "era": "1976",
+  "where_used": "shopfront fascia over the entrance. Hardware shop in the city; timber lorry on building sites.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#e06a1b",
+   "#3e2a1e",
+   "#f1e7d0"
+  ],
+  "notes": "",
+  "bytes": 11988,
+  "problems": []
+ },
+ {
+  "id": "dunmore-hardware-hanging",
+  "file": "dunmore-hardware/dunmore-hardware-hanging.svg",
+  "kind": "hanging",
+  "brand": "Dunmore Hardware",
+  "business": "hardware shop and timber yard",
+  "era": "1976",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Hardware shop in the city; timber lorry on building sites.",
+  "real_size_metres": [
+   0.5,
+   0.5
+  ],
+  "colours": [
+   "#e06a1b",
+   "#3e2a1e",
+   "#f1e7d0"
+  ],
+  "notes": "",
+  "bytes": 2581,
+  "problems": []
+ },
+ {
+  "id": "dunmore-hardware-palette",
+  "file": "dunmore-hardware/dunmore-hardware-palette.svg",
+  "kind": "palette",
+  "brand": "Dunmore Hardware",
+  "business": "hardware shop and timber yard",
+  "era": "1976",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#e06a1b",
+   "#3e2a1e",
+   "#f1e7d0"
+  ],
+  "notes": "",
+  "bytes": 8906,
+  "problems": []
+ },
+ {
+  "id": "dunmore-hardware-vehicle",
+  "file": "dunmore-hardware/dunmore-hardware-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Dunmore Hardware",
+  "business": "hardware shop and timber yard",
+  "era": "1976",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Hardware shop in the city; timber lorry on building sites.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#e06a1b",
+   "#3e2a1e",
+   "#f1e7d0"
+  ],
+  "notes": "",
+  "bytes": 16617,
+  "problems": []
+ },
+ {
+  "id": "sunbelt-shuttle-logo",
+  "file": "sunbelt-shuttle/sunbelt-shuttle-logo.svg",
+  "kind": "logo",
+  "brand": "Sunbelt Shuttle",
+  "business": "airport shuttle and minicab firm",
+  "era": "1991",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Shuttle stop at Sundown Regional Airport and hotels; rival to Copper Cab.",
+  "real_size_metres": null,
+  "colours": [
+   "#0f8b8d",
+   "#5b2a86",
+   "#f5b700"
+  ],
+  "notes": "Pure 1991: confetti of circle, triangle and squiggle; lowercase italic Arial Black. Dated on purpose.",
+  "bytes": 3529,
+  "problems": []
+ },
+ {
+  "id": "sunbelt-shuttle-sign",
+  "file": "sunbelt-shuttle/sunbelt-shuttle-sign.svg",
+  "kind": "sign",
+  "brand": "Sunbelt Shuttle",
+  "business": "airport shuttle and minicab firm",
+  "era": "1991",
+  "where_used": "shopfront fascia over the entrance. Shuttle stop at Sundown Regional Airport and hotels; rival to Copper Cab.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#0f8b8d",
+   "#5b2a86",
+   "#f5b700"
+  ],
+  "notes": "",
+  "bytes": 9155,
+  "problems": []
+ },
+ {
+  "id": "sunbelt-shuttle-hanging",
+  "file": "sunbelt-shuttle/sunbelt-shuttle-hanging.svg",
+  "kind": "hanging",
+  "brand": "Sunbelt Shuttle",
+  "business": "airport shuttle and minicab firm",
+  "era": "1991",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Shuttle stop at Sundown Regional Airport and hotels; rival to Copper Cab.",
+  "real_size_metres": [
+   0.55,
+   0.45
+  ],
+  "colours": [
+   "#0f8b8d",
+   "#5b2a86",
+   "#f5b700"
+  ],
+  "notes": "",
+  "bytes": 7467,
+  "problems": []
+ },
+ {
+  "id": "sunbelt-shuttle-palette",
+  "file": "sunbelt-shuttle/sunbelt-shuttle-palette.svg",
+  "kind": "palette",
+  "brand": "Sunbelt Shuttle",
+  "business": "airport shuttle and minicab firm",
+  "era": "1991",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#0f8b8d",
+   "#5b2a86",
+   "#f5b700"
+  ],
+  "notes": "",
+  "bytes": 9160,
+  "problems": []
+ },
+ {
+  "id": "sunbelt-shuttle-vehicle",
+  "file": "sunbelt-shuttle/sunbelt-shuttle-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Sunbelt Shuttle",
+  "business": "airport shuttle and minicab firm",
+  "era": "1991",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Shuttle stop at Sundown Regional Airport and hotels; rival to Copper Cab.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#0f8b8d",
+   "#5b2a86",
+   "#f5b700"
+  ],
+  "notes": "",
+  "bytes": 12948,
+  "problems": []
+ },
+ {
+  "id": "halfmoon-brewery-logo",
+  "file": "halfmoon-brewery/halfmoon-brewery-logo.svg",
+  "kind": "logo",
+  "brand": "Halfmoon Brewery",
+  "business": "old brewery and taproom",
+  "era": "1962",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Brewery taproom and the dray lorry that supplies the bars.",
+  "real_size_metres": null,
+  "colours": [
+   "#1f2a44",
+   "#c9a24a",
+   "#9c2a2a"
+  ],
+  "notes": "Traditional ale house: a half-moon holding a hop cone, Georgia capitals, a painted pub board of hills at night.",
+  "bytes": 5677,
+  "problems": []
+ },
+ {
+  "id": "halfmoon-brewery-sign",
+  "file": "halfmoon-brewery/halfmoon-brewery-sign.svg",
+  "kind": "sign",
+  "brand": "Halfmoon Brewery",
+  "business": "old brewery and taproom",
+  "era": "1962",
+  "where_used": "shopfront fascia over the entrance. Brewery taproom and the dray lorry that supplies the bars.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1f2a44",
+   "#c9a24a",
+   "#9c2a2a"
+  ],
+  "notes": "",
+  "bytes": 12009,
+  "problems": []
+ },
+ {
+  "id": "halfmoon-brewery-hanging",
+  "file": "halfmoon-brewery/halfmoon-brewery-hanging.svg",
+  "kind": "hanging",
+  "brand": "Halfmoon Brewery",
+  "business": "old brewery and taproom",
+  "era": "1962",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Brewery taproom and the dray lorry that supplies the bars.",
+  "real_size_metres": [
+   0.6,
+   0.7
+  ],
+  "colours": [
+   "#1f2a44",
+   "#c9a24a",
+   "#9c2a2a"
+  ],
+  "notes": "",
+  "bytes": 4580,
+  "problems": []
+ },
+ {
+  "id": "halfmoon-brewery-palette",
+  "file": "halfmoon-brewery/halfmoon-brewery-palette.svg",
+  "kind": "palette",
+  "brand": "Halfmoon Brewery",
+  "business": "old brewery and taproom",
+  "era": "1962",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1f2a44",
+   "#c9a24a",
+   "#9c2a2a"
+  ],
+  "notes": "",
+  "bytes": 8276,
+  "problems": []
+ },
+ {
+  "id": "halfmoon-brewery-vehicle",
+  "file": "halfmoon-brewery/halfmoon-brewery-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Halfmoon Brewery",
+  "business": "old brewery and taproom",
+  "era": "1962",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Brewery taproom and the dray lorry that supplies the bars.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1f2a44",
+   "#c9a24a",
+   "#9c2a2a"
+  ],
+  "notes": "",
+  "bytes": 23726,
+  "problems": []
+ },
+ {
+  "id": "saltpan-lager-logo",
+  "file": "saltpan-lager/saltpan-lager-logo.svg",
+  "kind": "logo",
+  "brand": "Saltpan Lager",
+  "business": "lager brewery",
+  "era": "1979",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Beer brand on bar fronts and the big beer lorry on the highway.",
+  "real_size_metres": null,
+  "colours": [
+   "#2b5aa8",
+   "#ffffff",
+   "#d33f2f"
+  ],
+  "notes": "Late-70s mass lager: a salt crystal hexagon, condensed Arial Black stacked, a hard red stripe.",
+  "bytes": 1830,
+  "problems": []
+ },
+ {
+  "id": "saltpan-lager-sign",
+  "file": "saltpan-lager/saltpan-lager-sign.svg",
+  "kind": "sign",
+  "brand": "Saltpan Lager",
+  "business": "lager brewery",
+  "era": "1979",
+  "where_used": "shopfront fascia over the entrance. Beer brand on bar fronts and the big beer lorry on the highway.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#2b5aa8",
+   "#ffffff",
+   "#d33f2f"
+  ],
+  "notes": "",
+  "bytes": 9050,
+  "problems": []
+ },
+ {
+  "id": "saltpan-lager-hanging",
+  "file": "saltpan-lager/saltpan-lager-hanging.svg",
+  "kind": "hanging",
+  "brand": "Saltpan Lager",
+  "business": "lager brewery",
+  "era": "1979",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Beer brand on bar fronts and the big beer lorry on the highway.",
+  "real_size_metres": [
+   0.45,
+   0.45
+  ],
+  "colours": [
+   "#2b5aa8",
+   "#ffffff",
+   "#d33f2f"
+  ],
+  "notes": "",
+  "bytes": 3117,
+  "problems": []
+ },
+ {
+  "id": "saltpan-lager-palette",
+  "file": "saltpan-lager/saltpan-lager-palette.svg",
+  "kind": "palette",
+  "brand": "Saltpan Lager",
+  "business": "lager brewery",
+  "era": "1979",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#2b5aa8",
+   "#ffffff",
+   "#d33f2f"
+  ],
+  "notes": "",
+  "bytes": 8359,
+  "problems": []
+ },
+ {
+  "id": "saltpan-lager-vehicle",
+  "file": "saltpan-lager/saltpan-lager-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Saltpan Lager",
+  "business": "lager brewery",
+  "era": "1979",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Beer brand on bar fronts and the big beer lorry on the highway.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#2b5aa8",
+   "#ffffff",
+   "#d33f2f"
+  ],
+  "notes": "",
+  "bytes": 13862,
+  "problems": []
+ },
+ {
+  "id": "coyote-wells-logo",
+  "file": "coyote-wells/coyote-wells-logo.svg",
+  "kind": "logo",
+  "brand": "Coyote Wells Brewing Co.",
+  "business": "craft brewery and taproom",
+  "era": "2019",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Craft taproom in a converted shed; named after the Coyote Wells airstrip.",
+  "real_size_metres": null,
+  "colours": [
+   "#1a1a1a",
+   "#9aae8c",
+   "#f08a3c"
+  ],
+  "notes": "Craft-beer line art: a howling coyote in a ring with a well-wheel; tracked Arial capitals, matte black.",
+  "bytes": 2267,
+  "problems": []
+ },
+ {
+  "id": "coyote-wells-sign",
+  "file": "coyote-wells/coyote-wells-sign.svg",
+  "kind": "sign",
+  "brand": "Coyote Wells Brewing Co.",
+  "business": "craft brewery and taproom",
+  "era": "2019",
+  "where_used": "shopfront fascia over the entrance. Craft taproom in a converted shed; named after the Coyote Wells airstrip.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1a1a1a",
+   "#9aae8c",
+   "#f08a3c"
+  ],
+  "notes": "",
+  "bytes": 9846,
+  "problems": []
+ },
+ {
+  "id": "coyote-wells-hanging",
+  "file": "coyote-wells/coyote-wells-hanging.svg",
+  "kind": "hanging",
+  "brand": "Coyote Wells Brewing Co.",
+  "business": "craft brewery and taproom",
+  "era": "2019",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Craft taproom in a converted shed; named after the Coyote Wells airstrip.",
+  "real_size_metres": [
+   0.45,
+   0.45
+  ],
+  "colours": [
+   "#1a1a1a",
+   "#9aae8c",
+   "#f08a3c"
+  ],
+  "notes": "",
+  "bytes": 2455,
+  "problems": []
+ },
+ {
+  "id": "coyote-wells-palette",
+  "file": "coyote-wells/coyote-wells-palette.svg",
+  "kind": "palette",
+  "brand": "Coyote Wells Brewing Co.",
+  "business": "craft brewery and taproom",
+  "era": "2019",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1a1a1a",
+   "#9aae8c",
+   "#f08a3c"
+  ],
+  "notes": "",
+  "bytes": 9428,
+  "problems": []
+ },
+ {
+  "id": "coyote-wells-vehicle",
+  "file": "coyote-wells/coyote-wells-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Coyote Wells Brewing Co.",
+  "business": "craft brewery and taproom",
+  "era": "2019",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Craft taproom in a converted shed; named after the Coyote Wells airstrip.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1a1a1a",
+   "#9aae8c",
+   "#f08a3c"
+  ],
+  "notes": "",
+  "bytes": 14104,
+  "problems": []
+ },
+ {
+  "id": "sundial-petroleum-logo",
+  "file": "sundial-petroleum/sundial-petroleum-logo.svg",
+  "kind": "logo",
+  "brand": "Sundial Petroleum",
+  "business": "fuel station",
+  "era": "1964, still pumping",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Old fuel stations on the desert highway (canopy fascia); fuel tanker.",
+  "real_size_metres": null,
+  "colours": [
+   "#f4c02a",
+   "#1f6a3a",
+   "#ffffff"
+  ],
+  "notes": "Mid-60s oil company disc: a sundial face with a gnomon, bold capitals across a band. Faded by forty summers.",
+  "bytes": 4583,
+  "problems": []
+ },
+ {
+  "id": "sundial-petroleum-sign",
+  "file": "sundial-petroleum/sundial-petroleum-sign.svg",
+  "kind": "sign",
+  "brand": "Sundial Petroleum",
+  "business": "fuel station",
+  "era": "1964, still pumping",
+  "where_used": "shopfront fascia over the entrance. Old fuel stations on the desert highway (canopy fascia); fuel tanker.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#f4c02a",
+   "#1f6a3a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 9981,
+  "problems": []
+ },
+ {
+  "id": "sundial-petroleum-hanging",
+  "file": "sundial-petroleum/sundial-petroleum-hanging.svg",
+  "kind": "hanging",
+  "brand": "Sundial Petroleum",
+  "business": "fuel station",
+  "era": "1964, still pumping",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Old fuel stations on the desert highway (canopy fascia); fuel tanker.",
+  "real_size_metres": [
+   0.6,
+   0.6
+  ],
+  "colours": [
+   "#f4c02a",
+   "#1f6a3a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 5773,
+  "problems": []
+ },
+ {
+  "id": "sundial-petroleum-palette",
+  "file": "sundial-petroleum/sundial-petroleum-palette.svg",
+  "kind": "palette",
+  "brand": "Sundial Petroleum",
+  "business": "fuel station",
+  "era": "1964, still pumping",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#f4c02a",
+   "#1f6a3a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 8494,
+  "problems": []
+ },
+ {
+  "id": "sundial-petroleum-vehicle",
+  "file": "sundial-petroleum/sundial-petroleum-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Sundial Petroleum",
+  "business": "fuel station",
+  "era": "1964, still pumping",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Old fuel stations on the desert highway (canopy fascia); fuel tanker.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#f4c02a",
+   "#1f6a3a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 16693,
+  "problems": []
+ },
+ {
+  "id": "pronghorn-fuel-logo",
+  "file": "pronghorn-fuel/pronghorn-fuel-logo.svg",
+  "kind": "logo",
+  "brand": "Pronghorn Fuel",
+  "business": "fuel station and truck stop",
+  "era": "1987",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Truck stop on the highway between the fort and the city; fuel trucks.",
+  "real_size_metres": null,
+  "colours": [
+   "#8a1c2b",
+   "#ecd9b0",
+   "#f28c28"
+  ],
+  "notes": "Late-80s: geometric pronghorn head in a hexagon, italic Arial bold, triple stripes in the desert palette.",
+  "bytes": 3507,
+  "problems": []
+ },
+ {
+  "id": "pronghorn-fuel-sign",
+  "file": "pronghorn-fuel/pronghorn-fuel-sign.svg",
+  "kind": "sign",
+  "brand": "Pronghorn Fuel",
+  "business": "fuel station and truck stop",
+  "era": "1987",
+  "where_used": "shopfront fascia over the entrance. Truck stop on the highway between the fort and the city; fuel trucks.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#8a1c2b",
+   "#ecd9b0",
+   "#f28c28"
+  ],
+  "notes": "",
+  "bytes": 6733,
+  "problems": []
+ },
+ {
+  "id": "pronghorn-fuel-hanging",
+  "file": "pronghorn-fuel/pronghorn-fuel-hanging.svg",
+  "kind": "hanging",
+  "brand": "Pronghorn Fuel",
+  "business": "fuel station and truck stop",
+  "era": "1987",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Truck stop on the highway between the fort and the city; fuel trucks.",
+  "real_size_metres": [
+   0.5,
+   0.55
+  ],
+  "colours": [
+   "#8a1c2b",
+   "#ecd9b0",
+   "#f28c28"
+  ],
+  "notes": "",
+  "bytes": 3444,
+  "problems": []
+ },
+ {
+  "id": "pronghorn-fuel-palette",
+  "file": "pronghorn-fuel/pronghorn-fuel-palette.svg",
+  "kind": "palette",
+  "brand": "Pronghorn Fuel",
+  "business": "fuel station and truck stop",
+  "era": "1987",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#8a1c2b",
+   "#ecd9b0",
+   "#f28c28"
+  ],
+  "notes": "",
+  "bytes": 9228,
+  "problems": []
+ },
+ {
+  "id": "pronghorn-fuel-vehicle",
+  "file": "pronghorn-fuel/pronghorn-fuel-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Pronghorn Fuel",
+  "business": "fuel station and truck stop",
+  "era": "1987",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Truck stop on the highway between the fort and the city; fuel trucks.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#8a1c2b",
+   "#ecd9b0",
+   "#f28c28"
+  ],
+  "notes": "",
+  "bytes": 10575,
+  "problems": []
+ },
+ {
+  "id": "kova-energy-logo",
+  "file": "kova-energy/kova-energy-logo.svg",
+  "kind": "logo",
+  "brand": "Kova Energy",
+  "business": "fuel and EV charging station",
+  "era": "2022",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. New fuel and charging stations at the city edge and the airport.",
+  "real_size_metres": null,
+  "colours": [
+   "#0f3d2e",
+   "#b6e35a",
+   "#ffffff"
+  ],
+  "notes": "Early-2020s: a leaf with a lightning bolt cut through, rounded lowercase, deep green and lime.",
+  "bytes": 2813,
+  "problems": []
+ },
+ {
+  "id": "kova-energy-sign",
+  "file": "kova-energy/kova-energy-sign.svg",
+  "kind": "sign",
+  "brand": "Kova Energy",
+  "business": "fuel and EV charging station",
+  "era": "2022",
+  "where_used": "shopfront fascia over the entrance. New fuel and charging stations at the city edge and the airport.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#0f3d2e",
+   "#b6e35a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 6002,
+  "problems": []
+ },
+ {
+  "id": "kova-energy-hanging",
+  "file": "kova-energy/kova-energy-hanging.svg",
+  "kind": "hanging",
+  "brand": "Kova Energy",
+  "business": "fuel and EV charging station",
+  "era": "2022",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. New fuel and charging stations at the city edge and the airport.",
+  "real_size_metres": [
+   0.5,
+   0.4
+  ],
+  "colours": [
+   "#0f3d2e",
+   "#b6e35a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 4960,
+  "problems": []
+ },
+ {
+  "id": "kova-energy-palette",
+  "file": "kova-energy/kova-energy-palette.svg",
+  "kind": "palette",
+  "brand": "Kova Energy",
+  "business": "fuel and EV charging station",
+  "era": "2022",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#0f3d2e",
+   "#b6e35a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 8598,
+  "problems": []
+ },
+ {
+  "id": "kova-energy-vehicle",
+  "file": "kova-energy/kova-energy-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Kova Energy",
+  "business": "fuel and EV charging station",
+  "era": "2022",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). New fuel and charging stations at the city edge and the airport.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#0f3d2e",
+   "#b6e35a",
+   "#ffffff"
+  ],
+  "notes": "",
+  "bytes": 12198,
+  "problems": []
+ },
+ {
+  "id": "tallow-sons-logo",
+  "file": "tallow-sons/tallow-sons-logo.svg",
+  "kind": "logo",
+  "brand": "Tallow & Sons",
+  "business": "haulage contractor",
+  "era": "1969, sign-written by hand",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Old haulage yard by the port; maroon lorries on the highway.",
+  "real_size_metres": null,
+  "colours": [
+   "#6d1f2a",
+   "#f0e2c0",
+   "#c8a040"
+  ],
+  "notes": "Traditional sign-writing: gold coach-lines with curled corners, shaded Georgia capitals, a T&S cartouche.",
+  "bytes": 4611,
+  "problems": []
+ },
+ {
+  "id": "tallow-sons-sign",
+  "file": "tallow-sons/tallow-sons-sign.svg",
+  "kind": "sign",
+  "brand": "Tallow & Sons",
+  "business": "haulage contractor",
+  "era": "1969, sign-written by hand",
+  "where_used": "shopfront fascia over the entrance. Old haulage yard by the port; maroon lorries on the highway.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#6d1f2a",
+   "#f0e2c0",
+   "#c8a040"
+  ],
+  "notes": "",
+  "bytes": 20865,
+  "problems": []
+ },
+ {
+  "id": "tallow-sons-hanging",
+  "file": "tallow-sons/tallow-sons-hanging.svg",
+  "kind": "hanging",
+  "brand": "Tallow & Sons",
+  "business": "haulage contractor",
+  "era": "1969, sign-written by hand",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Old haulage yard by the port; maroon lorries on the highway.",
+  "real_size_metres": [
+   0.55,
+   0.4
+  ],
+  "colours": [
+   "#6d1f2a",
+   "#f0e2c0",
+   "#c8a040"
+  ],
+  "notes": "",
+  "bytes": 8488,
+  "problems": []
+ },
+ {
+  "id": "tallow-sons-palette",
+  "file": "tallow-sons/tallow-sons-palette.svg",
+  "kind": "palette",
+  "brand": "Tallow & Sons",
+  "business": "haulage contractor",
+  "era": "1969, sign-written by hand",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#6d1f2a",
+   "#f0e2c0",
+   "#c8a040"
+  ],
+  "notes": "",
+  "bytes": 8775,
+  "problems": []
+ },
+ {
+  "id": "tallow-sons-vehicle",
+  "file": "tallow-sons/tallow-sons-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Tallow & Sons",
+  "business": "haulage contractor",
+  "era": "1969, sign-written by hand",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Old haulage yard by the port; maroon lorries on the highway.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#6d1f2a",
+   "#f0e2c0",
+   "#c8a040"
+  ],
+  "notes": "",
+  "bytes": 25668,
+  "problems": []
+ },
+ {
+  "id": "dustbowl-transport-logo",
+  "file": "dustbowl-transport/dustbowl-transport-logo.svg",
+  "kind": "logo",
+  "brand": "Dustbowl Transport",
+  "business": "long-distance trucking",
+  "era": "1983",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Trucking firm; big trailers at the port and on the desert highway.",
+  "real_size_metres": null,
+  "colours": [
+   "#6e4b2a",
+   "#f08a24",
+   "#f6c744"
+  ],
+  "notes": "Early-80s trucking: split italic capitals with speed slits, long orange and yellow stripes.",
+  "bytes": 3926,
+  "problems": []
+ },
+ {
+  "id": "dustbowl-transport-sign",
+  "file": "dustbowl-transport/dustbowl-transport-sign.svg",
+  "kind": "sign",
+  "brand": "Dustbowl Transport",
+  "business": "long-distance trucking",
+  "era": "1983",
+  "where_used": "shopfront fascia over the entrance. Trucking firm; big trailers at the port and on the desert highway.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#6e4b2a",
+   "#f08a24",
+   "#f6c744"
+  ],
+  "notes": "",
+  "bytes": 9480,
+  "problems": []
+ },
+ {
+  "id": "dustbowl-transport-hanging",
+  "file": "dustbowl-transport/dustbowl-transport-hanging.svg",
+  "kind": "hanging",
+  "brand": "Dustbowl Transport",
+  "business": "long-distance trucking",
+  "era": "1983",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Trucking firm; big trailers at the port and on the desert highway.",
+  "real_size_metres": [
+   0.6,
+   0.3
+  ],
+  "colours": [
+   "#6e4b2a",
+   "#f08a24",
+   "#f6c744"
+  ],
+  "notes": "",
+  "bytes": 6064,
+  "problems": []
+ },
+ {
+  "id": "dustbowl-transport-palette",
+  "file": "dustbowl-transport/dustbowl-transport-palette.svg",
+  "kind": "palette",
+  "brand": "Dustbowl Transport",
+  "business": "long-distance trucking",
+  "era": "1983",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#6e4b2a",
+   "#f08a24",
+   "#f6c744"
+  ],
+  "notes": "",
+  "bytes": 9387,
+  "problems": []
+ },
+ {
+  "id": "dustbowl-transport-vehicle",
+  "file": "dustbowl-transport/dustbowl-transport-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Dustbowl Transport",
+  "business": "long-distance trucking",
+  "era": "1983",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Trucking firm; big trailers at the port and on the desert highway.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#6e4b2a",
+   "#f08a24",
+   "#f6c744"
+  ],
+  "notes": "",
+  "bytes": 12061,
+  "problems": []
+ },
+ {
+  "id": "graywater-freight-logo",
+  "file": "graywater-freight/graywater-freight-logo.svg",
+  "kind": "logo",
+  "brand": "Graywater Freight",
+  "business": "freight forwarder and haulier",
+  "era": "1999",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Freight sheds at the container port; curtain-side lorries.",
+  "real_size_metres": null,
+  "colours": [
+   "#5b6670",
+   "#1f5aa6",
+   "#ffd200"
+  ],
+  "notes": "Late-90s corporate: a G drawn as a circling arrow with a gradient swoosh, bold italic plus light capitals.",
+  "bytes": 4292,
+  "problems": []
+ },
+ {
+  "id": "graywater-freight-sign",
+  "file": "graywater-freight/graywater-freight-sign.svg",
+  "kind": "sign",
+  "brand": "Graywater Freight",
+  "business": "freight forwarder and haulier",
+  "era": "1999",
+  "where_used": "shopfront fascia over the entrance. Freight sheds at the container port; curtain-side lorries.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#5b6670",
+   "#1f5aa6",
+   "#ffd200"
+  ],
+  "notes": "",
+  "bytes": 5637,
+  "problems": []
+ },
+ {
+  "id": "graywater-freight-hanging",
+  "file": "graywater-freight/graywater-freight-hanging.svg",
+  "kind": "hanging",
+  "brand": "Graywater Freight",
+  "business": "freight forwarder and haulier",
+  "era": "1999",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Freight sheds at the container port; curtain-side lorries.",
+  "real_size_metres": [
+   0.62,
+   0.32
+  ],
+  "colours": [
+   "#5b6670",
+   "#1f5aa6",
+   "#ffd200"
+  ],
+  "notes": "",
+  "bytes": 5298,
+  "problems": []
+ },
+ {
+  "id": "graywater-freight-palette",
+  "file": "graywater-freight/graywater-freight-palette.svg",
+  "kind": "palette",
+  "brand": "Graywater Freight",
+  "business": "freight forwarder and haulier",
+  "era": "1999",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#5b6670",
+   "#1f5aa6",
+   "#ffd200"
+  ],
+  "notes": "",
+  "bytes": 8918,
+  "problems": []
+ },
+ {
+  "id": "graywater-freight-vehicle",
+  "file": "graywater-freight/graywater-freight-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Graywater Freight",
+  "business": "freight forwarder and haulier",
+  "era": "1999",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Freight sheds at the container port; curtain-side lorries.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#5b6670",
+   "#1f5aa6",
+   "#ffd200"
+  ],
+  "notes": "",
+  "bytes": 14706,
+  "problems": []
+ },
+ {
+  "id": "pier7-fish-logo",
+  "file": "pier7-fish/pier7-fish-logo.svg",
+  "kind": "logo",
+  "brand": "Pier 7 Fish Market",
+  "business": "fish market and fish counter",
+  "era": "1974",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Fish market on the harbour front by the marina; refrigerated van.",
+  "real_size_metres": null,
+  "colours": [
+   "#233e5c",
+   "#ffffff",
+   "#d6402f"
+  ],
+  "notes": "Seaside 70s: a fish leaping through a red-and-white lifebuoy; white weatherboard; a fish-shaped hanging board.",
+  "bytes": 2174,
+  "problems": []
+ },
+ {
+  "id": "pier7-fish-sign",
+  "file": "pier7-fish/pier7-fish-sign.svg",
+  "kind": "sign",
+  "brand": "Pier 7 Fish Market",
+  "business": "fish market and fish counter",
+  "era": "1974",
+  "where_used": "shopfront fascia over the entrance. Fish market on the harbour front by the marina; refrigerated van.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#233e5c",
+   "#ffffff",
+   "#d6402f"
+  ],
+  "notes": "",
+  "bytes": 14180,
+  "problems": []
+ },
+ {
+  "id": "pier7-fish-hanging",
+  "file": "pier7-fish/pier7-fish-hanging.svg",
+  "kind": "hanging",
+  "brand": "Pier 7 Fish Market",
+  "business": "fish market and fish counter",
+  "era": "1974",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Fish market on the harbour front by the marina; refrigerated van.",
+  "real_size_metres": [
+   0.75,
+   0.38
+  ],
+  "colours": [
+   "#233e5c",
+   "#ffffff",
+   "#d6402f"
+  ],
+  "notes": "",
+  "bytes": 2756,
+  "problems": []
+ },
+ {
+  "id": "pier7-fish-palette",
+  "file": "pier7-fish/pier7-fish-palette.svg",
+  "kind": "palette",
+  "brand": "Pier 7 Fish Market",
+  "business": "fish market and fish counter",
+  "era": "1974",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#233e5c",
+   "#ffffff",
+   "#d6402f"
+  ],
+  "notes": "",
+  "bytes": 8841,
+  "problems": []
+ },
+ {
+  "id": "pier7-fish-vehicle",
+  "file": "pier7-fish/pier7-fish-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Pier 7 Fish Market",
+  "business": "fish market and fish counter",
+  "era": "1974",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Fish market on the harbour front by the marina; refrigerated van.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#233e5c",
+   "#ffffff",
+   "#d6402f"
+  ],
+  "notes": "",
+  "bytes": 26650,
+  "problems": []
+ },
+ {
+  "id": "kwik-screen-logo",
+  "file": "kwik-screen/kwik-screen-logo.svg",
+  "kind": "logo",
+  "brand": "Kwik Screen Phone Repair",
+  "business": "phone repair kiosk",
+  "era": "2014, home-made",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Narrow phone-repair shop squeezed between bigger shops; a tiny van.",
+  "real_size_metres": null,
+  "colours": [
+   "#1565ff",
+   "#ffffff",
+   "#ffd400"
+  ],
+  "notes": "Low-budget 2010s: a phone with a sticking plaster, bold italic Arial, every service listed, a starburst sticker.",
+  "bytes": 4870,
+  "problems": []
+ },
+ {
+  "id": "kwik-screen-sign",
+  "file": "kwik-screen/kwik-screen-sign.svg",
+  "kind": "sign",
+  "brand": "Kwik Screen Phone Repair",
+  "business": "phone repair kiosk",
+  "era": "2014, home-made",
+  "where_used": "shopfront fascia over the entrance. Narrow phone-repair shop squeezed between bigger shops; a tiny van.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1565ff",
+   "#ffffff",
+   "#ffd400"
+  ],
+  "notes": "",
+  "bytes": 11677,
+  "problems": []
+ },
+ {
+  "id": "kwik-screen-hanging",
+  "file": "kwik-screen/kwik-screen-hanging.svg",
+  "kind": "hanging",
+  "brand": "Kwik Screen Phone Repair",
+  "business": "phone repair kiosk",
+  "era": "2014, home-made",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Narrow phone-repair shop squeezed between bigger shops; a tiny van.",
+  "real_size_metres": [
+   0.5,
+   0.4
+  ],
+  "colours": [
+   "#1565ff",
+   "#ffffff",
+   "#ffd400"
+  ],
+  "notes": "",
+  "bytes": 4114,
+  "problems": []
+ },
+ {
+  "id": "kwik-screen-palette",
+  "file": "kwik-screen/kwik-screen-palette.svg",
+  "kind": "palette",
+  "brand": "Kwik Screen Phone Repair",
+  "business": "phone repair kiosk",
+  "era": "2014, home-made",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1565ff",
+   "#ffffff",
+   "#ffd400"
+  ],
+  "notes": "",
+  "bytes": 8409,
+  "problems": []
+ },
+ {
+  "id": "kwik-screen-vehicle",
+  "file": "kwik-screen/kwik-screen-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Kwik Screen Phone Repair",
+  "business": "phone repair kiosk",
+  "era": "2014, home-made",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Narrow phone-repair shop squeezed between bigger shops; a tiny van.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1565ff",
+   "#ffffff",
+   "#ffd400"
+  ],
+  "notes": "",
+  "bytes": 14153,
+  "problems": []
+ },
+ {
+  "id": "la-lumbre-logo",
+  "file": "la-lumbre/la-lumbre-logo.svg",
+  "kind": "logo",
+  "brand": "La Lumbre Taqueria",
+  "business": "taqueria and taco truck",
+  "era": "1996, hand-painted",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Taqueria near the port gate and its taco truck at night markets.",
+  "real_size_metres": null,
+  "colours": [
+   "#f7c531",
+   "#c8302c",
+   "#2d8a4e"
+  ],
+  "notes": "Hand-painted 90s: a three-tongue flame, outlined Georgia capitals, a row of paper pennants.",
+  "bytes": 3636,
+  "problems": []
+ },
+ {
+  "id": "la-lumbre-sign",
+  "file": "la-lumbre/la-lumbre-sign.svg",
+  "kind": "sign",
+  "brand": "La Lumbre Taqueria",
+  "business": "taqueria and taco truck",
+  "era": "1996, hand-painted",
+  "where_used": "shopfront fascia over the entrance. Taqueria near the port gate and its taco truck at night markets.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#f7c531",
+   "#c8302c",
+   "#2d8a4e"
+  ],
+  "notes": "",
+  "bytes": 12020,
+  "problems": []
+ },
+ {
+  "id": "la-lumbre-hanging",
+  "file": "la-lumbre/la-lumbre-hanging.svg",
+  "kind": "hanging",
+  "brand": "La Lumbre Taqueria",
+  "business": "taqueria and taco truck",
+  "era": "1996, hand-painted",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Taqueria near the port gate and its taco truck at night markets.",
+  "real_size_metres": [
+   0.5,
+   0.55
+  ],
+  "colours": [
+   "#f7c531",
+   "#c8302c",
+   "#2d8a4e"
+  ],
+  "notes": "",
+  "bytes": 3780,
+  "problems": []
+ },
+ {
+  "id": "la-lumbre-palette",
+  "file": "la-lumbre/la-lumbre-palette.svg",
+  "kind": "palette",
+  "brand": "La Lumbre Taqueria",
+  "business": "taqueria and taco truck",
+  "era": "1996, hand-painted",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#f7c531",
+   "#c8302c",
+   "#2d8a4e"
+  ],
+  "notes": "",
+  "bytes": 9712,
+  "problems": []
+ },
+ {
+  "id": "la-lumbre-vehicle",
+  "file": "la-lumbre/la-lumbre-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "La Lumbre Taqueria",
+  "business": "taqueria and taco truck",
+  "era": "1996, hand-painted",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Taqueria near the port gate and its taco truck at night markets.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#f7c531",
+   "#c8302c",
+   "#2d8a4e"
+  ],
+  "notes": "",
+  "bytes": 16846,
+  "problems": []
+ },
+ {
+  "id": "ashford-herald-logo",
+  "file": "ashford-herald/ashford-herald-logo.svg",
+  "kind": "logo",
+  "brand": "Ashford Herald",
+  "business": "daily newspaper",
+  "era": "masthead 1958, vans 1960s style",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Newspaper offices and print works; delivery vans; newsagent signs. (Front pages are agent 2's.)",
+  "real_size_metres": null,
+  "colours": [
+   "#111111",
+   "#efeae0",
+   "#b5221c"
+  ],
+  "notes": "Old-school daily: a lighthouse roundel between the words of a Georgia masthead, red rules.",
+  "bytes": 12478,
+  "problems": []
+ },
+ {
+  "id": "ashford-herald-sign",
+  "file": "ashford-herald/ashford-herald-sign.svg",
+  "kind": "sign",
+  "brand": "Ashford Herald",
+  "business": "daily newspaper",
+  "era": "masthead 1958, vans 1960s style",
+  "where_used": "shopfront fascia over the entrance. Newspaper offices and print works; delivery vans; newsagent signs. (Front pages are agent 2's.)",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#111111",
+   "#efeae0",
+   "#b5221c"
+  ],
+  "notes": "",
+  "bytes": 10084,
+  "problems": []
+ },
+ {
+  "id": "ashford-herald-hanging",
+  "file": "ashford-herald/ashford-herald-hanging.svg",
+  "kind": "hanging",
+  "brand": "Ashford Herald",
+  "business": "daily newspaper",
+  "era": "masthead 1958, vans 1960s style",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Newspaper offices and print works; delivery vans; newsagent signs. (Front pages are agent 2's.)",
+  "real_size_metres": [
+   0.4,
+   0.75
+  ],
+  "colours": [
+   "#111111",
+   "#efeae0",
+   "#b5221c"
+  ],
+  "notes": "",
+  "bytes": 5754,
+  "problems": []
+ },
+ {
+  "id": "ashford-herald-palette",
+  "file": "ashford-herald/ashford-herald-palette.svg",
+  "kind": "palette",
+  "brand": "Ashford Herald",
+  "business": "daily newspaper",
+  "era": "masthead 1958, vans 1960s style",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#111111",
+   "#efeae0",
+   "#b5221c"
+  ],
+  "notes": "",
+  "bytes": 8156,
+  "problems": []
+ },
+ {
+  "id": "ashford-herald-vehicle",
+  "file": "ashford-herald/ashford-herald-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Ashford Herald",
+  "business": "daily newspaper",
+  "era": "masthead 1958, vans 1960s style",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Newspaper offices and print works; delivery vans; newsagent signs. (Front pages are agent 2's.)",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#111111",
+   "#efeae0",
+   "#b5221c"
+  ],
+  "notes": "",
+  "bytes": 23948,
+  "problems": []
+ },
+ {
+  "id": "last-chance-liquor-logo",
+  "file": "last-chance-liquor/last-chance-liquor-logo.svg",
+  "kind": "logo",
+  "brand": "Last Chance Liquor",
+  "business": "liquor store",
+  "era": "1982 neon on the highway",
+  "where_used": "brand mark; reuse on uniforms, cups, receipts, door glass. Liquor store at the last junction on the desert highway before the long empty stretch.",
+  "real_size_metres": null,
+  "colours": [
+   "#1c1c1c",
+   "#ff3b30",
+   "#ffd23f"
+  ],
+  "notes": "Roadside 80s: a bent neon arrow with chasing bulbs, monoline neon capitals, a sign that has seen things.",
+  "bytes": 7591,
+  "problems": []
+ },
+ {
+  "id": "last-chance-liquor-sign",
+  "file": "last-chance-liquor/last-chance-liquor-sign.svg",
+  "kind": "sign",
+  "brand": "Last Chance Liquor",
+  "business": "liquor store",
+  "era": "1982 neon on the highway",
+  "where_used": "shopfront fascia over the entrance. Liquor store at the last junction on the desert highway before the long empty stretch.",
+  "real_size_metres": [
+   6.0,
+   0.9
+  ],
+  "colours": [
+   "#1c1c1c",
+   "#ff3b30",
+   "#ffd23f"
+  ],
+  "notes": "",
+  "bytes": 13432,
+  "problems": []
+ },
+ {
+  "id": "last-chance-liquor-hanging",
+  "file": "last-chance-liquor/last-chance-liquor-hanging.svg",
+  "kind": "hanging",
+  "brand": "Last Chance Liquor",
+  "business": "liquor store",
+  "era": "1982 neon on the highway",
+  "where_used": "small sign on a bracket or chains beside the door, or over a counter. Liquor store at the last junction on the desert highway before the long empty stretch.",
+  "real_size_metres": [
+   0.5,
+   0.35
+  ],
+  "colours": [
+   "#1c1c1c",
+   "#ff3b30",
+   "#ffd23f"
+  ],
+  "notes": "",
+  "bytes": 3632,
+  "problems": []
+ },
+ {
+  "id": "last-chance-liquor-palette",
+  "file": "last-chance-liquor/last-chance-liquor-palette.svg",
+  "kind": "palette",
+  "brand": "Last Chance Liquor",
+  "business": "liquor store",
+  "era": "1982 neon on the highway",
+  "where_used": "colour reference for anything else made for this business",
+  "real_size_metres": null,
+  "colours": [
+   "#1c1c1c",
+   "#ff3b30",
+   "#ffd23f"
+  ],
+  "notes": "",
+  "bytes": 8838,
+  "problems": []
+ },
+ {
+  "id": "last-chance-liquor-vehicle",
+  "file": "last-chance-liquor/last-chance-liquor-vehicle.svg",
+  "kind": "vehicle",
+  "brand": "Last Chance Liquor",
+  "business": "liquor store",
+  "era": "1982 neon on the highway",
+  "where_used": "side of the firm's van or lorry body (left side; mirror for the right). Liquor store at the last junction on the desert highway before the long empty stretch.",
+  "real_size_metres": [
+   7.0,
+   2.4
+  ],
+  "colours": [
+   "#1c1c1c",
+   "#ff3b30",
+   "#ffd23f"
+  ],
+  "notes": "",
+  "bytes": 17314,
+  "problems": []
+ }
+]

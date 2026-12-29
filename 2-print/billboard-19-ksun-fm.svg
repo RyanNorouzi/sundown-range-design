@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="400" fill="#f05a28"/>
+<circle cx="1020" cy="400" r="60" fill="none" stroke="#1b1b1b" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="110" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="160" fill="none" stroke="#1b1b1b" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="210" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="260" fill="none" stroke="#1b1b1b" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="310" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="360" fill="none" stroke="#1b1b1b" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="410" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.35"/>
+<circle cx="1020" cy="400" r="460" fill="none" stroke="#1b1b1b" stroke-width="10" opacity="0.35"/>
+<rect x="950" y="300" width="140" height="100" fill="#1b1b1b"/>
+<rect x="1016" y="130" width="8" height="170" fill="#1b1b1b"/>
+<line x1="1020" y1="130" x2="990" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="130" x2="1050" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="170" x2="982" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="170" x2="1058" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="210" x2="974" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="210" x2="1066" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="250" x2="966" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<line x1="1020" y1="250" x2="1074" y2="300" stroke="#1b1b1b" stroke-width="3"/>
+<text x="50" y="150" font-family="Impact, Arial" font-size="140" fill="#1b1b1b" letter-spacing="4">KSUN FM</text>
+<text x="52" y="230" font-family="Impact, Arial" font-size="44" fill="#ffffff" letter-spacing="2">THE ONLY THING ON FOR 200 MILES.</text>
+<text x="52" y="290" font-family="Georgia" font-size="30" fill="#1b1b1b" font-style="italic">Classic rock for the long road</text>
+<text x="52" y="360" font-family="Arial" font-size="18" fill="#ffffff" font-weight="bold">Request line 555-0198. DJ Coyote takes requests, in theory.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#000000" stroke-width="0.6" opacity="0.06"/>
+</svg>

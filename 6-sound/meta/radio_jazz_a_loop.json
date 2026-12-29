@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, lounge / jazz station; also usable as bar background in the Velvet Mirage",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "36 bars = three 12-bar blues choruses in F: head, vibraphone solo, head; the Gm7-C7 turnaround leads back to bar 1",
+ "station": "lounge",
+ "style": "medium swing jazz blues: walking upright bass, ride and hi-hat, e-piano comping, vibraphone head and solo",
+ "key": "F major (blues)",
+ "loop": {
+  "bars": 36,
+  "beats_per_bar": 4,
+  "bpm": 131.6872,
+  "bar_length_s": 1.8225,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 36 bars",
+  "start_sample": 0,
+  "end_sample": 2893401,
+  "start_s": 0.0,
+  "end_s": 65.61
+ },
+ "id": "radio_jazz_a_loop",
+ "file": "music/radio_jazz_a_loop.wav",
+ "is_loop": true
+}

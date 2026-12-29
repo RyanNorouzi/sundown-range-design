@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 100" width="150" height="100">
+<rect x="0" y="0" width="150" height="100" fill="#ffffff"/>
+<rect x="0" y="0" width="150" height="100" fill="none" stroke="#111" stroke-width="0.8"/>
+<rect x="0" y="0" width="150" height="16" fill="#16405e"/>
+<text x="6" y="11" font-family="'Arial Black', Arial" font-size="9" fill="#ffffff">AIR CARGO</text>
+<text x="144" y="11" font-family="Arial" font-size="6" fill="#ffffff" text-anchor="end" font-weight="bold">ARROYO AIRWAYS</text>
+<text x="6" y="24" font-family="Arial" font-size="3.4" fill="#555" font-weight="bold">AIR WAYBILL No.</text>
+<text x="6" y="33" font-family="'Arial Black', Arial" font-size="8" fill="#111">784-2290 5513</text>
+<line x1="0" y1="37" x2="150" y2="37" stroke="#111" stroke-width="0.5"/>
+<text x="6" y="44" font-family="Arial" font-size="3.4" fill="#555" font-weight="bold">ORIGIN</text>
+<text x="78" y="44" font-family="Arial" font-size="3.4" fill="#555" font-weight="bold">DESTINATION</text>
+<text x="6" y="54" font-family="'Arial Black', Arial" font-size="5.7" fill="#111">SUNDOWN REGIONAL</text>
+<text x="78" y="54" font-family="'Arial Black', Arial" font-size="5.3" fill="#111">COYOTE WELLS STRIP</text>
+<line x1="75" y1="38" x2="75" y2="60" stroke="#111" stroke-width="0.5"/>
+<line x1="0" y1="60" x2="150" y2="60" stroke="#111" stroke-width="0.5"/>
+<text x="6" y="67" font-family="Arial" font-size="4" fill="#111" font-weight="bold">PIECES  1 of 1     WEIGHT  14 kg</text>
+<text x="6" y="74" font-family="Arial" font-size="4" fill="#111">CONTENTS: “Machine parts” (rattles)</text>
+<rect x="8.1" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="10.2" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="12.3" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="16.5" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="17.6" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="28.1" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="30.2" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="32.3" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="34.4" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="38.6" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="40.7" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="41.8" y="78" width="3.2" height="14" fill="#111"/>
+<rect x="44.9" y="78" width="3.2" height="14" fill="#111"/>
+<rect x="52.3" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="55.5" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="56.5" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="58.6" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="59.7" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="60.7" y="78" width="3.2" height="14" fill="#111"/>
+<rect x="66" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="67.1" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="70.2" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="71.3" y="78" width="3.2" height="14" fill="#111"/>
+<rect x="74.4" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="75.5" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="77.6" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="79.7" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="87.1" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="88.1" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="89.2" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="91.3" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="96.5" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="97.6" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="98.6" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="99.7" y="78" width="2.1" height="14" fill="#111"/>
+<rect x="101.8" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="102.8" y="78" width="1.1" height="14" fill="#111"/>
+<rect x="112" y="66" width="32" height="28" fill="#d7262e"/>
+<text x="128" y="78" font-family="'Arial Black', Arial" font-size="5" fill="#ffffff" text-anchor="middle">THIS</text>
+<text x="128" y="85" font-family="'Arial Black', Arial" font-size="5" fill="#ffffff" text-anchor="middle">WAY</text>
+<text x="128" y="92" font-family="'Arial Black', Arial" font-size="5" fill="#ffffff" text-anchor="middle">UP ↑</text>
+</svg>

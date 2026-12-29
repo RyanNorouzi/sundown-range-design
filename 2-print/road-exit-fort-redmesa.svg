@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 1500" width="3000" height="1500">
+<rect x="0" y="0" width="3000" height="1500" fill="#006b45"/>
+<rect x="24" y="24" width="2952" height="1452" rx="50" fill="none" stroke="#ffffff" stroke-width="24"/>
+<rect x="2350" y="60" width="560" height="220" rx="20" fill="#ffffff"/>
+<text x="2630" y="220" font-family="Arial" font-size="150" fill="#006b45" text-anchor="middle" font-weight="bold">EXIT 9</text>
+<text x="200" y="560" font-family="Arial" font-size="300" fill="#ffffff" font-weight="bold">Fort Redmesa</text>
+<text x="200" y="860" font-family="Arial" font-size="220" fill="#ffffff" font-weight="bold">Main Gate</text>
+<text x="200" y="1200" font-family="Arial" font-size="200" fill="#ffffff" font-weight="bold">1/2 MILE</text>
+<polygon points="2329.4,1168.8 2524.5,973.6 2439.7,888.8 2728.2,871.8 2711.2,1160.3 2626.4,1075.5 2431.2,1270.6" fill="#ffffff"/>
+</svg>

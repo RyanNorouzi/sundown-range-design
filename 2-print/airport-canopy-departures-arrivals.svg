@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 600" width="3000" height="600">
+<rect x="0" y="0" width="3000" height="600" fill="#1b1d21"/>
+<rect x="0" y="0" width="3000" height="600" fill="none" stroke="#3a3d44" stroke-width="20"/>
+<polygon points="273.5,226.5 264.3,254 227.6,290.8 255.2,384.6 242.3,397.4 198.2,320.2 159.6,355.2 163.2,388.2 154,397.4 135.7,364.3 102.6,346 111.8,336.8 144.8,340.4 179.8,301.8 102.6,257.7 115.4,244.8 209.2,272.4 246,235.7" fill="#ffc72c"/>
+<text x="360" y="360" font-family="Arial" font-size="148.7" fill="#ffffff" font-weight="bold" letter-spacing="10">DEPARTURES</text>
+<rect x="1540" y="60" width="8" height="480" fill="#3a3d44"/>
+<polygon points="1793.5,373.5 1766,364.3 1729.2,327.6 1635.4,355.2 1622.6,342.3 1699.8,298.2 1664.8,259.6 1631.8,263.2 1622.6,254 1655.7,235.7 1674,202.6 1683.2,211.8 1679.6,244.8 1718.2,279.8 1762.3,202.6 1775.2,215.4 1747.6,309.2 1784.3,346" fill="#ffc72c"/>
+<text x="1880" y="360" font-family="Arial" font-size="170" fill="#ffffff" font-weight="bold" letter-spacing="10">ARRIVALS</text>
+<text x="360" y="470" font-family="Arial" font-size="50" fill="#ffc72c">Check-in  ·  Private flights kiosk</text>
+<text x="1880" y="470" font-family="Arial" font-size="50" fill="#ffc72c">Meeting point  ·  Taxis  ·  Route 4 bus</text>
+</svg>

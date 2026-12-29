@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, hip-hop station: city driving, the port at night",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "28 bars in C minor, 4-bar chord cycle: keys alone (4), beat (8), stabs and vibes (8), beat with high vibes (8); 16th swing",
+ "station": "hiphop",
+ "style": "boom bap: dusty e-piano 'sample' with tape wow, hard swung drums, sub bass, horn stabs, vibraphone",
+ "key": "C minor",
+ "loop": {
+  "bars": 28,
+  "beats_per_bar": 4,
+  "bpm": 87.808,
+  "bar_length_s": 2.733236,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 28 bars",
+  "start_sample": 0,
+  "end_sample": 3375000,
+  "start_s": 0.0,
+  "end_s": 76.530612
+ },
+ "id": "radio_hiphop_a_loop",
+ "file": "music/radio_hiphop_a_loop.wav",
+ "is_loop": true
+}

@@ -1,0 +1,280 @@
+{
+  "act": 2,
+  "act_title": "Favours",
+  "act_summary": "Mason's debt to the Copper Jackals comes due, Quill wants his vault 'adjusted', and everyone the player meets wants one small favour that is not small.",
+  "missions": [
+    {
+      "id": "m11_picture_this",
+      "title": "Picture This",
+      "giver": "nico_saltash",
+      "type": "convoy",
+      "summary": "Mason owes the Jackals. Recruit one Jackal at the turf and lead the convoy out to the bunker on the highway.",
+      "places": ["Copper Jackals turf (z 126 street and the x 1360 street)", "Jackal Customs", "the Jackals' bunker, x 468"],
+      "steps": [
+        "Drive to the turf. Nico waits at Jackal Customs.",
+        "Recruit one idle member ([Q], $1,500).",
+        "Get in your car. Their supercar pulls out through the east gate behind you.",
+        "Lead the convoy west on the highway to the bunker mound."
+      ],
+      "fail": ["The recruit dies.", "You shoot a member (the turf turns on you).", "Any wanted star."],
+      "pay": { "cash": 2000, "note": "Nico refunds the recruit fee, 'as a gesture'. He also keeps the recruit." },
+      "wanted_stars": 0,
+      "uses": ["gang recruiting", "convoy driver.js", "bunker"],
+      "new_glue": "Arrival check at BUNKER with a recruit in convoy.",
+      "lines": [
+        { "who": "nico_saltash", "text": "Picture this: Mason owes us, you owe Mason, so you owe us. Beautiful." },
+        { "who": "mason", "text": "I don't owe them much. I owe them some. A medium amount." },
+        { "who": "nico_saltash", "text": "Recruit one of my people. Bring them back alive. Math is love." },
+        { "who": "nico_saltash", "text": "They'll follow you like a shadow with a supercar. Don't brake hard." },
+        { "who": "nico_saltash", "text": "The bunker. Our little hole in the ground. Very cosy. Very loud." },
+        { "who": "nico_saltash", "text": "You lost my guy. That's not a debt now. That's a feeling." }
+      ]
+    },
+    {
+      "id": "m12_last_orders",
+      "title": "Last Orders",
+      "giver": "nico_saltash",
+      "type": "bar",
+      "summary": "Nico wants a roadside bar's back-office money as interest. Sneak past the guards, hold [Q] in the office, drive on.",
+      "places": ["the next roadside bar on the highway (Rustwater, The Bent Nail, etc.)"],
+      "steps": [
+        "Drive out to the next bar on the highway.",
+        "Get past the soldiers guarding it, by sneaking or fighting.",
+        "Reach the back office and hold [Q] to take the money.",
+        "Drive on and lose the stars."
+      ],
+      "fail": ["You die.", "Mason bleeds out.", "You are arrested."],
+      "pay": { "cash": 0, "note": "The bar's own takings (they grow with distance). Nico takes half, 'interest'." },
+      "wanted_stars": 2,
+      "uses": ["bar raid, guards, alarm, back office", "stars for alarm and money", "repair cabinet"],
+      "new_glue": "Take half of the back-office money on success.",
+      "lines": [
+        { "who": "nico_saltash", "text": "Opportunity knocks. Then it kicks the door in. That's the crew way." },
+        { "who": "nico_saltash", "text": "The back office. The money sleeps there. Wake it gently." },
+        { "who": "mason", "text": "Soldiers. Guarding a bar. In the desert. Somebody here really loves their peanuts." },
+        { "who": "mason", "text": "Alarm's up. That's bad. Grab the money. Grab me. In that order." },
+        { "who": "nico_saltash", "text": "Half for us, half for you. That's not a cut. That's friendship." },
+        { "who": "opal_reyes", "text": "Another bar on the highway. Same story. Different jukebox. Noted." }
+      ]
+    },
+    {
+      "id": "m13_liquidity_event",
+      "title": "A Liquidity Event",
+      "giver": "teodor_quill",
+      "type": "bank",
+      "summary": "Quill calls. He'd like two teller drawers emptied at his own bank, as 'a test of the alarms'. Get out of the city and lose the star.",
+      "places": ["Ashford Savings & Trust hall", "behind the teller counter", "the city edge"],
+      "steps": [
+        "Walk into Ashford Savings & Trust on foot.",
+        "Get behind the counter and empty two teller drawers (hold [Q]).",
+        "Leave the bank and the city with your star.",
+        "Lose the star; the penthouse wardrobe helps."
+      ],
+      "fail": ["Arrested.", "You touch the vault door (that's Thursday's job).", "Three stars or more."],
+      "pay": { "cash": 0, "note": "What's in the drawers, about $2-3.5k each. Quill sends a $500 'consultancy fee'." },
+      "wanted_stars": 1,
+      "uses": ["bank teller drawers (police.atLeast(1))", "penthouse wardrobe (one star less)"],
+      "new_glue": "Count drawers taken; fail if the drill prompt is used.",
+      "lines": [
+        { "who": "teodor_quill", "text": "With respect, our alarms need testing. You'd be the test." },
+        { "who": "teodor_quill", "text": "I don't hire criminals. I engage independent contractors with flexible ethics." },
+        { "who": "teodor_quill", "text": "Two drawers. Not three. Three is greed, and greed is my department." },
+        { "who": "mason", "text": "We're robbing a bank for the bank. I need to sit down. In the car." },
+        { "who": "teodor_quill", "text": "The alarms worked beautifully. You'll find a fee in your account. Small." },
+        { "who": "teodor_quill", "text": "Should you be detained, we would of course have never met. Biscuit?" }
+      ]
+    },
+    {
+      "id": "m14_something_to_drink",
+      "title": "Something to Drink",
+      "giver": "lupe_ortega",
+      "type": "follow",
+      "summary": "Lupe says Quill's driver drinks at the Mirage on Fridays. Buy bottle service to sit near him, then follow his car back to the port.",
+      "places": ["Velvet Mirage bar and VIP lounge", "the highway", "Ashford Port gate"],
+      "steps": [
+        "Go to the Velvet Mirage after dark.",
+        "Hold [Q] at the VIP rope for bottle service ($250).",
+        "When Quill's driver leaves, follow his car into the city.",
+        "Stay with it as far as Ashford Port; mark where it parks."
+      ],
+      "fail": ["Any gunshot in or near the club (the floor empties).", "Losing the car for 12 s.", "Any star."],
+      "pay": { "cash": 1000, "note": "Lupe pays, and the drink is on the house. The bottle service isn't." },
+      "wanted_stars": 0,
+      "uses": ["Velvet Mirage drinks and VIP rope", "panic on gunfire", "civcar follow", "port"],
+      "new_glue": "A named driver NPC who leaves after the VIP minute; follow checks.",
+      "lines": [
+        { "who": "lupe_ortega", "text": "Something to drink? You look like someone with a short week ahead." },
+        { "who": "lupe_ortega", "text": "The VIP rope is velvet. The bouncer behind it is not." },
+        { "who": "lupe_ortega", "text": "The one in the grey jacket drives for Quill. He tips badly. Watch him." },
+        { "who": "lupe_ortega", "text": "Guns stay holstered in here, sweetheart. Music costs more to restart." },
+        { "who": "mason", "text": "He's leaving. I'm leaving. I paid for the peanuts. I'm taking the peanuts." },
+        { "who": "lupe_ortega", "text": "I don't sell secrets. I rent them by the hour, like the booths." }
+      ]
+    },
+    {
+      "id": "m15_visitor_pass",
+      "title": "Visitor Pass",
+      "giver": "hollis_dunmore",
+      "type": "fort",
+      "summary": "Dunmore wants to meet inside Fort Redmesa, legally. Buy a visitor pass, drive in, park at the motor pool, leave before it expires.",
+      "places": ["Fort Redmesa main gate (x 6350)", "the level crossing", "motor pool sheds"],
+      "steps": [
+        "Drive the access road to the main gate, over the level crossing.",
+        "On foot at the booth, hold [Q] to buy a visitor pass ($5,000).",
+        "Drive in when the booms lift. Park at the motor pool.",
+        "Listen to Dunmore. Leave before the 3-minute pass runs out."
+      ],
+      "fail": ["Entering the armoury, HQ offices or ammunition area.", "Outstaying the pass.", "Firing a gun."],
+      "pay": { "cash": 9000, "note": "Dunmore refunds the pass and adds four thousand, from a fund called 'Morale'." },
+      "wanted_stars": 0,
+      "uses": ["base gate, pass, booms, restricted areas", "level crossing gates", "trespass rules"],
+      "new_glue": "Dunmore placed at the motor pool; pass timer shown as objective.",
+      "lines": [
+        { "who": "hollis_dunmore", "text": "Visitor pass is five thousand. Visiting is free. Leaving is extra." },
+        { "who": "hollis_dunmore", "text": "This is a strategic reallocation of assets. Do not call it theft on base." },
+        { "who": "hollis_dunmore", "text": "Quill pays me to store crates. I don't ask. I salute them." },
+        { "who": "mason", "text": "Lot of tanks. Lot of men. All very tidy. I feel underdressed." },
+        { "who": "hollis_dunmore", "text": "Your pass expires in sixty seconds. So does my patience. Over." },
+        { "who": "hollis_dunmore", "text": "You walked into the armoury. On a visitor pass. Do you want a war?" }
+      ]
+    },
+    {
+      "id": "m16_quiet_shelf",
+      "title": "Operation Quiet Shelf",
+      "giver": "hollis_dunmore",
+      "type": "fort_train",
+      "summary": "Take the classified briefcase from the commander's desk at Fort Redmesa HQ, then ride the shuttle to Coyote Wells, where police wait on the platform.",
+      "places": ["Fort Redmesa HQ, commander's office", "Fort Redmesa station", "the shuttle", "Coyote Wells station"],
+      "steps": [
+        "Enter Fort Redmesa (pass or not; the HQ offices will turn it hostile).",
+        "Hold [Q] at the commander's desk for the briefcase.",
+        "Get out of the wire and reach Fort Redmesa station.",
+        "Board the eastbound shuttle to Coyote Wells.",
+        "A stakeout waits on the platform. Get off and lose them."
+      ],
+      "fail": ["Arrested.", "You die with the briefcase.", "Missing the shuttle for a whole cycle."],
+      "pay": { "cash": 20000, "note": "The briefcase's $15,000, plus $5,000 from Dunmore when it's 'audited'." },
+      "wanted_stars": 2,
+      "uses": ["HQ briefcase loot", "base hostility, siren, wedge barrier", "shuttle boarding", "police stakeout"],
+      "new_glue": "Mark the briefcase as a mission item; meet Dunmore's man at Coyote Wells.",
+      "lines": [
+        { "who": "hollis_dunmore", "text": "The briefcase is classified. Classified as mine, after Tuesday." },
+        { "who": "hollis_dunmore", "text": "Operation Quiet Shelf is a go. Over. There is no Operation Quiet Shelf." },
+        { "who": "mason", "text": "There's a siren. It's for us. It's very sure it's for us." },
+        { "who": "mason", "text": "A train. Good. Trains don't have roadblocks. Trains have ticket machines." },
+        { "who": "opal_reyes", "text": "Team to Coyote Wells platform. They're on the shuttle. Let them come." },
+        { "who": "hollis_dunmore", "text": "If anyone asks, you were never inside the wire, and the wire was never cut." }
+      ]
+    },
+    {
+      "id": "m17_honeymooners",
+      "title": "Honeymooners",
+      "giver": "ines_varga",
+      "type": "charter",
+      "summary": "Varga needs two 'honeymooners' on a charter to Coyote Wells. An envelope waits at the strip counter. Fly back with it.",
+      "places": ["Sundown Regional Airport FBO desk and jet hangar", "Coyote Wells airstrip counter"],
+      "steps": [
+        "Go to the private-flight desk by the jet hangar.",
+        "Book the flight to Coyote Wells airstrip ($3,000).",
+        "Ride in the cabin. Smile at the window.",
+        "At the strip counter, collect the envelope.",
+        "Book the flight back to Sundown Regional ($3,000)."
+      ],
+      "fail": ["Any wanted star at either desk.", "Opening the envelope (it's sealed with wax; it knows)."],
+      "pay": { "cash": 10000, "note": "Varga covers both fares and adds $4,000. The envelope is for Quill." },
+      "wanted_stars": 0,
+      "uses": ["charter booking at FBO and strip", "cabin ride, fast-forward", "strip counter"],
+      "new_glue": "An envelope pick-up prompt at the strip counter.",
+      "lines": [
+        { "who": "ines_varga", "text": "Roger. You two are on honeymoon. Look happy. Look tired. Both." },
+        { "who": "ines_varga", "text": "Checklist: doors, fuel, nerves. Two out of three. Good enough." },
+        { "who": "mason", "text": "Who's the bride? I'm not the bride. I'll be the bride if it helps." },
+        { "who": "ines_varga", "text": "Altitude four hundred. Ashford City on the left. Your problems below." },
+        { "who": "ines_varga", "text": "The envelope's addressed to a bank. Don't ask which. You know which." },
+        { "who": "ines_varga", "text": "Back on the ground. Congratulations. It was a lovely wedding." }
+      ]
+    },
+    {
+      "id": "m18_kestrel_line",
+      "title": "Kestrel Line",
+      "giver": "delphine_vasko",
+      "type": "harbour",
+      "summary": "A Kestrel Line officer on the freighter at the quay sold Quill out. Come alongside at night, step aboard, take his ledger, get back to the marina.",
+      "places": ["The Marina", "the freighter at the quay", "the tug and the launch nearby"],
+      "steps": [
+        "After dark, take a boat from the marina.",
+        "Come alongside the freighter at the quay.",
+        "Step onto its deck and walk aft to the wheelhouse.",
+        "Hold [Q] at the chart table for the ledger.",
+        "Return the boat to the marina."
+      ],
+      "fail": ["The boat sinks with the ledger.", "Any gunfire on the freighter.", "Dawn."],
+      "pay": { "cash": 3000, "note": "Delphine pays from the ledger she keeps on Quill. She's had it a while." },
+      "wanted_stars": 0,
+      "uses": ["harbour boats", "walking on vessel decks (kinematic body near you)", "freighter at the quay"],
+      "new_glue": "A pick-up on the freighter's deck.",
+      "lines": [
+        { "who": "delphine_vasko", "text": "The Kestrel Line officer kept a second set of books. Sailors do." },
+        { "who": "delphine_vasko", "text": "The freighter sails at dawn. Ships don't like waiting. Neither do I." },
+        { "who": "mason", "text": "We're climbing onto a ship. In the dark. From a smaller ship. Great." },
+        { "who": "delphine_vasko", "text": "The ledger is blue. Everything on that ship is blue. Take the blue one." },
+        { "who": "delphine_vasko", "text": "Corvane, Ostrea, Vantry. All paying Quill. All in ink. Lovely." },
+        { "who": "delphine_vasko", "text": "Shots on a freighter at night. The whole port heard. Get out of my bay." }
+      ]
+    },
+    {
+      "id": "m19_confidential",
+      "title": "Copper Cab Confidential",
+      "giver": "rollo_pike",
+      "type": "taxi",
+      "summary": "Wren's source lands at Sundown Regional. Pick her up at the departures kerb and drive her to Halcyon Tower. Someone sold your pick-up time.",
+      "places": ["Sundown Regional Airport frontage road and kerb", "the highway", "Halcyon Tower lobby"],
+      "steps": [
+        "Drive the cab to the airport's departures kerb.",
+        "Stop within 13 m of the source; she gets in.",
+        "Police appear on the highway: two stars.",
+        "Lose them or outrun them to Halcyon Tower without wrecking the ride."
+      ],
+      "fail": ["The source walks out.", "Arrested.", "The source is hurt."],
+      "pay": { "cash": 2500, "note": "Fare plus a tip from the Ashford Herald's expenses. They'll query it." },
+      "wanted_stars": 2,
+      "uses": ["taxi passenger", "airport landside kerb", "police 2 stars (they shoot)", "tower lobby"],
+      "new_glue": "Named passenger; set two stars on the highway leg.",
+      "lines": [
+        { "who": "rollo_pike", "text": "Airport pick-up, Sunshine. Wren's friend. Nobody knows. I told nobody. Twice." },
+        { "who": "npc_source_marta", "text": "I counted money at that bank for nine years. Some of it twice. Drive." },
+        { "who": "npc_source_marta", "text": "Police? Already? Who did you tell?" },
+        { "who": "rollo_pike", "text": "I might have mentioned it to a man. A nice man. In a grey suit." },
+        { "who": "mason", "text": "Rollo sold us. Rollo sells everything. I'm surprised he kept the cab." },
+        { "who": "wren_calloway", "text": "She's here. She's talking. I'm writing. Nobody breathe." }
+      ]
+    },
+    {
+      "id": "m20_wrong_box",
+      "title": "The Wrong Box",
+      "giver": "gus_marrow",
+      "type": "courier",
+      "summary": "A courier shift. One box is addressed to Quill but holds the Kestrel ledger's twin. Deliver it to Wren on the Herald's newsroom floor instead.",
+      "places": ["Shed 4", "Halcyon Tower lobby and lifts", "the newsroom floor"],
+      "steps": [
+        "Start a courier shift and load at Shed 4.",
+        "Deliver the first three doors as usual.",
+        "Take the fourth box to Halcyon Tower, not to the bank.",
+        "Ride a lift to the newsroom floor and hand it to Wren."
+      ],
+      "fail": ["The box is delivered to the bank.", "Any star before the tower.", "The shift ends early."],
+      "pay": { "cash": 1000, "note": "Gus suspends you from courier work for ten minutes. Then rehires you, quietly." },
+      "wanted_stars": 0,
+      "uses": ["courier shift", "tower lobby and lifts", "newsroom floor kind"],
+      "new_glue": "Swap the fourth address; lock the courier job for 10 minutes.",
+      "lines": [
+        { "who": "gus_marrow", "text": "Fourth box goes to the bank. Rule two. I'm not looking at you." },
+        { "who": "gus_marrow", "text": "I said I'm not looking. I'm looking at my clipboard. Very hard." },
+        { "who": "mason", "text": "We're not delivering to the bank. We're delivering to justice. Upstairs." },
+        { "who": "wren_calloway", "text": "LOCAL DRIVER LINKED TO EVERYTHING. Too long? Hand me the box." },
+        { "who": "gus_marrow", "text": "Wrong address. You're suspended. Ten minutes. Get a coffee. Good work." },
+        { "who": "teodor_quill", "text": "My parcel is late. Lateness is a form of theft. I know theft." }
+      ]
+    }
+  ]
+}

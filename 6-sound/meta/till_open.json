@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "diners, bars, Bay Supply Co., pawn shop: mechanical cash register sale",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "three key clacks, the crank, the bell, the drawer rolling out and hitting its stop, coins settling",
+ "id": "till_open",
+ "file": "sfx/till_open.wav",
+ "is_loop": false
+}

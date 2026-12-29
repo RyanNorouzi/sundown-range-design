@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, lounge / jazz station; hotel lobbies, airport lounge, the penthouse",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "40 bars in D minor: flute theme (16), vibraphone theme over strings (16), flute and vibes together (8), A7b9 leads back to Dm9",
+ "station": "lounge",
+ "style": "bossa nova: nylon guitar comping, rim clave, shaker, upright bass, flute and vibraphone",
+ "key": "D minor",
+ "loop": {
+  "bars": 40,
+  "beats_per_bar": 4,
+  "bpm": 140.0,
+  "bar_length_s": 1.714286,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 40 bars",
+  "start_sample": 0,
+  "end_sample": 3024000,
+  "start_s": 0.0,
+  "end_s": 68.571429
+ },
+ "id": "radio_jazz_b_loop",
+ "file": "music/radio_jazz_b_loop.wav",
+ "is_loop": true
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "hanging wooden bar and shop signs (Velvet Mirage alley, diners, the desert highway): hit and set swinging",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "hollow board knock, short chain rattle, fading creaks as it swings",
+ "id": "sign_hit_wood",
+ "file": "sfx/sign_hit_wood.wav",
+ "is_loop": false
+}

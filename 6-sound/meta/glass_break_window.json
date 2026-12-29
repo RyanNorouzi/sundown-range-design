@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "shop windows, car windows, bar mirrors: large pane shattering",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "thump and crack, a burst of ringing shards, pieces raining onto the pavement for about a second",
+ "id": "glass_break_window",
+ "file": "sfx/glass_break_window.wav",
+ "is_loop": false
+}

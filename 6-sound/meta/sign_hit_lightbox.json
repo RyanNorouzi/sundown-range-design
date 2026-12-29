@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "illuminated shopfront and neon signs: hit or shot",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "plastic shell crack, glass tube tink, electrical fizz and a dying 100 Hz ballast hum",
+ "id": "sign_hit_lightbox",
+ "file": "sfx/sign_hit_lightbox.wav",
+ "is_loop": false
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "bars (Velvet Mirage and others): bottle smashed on the floor or shot off a shelf",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "hollow pop, short bright shatter, a few pieces skittering",
+ "id": "glass_break_bottle",
+ "file": "sfx/glass_break_bottle.wav",
+ "is_loop": false
+}

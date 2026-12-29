@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 580" width="380" height="580">
+<rect x="0" y="0" width="380" height="580" fill="#efece4"/>
+<rect x="14" y="12" width="62" height="22" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="45" y="21" font-family="'Arial Black', Arial" font-size="5" fill="#161514" text-anchor="middle">MORNING EDITION</text>
+<text x="45" y="29" font-family="Arial" font-size="3.2" fill="#161514" text-anchor="middle">Six sections inside</text>
+<rect x="304" y="12" width="62" height="22" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="335" y="20" font-family="Arial" font-size="4" fill="#161514" text-anchor="middle" font-weight="bold">TODAY: Sunny, 91°</text>
+<text x="335" y="27" font-family="Arial" font-size="3.4" fill="#161514" text-anchor="middle">Tonight: clear, 68°</text>
+<text x="335" y="32" font-family="Arial" font-size="3" fill="#161514" text-anchor="middle" font-style="italic">Full weather, Page 2</text>
+<text x="190" y="47" font-family="Georgia" font-size="24.9" fill="#161514" text-anchor="middle" font-weight="bold" font-style="italic">Ashford Herald</text>
+<text x="190" y="58" font-family="Georgia" font-size="4" fill="#161514" text-anchor="middle" font-style="italic">“We print what they’d rather we didn’t”</text>
+<rect x="14" y="62" width="352" height="1.2" fill="#161514"/>
+<rect x="14" y="64.2" width="352" height="0.3" fill="#161514"/>
+<text x="14" y="70" font-family="Arial" font-size="3.4" fill="#161514" font-weight="bold">VOL. CXXVIII  ·  No. 41,207</text>
+<text x="190" y="70" font-family="Arial" font-size="3.6" fill="#161514" text-anchor="middle" font-weight="bold">TUESDAY, JUNE 10</text>
+<text x="366" y="70" font-family="Arial" font-size="3.4" fill="#161514" text-anchor="end" font-weight="bold">ASHFORD CITY  ·  $1.25</text>
+<rect x="14" y="72.5" width="352" height="0.3" fill="#161514"/>
+<rect x="14" y="73.6" width="352" height="1" fill="#161514"/>
+<text x="190" y="92" font-family="Georgia" font-size="17" fill="#161514" text-anchor="middle" font-weight="bold">PORT BOXES “ALL ACCOUNTED FOR,”</text>
+<text x="190" y="110" font-family="Georgia" font-size="17" fill="#161514" text-anchor="middle" font-weight="bold">SAYS MAN COUNTING THEM</text>
+<text x="190" y="120" font-family="Georgia" font-size="5.2" fill="#161514" text-anchor="middle" font-style="italic">Harbour master says some containers were “briefly in the wrong place”; customs cites binder</text>
+<rect x="14" y="125" width="352" height="0.4" fill="#161514"/>
+<rect x="14" y="129" width="209.2" height="110" fill="#b9b6ae"/>
+<rect x="14" y="197.2" width="209.2" height="41.8" fill="#8d8a83"/>
+<rect x="53.8" y="148.8" width="4" height="50.6" fill="#3c3b38"/>
+<rect x="53.8" y="148.8" width="46" height="3.5" fill="#3c3b38"/>
+<rect x="39.1" y="148.8" width="16.7" height="3.5" fill="#3c3b38"/>
+<line x1="80.9" y1="151" x2="80.9" y2="184" stroke="#3c3b38" stroke-width="0.5"/>
+<rect x="116.6" y="148.8" width="4" height="50.6" fill="#3c3b38"/>
+<rect x="116.6" y="148.8" width="46" height="3.5" fill="#3c3b38"/>
+<rect x="101.9" y="148.8" width="16.7" height="3.5" fill="#3c3b38"/>
+<line x1="143.7" y1="151" x2="143.7" y2="184" stroke="#3c3b38" stroke-width="0.5"/>
+<rect x="179.4" y="148.8" width="4" height="50.6" fill="#3c3b38"/>
+<rect x="179.4" y="148.8" width="46" height="3.5" fill="#3c3b38"/>
+<rect x="164.6" y="148.8" width="16.7" height="3.5" fill="#3c3b38"/>
+<line x1="206.5" y1="151" x2="206.5" y2="184" stroke="#3c3b38" stroke-width="0.5"/>
+<rect x="18" y="184" width="13.4" height="7" fill="#7f7c75"/>
+<rect x="32.4" y="184" width="13.4" height="7" fill="#57554f"/>
+<rect x="46.7" y="184" width="13.4" height="7" fill="#57554f"/>
+<rect x="61.1" y="191" width="13.4" height="7" fill="#57554f"/>
+<rect x="75.5" y="191" width="13.4" height="7" fill="#6b6964"/>
+<rect x="89.9" y="184" width="13.4" height="7" fill="#57554f"/>
+<rect x="104.2" y="184" width="13.4" height="7" fill="#57554f"/>
+<rect x="118.6" y="191" width="13.4" height="7" fill="#7f7c75"/>
+<rect x="133" y="184" width="13.4" height="7" fill="#7f7c75"/>
+<rect x="147.3" y="191" width="13.4" height="7" fill="#57554f"/>
+<rect x="161.7" y="184" width="13.4" height="7" fill="#7f7c75"/>
+<rect x="176.1" y="184" width="13.4" height="7" fill="#57554f"/>
+<rect x="190.5" y="184" width="13.4" height="7" fill="#6b6964"/>
+<rect x="204.8" y="184" width="13.4" height="7" fill="#7f7c75"/>
+<rect x="152.1" y="190.6" width="12" height="6" fill="#2d2c2a"/>
+<circle cx="154.1" cy="197.2" r="1.8" fill="#2d2c2a"/>
+<circle cx="162.1" cy="197.2" r="1.8" fill="#2d2c2a"/>
+<rect x="14" y="129" width="209.2" height="110" fill="none" stroke="#161514" stroke-width="0.3"/>
+<text x="14" y="243.2" font-family="Arial" font-size="3" fill="#161514" font-style="italic">A forklift leaves the container yard at North Gate, in a photograph supplied by a reader who asked not to be named “because of the forklift.” PHOTO:</text>
+<text x="14" y="247" font-family="Arial" font-size="3" fill="#161514" font-style="italic">READER SUBMITTED</text>
+<text x="14" y="253.1" font-family="Arial" font-size="3.3" fill="#161514" font-weight="bold">By MARTA KOWALCZYK, Herald Staff</text>
+<text x="14" y="259.2" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Ashford Port officials on Monday insisted</text>
+<text x="14" y="263.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">that every container passing through the</text>
+<text x="14" y="268.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">North Gate last month was logged,</text>
+<text x="14" y="273.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">weighed and checked, after a Herald</text>
+<text x="14" y="277.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">reader reported seeing a forklift “leaving</text>
+<text x="14" y="282.6" font-family="Georgia" font-size="3.6" fill="#161514">in a hurry” at three in the morning.</text>
+<text x="18.3" y="287.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Harbour Master Ruth Calloway said the</text>
+<text x="14" y="292" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">port handled more than 160,000 boxes in</text>
+<text x="14" y="296.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">May and lost none of them. “Some were</text>
+<text x="14" y="301.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">briefly in the wrong place,” she said.</text>
+<text x="14" y="306" font-family="Georgia" font-size="3.6" fill="#161514">“That is not the same as lost.”</text>
+<text x="89.7" y="259.2" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Asked which boxes had been in the wrong</text>
+<text x="85.4" y="263.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">place, Ms. Calloway said the information</text>
+<text x="85.4" y="268.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">was kept in a binder, and that the binder</text>
+<text x="85.4" y="273.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">had also been briefly in the wrong place.</text>
+<text x="85.4" y="277.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">It has since been found on top of a</text>
+<text x="85.4" y="282.6" font-family="Georgia" font-size="3.6" fill="#161514">vending machine in Shed 1.</text>
+<text x="89.7" y="287.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Customs officers declined to comment,</text>
+<text x="85.4" y="292" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">citing the binder. A spokesman for the</text>
+<text x="85.4" y="296.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Kestrel Line said its boxes were “exactly</text>
+<text x="85.4" y="301.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">where the paperwork says, give or take a</text>
+<text x="85.4" y="306" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">quay.” Corvane and Ostrea did not return</text>
+<text x="156.8" y="259.2" font-family="Georgia" font-size="3.6" fill="#161514">calls before this edition went to press.</text>
+<text x="161.1" y="263.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Dock workers who spoke to the Herald</text>
+<text x="156.8" y="268.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">described the night shift as “quiet,</text>
+<text x="156.8" y="273.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">mostly,” though two said they had been</text>
+<text x="156.8" y="277.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">told to take an unusually long tea break</text>
+<text x="156.8" y="282.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">on the night in question. “Nobody says no</text>
+<text x="156.8" y="287.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">to a long tea break,” one said. “That is the</text>
+<text x="156.8" y="292" font-family="Georgia" font-size="3.6" fill="#161514">whole trick of it.”</text>
+<text x="161.1" y="296.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">The port authority has promised a full</text>
+<text x="156.8" y="301.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">review, to be completed once the binder</text>
+<text x="156.8" y="306" font-family="Georgia" font-size="3.6" fill="#161514">has been photocopied.</text>
+<rect x="82.8" y="255.6" width="0.3" height="52.5" fill="#161514"/>
+<rect x="154.2" y="255.6" width="0.3" height="52.5" fill="#161514"/>
+<rect x="14" y="310.1" width="209.2" height="0.4" fill="#161514"/>
+<text x="14" y="320.3" font-family="Georgia" font-size="6.3" fill="#161514" font-weight="bold">COURIER FIRM HIRING “ANYONE WITH A CAR AND A PULSE”</text>
+<text x="14" y="326.5" font-family="Arial" font-size="3.3" fill="#161514" font-weight="bold">By SAM IRELAND</text>
+<text x="14" y="332.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Ashford Parcel says it needs forty new</text>
+<text x="14" y="337.3" font-family="Georgia" font-size="3.6" fill="#161514">drivers before the holiday rush.</text>
+<text x="14" y="342" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Applicants must hold a licence, own a car</text>
+<text x="14" y="346.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">and be able to find Shed 4, which the firm</text>
+<text x="14" y="351.3" font-family="Georgia" font-size="3.6" fill="#161514">admits “is harder than it sounds.”</text>
+<text x="18.3" y="356" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Pay rises with punctuality and falls with</text>
+<text x="14" y="360.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">dents. “We check the bodywork when you</text>
+<text x="14" y="365.4" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">come back,” said depot manager Tess</text>
+<text x="85.4" y="332.6" font-family="Georgia" font-size="3.6" fill="#161514">Okonjo. “We can always tell. The</text>
+<text x="85.4" y="337.3" font-family="Georgia" font-size="3.6" fill="#161514">scratches have a way of looking guilty.”</text>
+<text x="89.7" y="342" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">The firm’s best driver last year completed</text>
+<text x="85.4" y="346.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">eleven thousand deliveries and was late</text>
+<text x="85.4" y="351.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">only twice, both times, she said, “because</text>
+<text x="85.4" y="356" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">of the bridge.” There is no bridge on the</text>
+<text x="85.4" y="360.7" font-family="Georgia" font-size="3.6" fill="#161514">route.</text>
+<text x="89.7" y="365.4" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Applications at the depot gate from 7 a.m.</text>
+<text x="156.8" y="332.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Bring your own car, your own licence</text>
+<text x="156.8" y="337.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">and, ideally, your own sense of direction.</text>
+<text x="156.8" y="342" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Drivers who have previously worked for</text>
+<text x="156.8" y="346.7" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Copper Cab are welcome, though the firm</text>
+<text x="156.8" y="351.3" font-family="Georgia" font-size="3.6" fill="#161514">asks that they stop honking at</text>
+<text x="156.8" y="356" font-family="Georgia" font-size="3.6" fill="#161514">pedestrians.</text>
+<rect x="82.8" y="329" width="0.3" height="38.4" fill="#161514"/>
+<rect x="154.2" y="329" width="0.3" height="38.4" fill="#161514"/>
+<rect x="14" y="369.5" width="209.2" height="0.8" fill="#161514"/>
+<text x="14" y="376.5" font-family="'Arial Black', Arial" font-size="4.6" fill="#161514">CLASSIFIEDS</text>
+<text x="223.2" y="376.5" font-family="Arial" font-size="3.1" fill="#161514" text-anchor="end" font-style="italic">To place an ad, call 555-0100</text>
+<text x="14" y="384.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">FOR SALE:</text>
+<text x="31.2" y="384.7" font-family="Arial" font-size="3.2" fill="#161514"> speedboat, needs work, needs</text>
+<text x="14" y="388.7" font-family="Arial" font-size="3.2" fill="#161514">water. $2,200 or best offer. Marina berth 14.</text>
+<text x="14" y="394.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">PSYCHIC READINGS.</text>
+<text x="46.8" y="394.7" font-family="Arial" font-size="3.2" fill="#161514"> Walk-ins welcome. I</text>
+<text x="14" y="398.7" font-family="Arial" font-size="3.2" fill="#161514">knew you would read this.</text>
+<text x="14" y="404.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">ROOM FOR RENT.</text>
+<text x="42.1" y="404.7" font-family="Arial" font-size="3.2" fill="#161514"> Juniper St. Quiet tenant</text>
+<text x="14" y="408.7" font-family="Arial" font-size="3.2" fill="#161514">wanted. The current tenant is not quiet, which</text>
+<text x="14" y="412.7" font-family="Arial" font-size="3.2" fill="#161514">is why he is leaving. 555-0131.</text>
+<text x="14" y="418.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">CHURCH BAKE SALE</text>
+<text x="47.2" y="418.7" font-family="Arial" font-size="3.2" fill="#161514"> Sunday after the</text>
+<text x="14" y="422.7" font-family="Arial" font-size="3.2" fill="#161514">service. The lemon bars go first. Plan</text>
+<text x="14" y="426.7" font-family="Arial" font-size="3.2" fill="#161514">accordingly.</text>
+<text x="14" y="432.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">TAXI DRIVERS WANTED.</text>
+<text x="52.2" y="432.7" font-family="Arial" font-size="3.2" fill="#161514"> Copper Cab. Must</text>
+<text x="14" y="436.7" font-family="Arial" font-size="3.2" fill="#161514">know the city, or be good at pretending.</text>
+<text x="14" y="442.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">FOUND:</text>
+<text x="26.4" y="442.7" font-family="Arial" font-size="3.2" fill="#161514"> one hubcap, Ashford Blvd. Chrome,</text>
+<text x="14" y="446.7" font-family="Arial" font-size="3.2" fill="#161514">slightly bent. Collect from Pico Hardware.</text>
+<text x="14" y="452.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">HANDYMAN.</text>
+<text x="33.5" y="452.7" font-family="Arial" font-size="3.2" fill="#161514"> Fences, roofs, gutters. No job</text>
+<text x="14" y="456.7" font-family="Arial" font-size="3.2" fill="#161514">too small; several jobs too large. 555-0186.</text>
+<text x="14" y="462.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">FREE KITTENS.</text>
+<text x="38" y="462.7" font-family="Arial" font-size="3.2" fill="#161514"> Three. Two of them are</text>
+<text x="14" y="466.7" font-family="Arial" font-size="3.2" fill="#161514">lovely. Sage St, ring twice.</text>
+<text x="14" y="472.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">NIGHT SHIFT</text>
+<text x="34.1" y="472.7" font-family="Arial" font-size="3.2" fill="#161514"> forklift driver wanted, Ashford</text>
+<text x="14" y="476.7" font-family="Arial" font-size="3.2" fill="#161514">Port. No questions asked, none answered.</text>
+<rect x="82.8" y="379.5" width="0.3" height="108.5" fill="#161514"/>
+<text x="85.4" y="384.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">KARATE</text>
+<text x="98.7" y="384.7" font-family="Arial" font-size="3.2" fill="#161514"> for adults. Learn to defend yourself,</text>
+<text x="85.4" y="388.7" font-family="Arial" font-size="3.2" fill="#161514">or at least to bow politely first.</text>
+<text x="85.4" y="394.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">LOST:</text>
+<text x="95" y="394.7" font-family="Arial" font-size="3.2" fill="#161514"> keys on a keyring shaped like a cactus.</text>
+<text x="85.4" y="398.7" font-family="Arial" font-size="3.2" fill="#161514">If found, note that the car they belong to is</text>
+<text x="85.4" y="402.7" font-family="Arial" font-size="3.2" fill="#161514">also missing.</text>
+<text x="85.4" y="408.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">MOVING SALE.</text>
+<text x="108.7" y="408.7" font-family="Arial" font-size="3.2" fill="#161514"> Everything goes, including</text>
+<text x="85.4" y="412.7" font-family="Arial" font-size="3.2" fill="#161514">Gary. Saturday 8 a.m., 112 Mesa St.</text>
+<text x="85.4" y="418.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">PIANO,</text>
+<text x="96.4" y="418.7" font-family="Arial" font-size="3.2" fill="#161514"> upright, free to anyone who can get it</text>
+<text x="85.4" y="422.7" font-family="Arial" font-size="3.2" fill="#161514">down three flights of stairs. Nobody has yet.</text>
+<text x="85.4" y="428.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">WEDDING DJ,</text>
+<text x="106.7" y="428.7" font-family="Arial" font-size="3.2" fill="#161514"> most weekends. Will play your</text>
+<text x="85.4" y="432.7" font-family="Arial" font-size="3.2" fill="#161514">song. Will not play the other song.</text>
+<text x="85.4" y="438.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">BAND WANTED</text>
+<text x="109.5" y="438.7" font-family="Arial" font-size="3.2" fill="#161514"> for Saturday nights at the</text>
+<text x="85.4" y="442.7" font-family="Arial" font-size="3.2" fill="#161514">Rusty Spur. Must know at least one song</text>
+<text x="85.4" y="446.7" font-family="Arial" font-size="3.2" fill="#161514">people like.</text>
+<text x="85.4" y="452.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">TYPING DONE</text>
+<text x="107.4" y="452.7" font-family="Arial" font-size="3.2" fill="#161514"> at home, fast and accurate.</text>
+<text x="85.4" y="456.7" font-family="Arial" font-size="3.2" fill="#161514">Letters, essays, ransom notes (joke).</text>
+<text x="85.4" y="460.7" font-family="Arial" font-size="3.2" fill="#161514">555-0158.</text>
+<text x="85.4" y="466.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">GUITAR LESSONS.</text>
+<text x="114.7" y="466.7" font-family="Arial" font-size="3.2" fill="#161514"> All ages. I know four</text>
+<text x="85.4" y="470.7" font-family="Arial" font-size="3.2" fill="#161514">chords and I will teach you all of them. Ask for</text>
+<text x="85.4" y="474.7" font-family="Arial" font-size="3.2" fill="#161514">Dale at Dune Records.</text>
+<text x="85.4" y="480.7" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">WELDER WANTED.</text>
+<text x="115" y="480.7" font-family="Arial" font-size="3.2" fill="#161514"> Bay Supply Co. Own</text>
+<text x="85.4" y="484.7" font-family="Arial" font-size="3.2" fill="#161514">mask essential. Own eyebrows optional.</text>
+<rect x="225.6" y="128" width="0.3" height="360" fill="#161514"/>
+<text x="228.2" y="136.2" font-family="Georgia" font-size="8.4" fill="#161514" font-weight="bold">MAYOR FILLS POTHOLE,</text>
+<text x="228.2" y="145" font-family="Georgia" font-size="8.4" fill="#161514" font-weight="bold">CALLS SECOND TERM</text>
+<text x="228.2" y="153.8" font-family="Georgia" font-size="8.4" fill="#161514" font-weight="bold">“A FORMALITY”</text>
+<text x="228.2" y="160.5" font-family="Georgia" font-size="4.4" fill="#161514" font-style="italic">Juniper Street crater dates back to before the street had a name</text>
+<text x="228.2" y="166.4" font-family="Arial" font-size="3.3" fill="#161514" font-weight="bold">By DEV ANAND</text>
+<text x="228.2" y="172.5" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">The pothole on Juniper Street, which</text>
+<text x="228.2" y="177.2" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">residents say has been there since before</text>
+<text x="228.2" y="181.8" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">the street had a name, was filled on</text>
+<text x="228.2" y="186.5" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Saturday in a ceremony attended by</text>
+<text x="228.2" y="191.2" font-family="Georgia" font-size="3.6" fill="#161514">Mayor Gail Turnbull, two council</text>
+<text x="228.2" y="195.9" font-family="Georgia" font-size="3.6" fill="#161514">members and a brass band of four.</text>
+<text x="232.5" y="200.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">“This is what results look like,” the mayor</text>
+<text x="228.2" y="205.2" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">said, standing on the patch while the</text>
+<text x="228.2" y="209.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">asphalt was still warm. Her left shoe is</text>
+<text x="228.2" y="214.6" font-family="Georgia" font-size="3.6" fill="#161514">expected to recover.</text>
+<text x="232.5" y="219.3" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">A second pothole has since been reported</text>
+<text x="299.6" y="172.5" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">at the same address. The mayor’s office</text>
+<text x="299.6" y="177.2" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">said it was “the same pothole, being</text>
+<text x="299.6" y="181.8" font-family="Georgia" font-size="3.6" fill="#161514">dramatic.”</text>
+<text x="303.9" y="186.5" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Opponents called the event a stunt.</text>
+<text x="299.6" y="191.2" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">Council member Hal Briggs noted that</text>
+<text x="299.6" y="195.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">the city had spent more on the band than</text>
+<text x="299.6" y="200.6" font-family="Georgia" font-size="3.6" fill="#161514" textLength="66.4" lengthAdjust="spacing">on the asphalt. “The band was very good,”</text>
+<text x="299.6" y="205.2" font-family="Georgia" font-size="3.6" fill="#161514">he added, “which is part of my point.”</text>
+<text x="303.9" y="209.9" font-family="Georgia" font-size="3.6" fill="#161514" textLength="62.1" lengthAdjust="spacing">Election day is November 3. The pothole</text>
+<text x="299.6" y="214.6" font-family="Georgia" font-size="3.6" fill="#161514">is not expected to stand.</text>
+<rect x="297" y="168.9" width="0.3" height="52.5" fill="#161514"/>
+<rect x="228.2" y="224.4" width="137.8" height="30" fill="none" stroke="#161514" stroke-width="0.6"/>
+<text x="297.1" y="232.4" font-family="'Arial Black', Arial" font-size="5" fill="#161514" text-anchor="middle">DESERT LOTTO</text>
+<circle cx="269.6" cy="241.4" r="4.6" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="269.6" y="243" font-family="Arial" font-size="4.2" fill="#161514" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="280.6" cy="241.4" r="4.6" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="280.6" y="243" font-family="Arial" font-size="4.2" fill="#161514" text-anchor="middle" font-weight="bold">11</text>
+<circle cx="291.6" cy="241.4" r="4.6" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="291.6" y="243" font-family="Arial" font-size="4.2" fill="#161514" text-anchor="middle" font-weight="bold">19</text>
+<circle cx="302.6" cy="241.4" r="4.6" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="302.6" y="243" font-family="Arial" font-size="4.2" fill="#161514" text-anchor="middle" font-weight="bold">23</text>
+<circle cx="313.6" cy="241.4" r="4.6" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="313.6" y="243" font-family="Arial" font-size="4.2" fill="#161514" text-anchor="middle" font-weight="bold">37</text>
+<circle cx="324.6" cy="241.4" r="4.6" fill="none" stroke="#161514" stroke-width="0.5"/>
+<text x="324.6" y="243" font-family="Arial" font-size="4.2" fill="#161514" text-anchor="middle" font-weight="bold">41</text>
+<text x="297.1" y="250.4" font-family="Arial" font-size="3.1" fill="#161514" text-anchor="middle" font-style="italic">Jackpot not won. Again. Next draw Saturday: $2.4 million.</text>
+<rect x="228.2" y="257.4" width="137.8" height="40" fill="#161514"/>
+<text x="297.1" y="268.4" font-family="Georgia" font-size="6.5" fill="#efece4" text-anchor="middle" font-weight="bold" letter-spacing="1.2">HALCYON TOWER</text>
+<text x="297.1" y="276.4" font-family="Georgia" font-size="3.8" fill="#efece4" text-anchor="middle" font-style="italic">Penthouse viewings by appointment</text>
+<text x="297.1" y="284.4" font-family="Arial" font-size="3.4" fill="#efece4" text-anchor="middle">Concierge  ·  Valet  ·  Four lifts, usually</text>
+<text x="297.1" y="293.4" font-family="Arial" font-size="3" fill="#bdb8ac" text-anchor="middle">A Meridian Group development</text>
+<rect x="228.2" y="301.4" width="137.8" height="0.8" fill="#161514"/>
+<text x="228.2" y="308.4" font-family="'Arial Black', Arial" font-size="4.6" fill="#161514">CLASSIFIEDS</text>
+<text x="366" y="308.4" font-family="Arial" font-size="3.1" fill="#161514" text-anchor="end" font-style="italic">To place an ad, call 555-0100</text>
+<text x="228.2" y="316.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">CHURCH BAKE SALE</text>
+<text x="261.4" y="316.6" font-family="Arial" font-size="3.2" fill="#161514"> Sunday after the</text>
+<text x="228.2" y="320.6" font-family="Arial" font-size="3.2" fill="#161514">service. The lemon bars go first. Plan</text>
+<text x="228.2" y="324.6" font-family="Arial" font-size="3.2" fill="#161514">accordingly.</text>
+<text x="228.2" y="330.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">WELDER WANTED.</text>
+<text x="257.8" y="330.6" font-family="Arial" font-size="3.2" fill="#161514"> Bay Supply Co. Own</text>
+<text x="228.2" y="334.6" font-family="Arial" font-size="3.2" fill="#161514">mask essential. Own eyebrows optional.</text>
+<text x="228.2" y="340.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">HANDYMAN.</text>
+<text x="247.7" y="340.6" font-family="Arial" font-size="3.2" fill="#161514"> Fences, roofs, gutters. No job</text>
+<text x="228.2" y="344.6" font-family="Arial" font-size="3.2" fill="#161514">too small; several jobs too large. 555-0186.</text>
+<text x="228.2" y="350.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">FOUND:</text>
+<text x="240.6" y="350.6" font-family="Arial" font-size="3.2" fill="#161514"> one hubcap, Ashford Blvd. Chrome,</text>
+<text x="228.2" y="354.6" font-family="Arial" font-size="3.2" fill="#161514">slightly bent. Collect from Pico Hardware.</text>
+<text x="228.2" y="360.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">TAXI DRIVERS WANTED.</text>
+<text x="266.4" y="360.6" font-family="Arial" font-size="3.2" fill="#161514"> Copper Cab. Must</text>
+<text x="228.2" y="364.6" font-family="Arial" font-size="3.2" fill="#161514">know the city, or be good at pretending.</text>
+<text x="228.2" y="370.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">GUITAR LESSONS.</text>
+<text x="257.5" y="370.6" font-family="Arial" font-size="3.2" fill="#161514"> All ages. I know four</text>
+<text x="228.2" y="374.6" font-family="Arial" font-size="3.2" fill="#161514">chords and I will teach you all of them. Ask for</text>
+<text x="228.2" y="378.6" font-family="Arial" font-size="3.2" fill="#161514">Dale at Dune Records.</text>
+<text x="228.2" y="384.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">KARATE</text>
+<text x="241.5" y="384.6" font-family="Arial" font-size="3.2" fill="#161514"> for adults. Learn to defend yourself,</text>
+<text x="228.2" y="388.6" font-family="Arial" font-size="3.2" fill="#161514">or at least to bow politely first.</text>
+<text x="228.2" y="394.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">PSYCHIC READINGS.</text>
+<text x="261" y="394.6" font-family="Arial" font-size="3.2" fill="#161514"> Walk-ins welcome. I</text>
+<text x="228.2" y="398.6" font-family="Arial" font-size="3.2" fill="#161514">knew you would read this.</text>
+<text x="228.2" y="404.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">BAND WANTED</text>
+<text x="252.3" y="404.6" font-family="Arial" font-size="3.2" fill="#161514"> for Saturday nights at the</text>
+<text x="228.2" y="408.6" font-family="Arial" font-size="3.2" fill="#161514">Rusty Spur. Must know at least one song</text>
+<text x="228.2" y="412.6" font-family="Arial" font-size="3.2" fill="#161514">people like.</text>
+<text x="228.2" y="418.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">WEDDING DJ,</text>
+<text x="249.5" y="418.6" font-family="Arial" font-size="3.2" fill="#161514"> most weekends. Will play your</text>
+<text x="228.2" y="422.6" font-family="Arial" font-size="3.2" fill="#161514">song. Will not play the other song.</text>
+<text x="228.2" y="428.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">ROOM FOR RENT.</text>
+<text x="256.3" y="428.6" font-family="Arial" font-size="3.2" fill="#161514"> Juniper St. Quiet tenant</text>
+<text x="228.2" y="432.6" font-family="Arial" font-size="3.2" fill="#161514">wanted. The current tenant is not quiet, which</text>
+<text x="228.2" y="436.6" font-family="Arial" font-size="3.2" fill="#161514">is why he is leaving. 555-0131.</text>
+<text x="228.2" y="442.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">FREE KITTENS.</text>
+<text x="252.2" y="442.6" font-family="Arial" font-size="3.2" fill="#161514"> Three. Two of them are</text>
+<text x="228.2" y="446.6" font-family="Arial" font-size="3.2" fill="#161514">lovely. Sage St, ring twice.</text>
+<text x="228.2" y="452.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">FOR SALE:</text>
+<text x="245.4" y="452.6" font-family="Arial" font-size="3.2" fill="#161514"> speedboat, needs work, needs</text>
+<text x="228.2" y="456.6" font-family="Arial" font-size="3.2" fill="#161514">water. $2,200 or best offer. Marina berth 14.</text>
+<text x="228.2" y="462.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">MOVING SALE.</text>
+<text x="251.5" y="462.6" font-family="Arial" font-size="3.2" fill="#161514"> Everything goes, including</text>
+<text x="228.2" y="466.6" font-family="Arial" font-size="3.2" fill="#161514">Gary. Saturday 8 a.m., 112 Mesa St.</text>
+<text x="228.2" y="472.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">NIGHT SHIFT</text>
+<text x="248.3" y="472.6" font-family="Arial" font-size="3.2" fill="#161514"> forklift driver wanted, Ashford</text>
+<text x="228.2" y="476.6" font-family="Arial" font-size="3.2" fill="#161514">Port. No questions asked, none answered.</text>
+<rect x="297" y="311.4" width="0.3" height="176.6" fill="#161514"/>
+<text x="299.6" y="316.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">PIANO,</text>
+<text x="310.6" y="316.6" font-family="Arial" font-size="3.2" fill="#161514"> upright, free to anyone who can get it</text>
+<text x="299.6" y="320.6" font-family="Arial" font-size="3.2" fill="#161514">down three flights of stairs. Nobody has yet.</text>
+<text x="299.6" y="326.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">LOST:</text>
+<text x="309.2" y="326.6" font-family="Arial" font-size="3.2" fill="#161514"> keys on a keyring shaped like a cactus.</text>
+<text x="299.6" y="330.6" font-family="Arial" font-size="3.2" fill="#161514">If found, note that the car they belong to is</text>
+<text x="299.6" y="334.6" font-family="Arial" font-size="3.2" fill="#161514">also missing.</text>
+<text x="299.6" y="340.6" font-family="Arial" font-size="3.2" fill="#161514" font-weight="bold">TYPING DONE</text>
+<text x="321.6" y="340.6" font-family="Arial" font-size="3.2" fill="#161514"> at home, fast and accurate.</text>
+<text x="299.6" y="344.6" font-family="Arial" font-size="3.2" fill="#161514">Letters, essays, ransom notes (joke).</text>
+<text x="299.6" y="348.6" font-family="Arial" font-size="3.2" fill="#161514">555-0158.</text>
+<rect x="14" y="494" width="352" height="1" fill="#161514"/>
+<text x="14" y="501" font-family="'Arial Black', Arial" font-size="5" fill="#161514">IN BRIEF</text>
+<text x="14" y="509" font-family="Georgia" font-size="4.2" fill="#161514" font-weight="bold">Taxi fares up ten cents</text>
+<text x="14" y="514.3" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">Copper Cab will raise its flag fare from $3.10</text>
+<text x="14" y="518.7" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">to $3.20 next month. A spokesman blamed</text>
+<text x="14" y="523" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">fuel, insurance and “one customer who keeps</text>
+<text x="14" y="527.4" font-family="Georgia" font-size="3.3" fill="#161514">opening the door on the highway.”</text>
+<text x="85.4" y="509" font-family="Georgia" font-size="4.2" fill="#161514" font-weight="bold">Fort Redmesa drills</text>
+<text x="85.4" y="514.3" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">Loud bangs east of the airport this week are</text>
+<text x="85.4" y="518.7" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">scheduled. Residents are asked to keep</text>
+<text x="85.4" y="523" font-family="Georgia" font-size="3.3" fill="#161514">reporting the unscheduled ones.</text>
+<rect x="82.8" y="504" width="0.3" height="56" fill="#161514"/>
+<text x="156.8" y="509" font-family="Georgia" font-size="4.2" fill="#161514" font-weight="bold">Have you seen Biscuit?</text>
+<text x="156.8" y="514.3" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">A small grey cat with one white sock went</text>
+<text x="156.8" y="518.7" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">missing on Sage Street on Thursday. He is</text>
+<text x="156.8" y="523" font-family="Georgia" font-size="3.3" fill="#161514">friendly, and will pretend to be starving.</text>
+<rect x="154.2" y="504" width="0.3" height="56" fill="#161514"/>
+<text x="228.2" y="509" font-family="Georgia" font-size="4.2" fill="#161514" font-weight="bold">Halcyon lifts</text>
+<text x="228.2" y="514.3" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">Lift 2 at Halcyon Tower is back in service</text>
+<text x="228.2" y="518.7" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">after a fault left four residents and a courier</text>
+<text x="228.2" y="523" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">stuck for an afternoon. The courier was paid</text>
+<text x="228.2" y="527.4" font-family="Georgia" font-size="3.3" fill="#161514">by the hour.</text>
+<rect x="225.6" y="504" width="0.3" height="56" fill="#161514"/>
+<text x="299.6" y="509" font-family="Georgia" font-size="4.2" fill="#161514" font-weight="bold">Correction</text>
+<text x="299.6" y="514.3" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">A story on Saturday said the Ironwood</text>
+<text x="299.6" y="518.7" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">Tavern serves “the worst coffee in the</text>
+<text x="299.6" y="523" font-family="Georgia" font-size="3.3" fill="#161514" textLength="66.4" lengthAdjust="spacing">county.” It does not serve coffee. We regret</text>
+<text x="299.6" y="527.4" font-family="Georgia" font-size="3.3" fill="#161514">the error.</text>
+<rect x="297" y="504" width="0.3" height="56" fill="#161514"/>
+<rect x="14" y="564" width="352" height="0.4" fill="#161514"/>
+<text x="14" y="570" font-family="Arial" font-size="3.4" fill="#161514" font-weight="bold">INSIDE: Shipping 8  ·  Courts 11  ·  Corrections 14  ·  Sport 15  ·  Classifieds 17  ·  Puzzles 19</text>
+<text x="366" y="570" font-family="Georgia" font-size="3.4" fill="#161514" text-anchor="end" font-style="italic">ashford herald — since 1898</text>
+</svg>

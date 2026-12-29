@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "apartment, bar and office doors: closing",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "air push, the leaf hits the frame, the latch snaps home",
+ "id": "door_wood_close",
+ "file": "sfx/door_wood_close.wav",
+ "is_loop": false
+}

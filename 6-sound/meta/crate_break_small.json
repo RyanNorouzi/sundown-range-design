@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "bars, alleys, market stalls: small fruit crate or box smashed",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "lighter, higher pitched version: snap, crackle, a handful of slats",
+ "id": "crate_break_small",
+ "file": "sfx/crate_break_small.wav",
+ "is_loop": false
+}

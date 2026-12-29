@@ -1,0 +1,16 @@
+{
+ "kind": "ambience",
+ "where_used": "inside a moving passenger carriage (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "muffled rumble, clickety-clack of two bogies over rail joints every 0.8 s, sway creaks; 20 s, 25 joints",
+ "id": "train_interior_loop",
+ "file": "ambience/train_interior_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 882000,
+  "start_s": 0.0,
+  "end_s": 20.0
+ }
+}

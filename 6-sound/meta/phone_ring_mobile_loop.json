@@ -1,0 +1,16 @@
+{
+ "kind": "sfx",
+ "where_used": "the player's phone: incoming call ringtone (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "original two-bar marimba figure in E major, 120 bpm, band-limited like a phone speaker",
+ "id": "phone_ring_mobile_loop",
+ "file": "sfx/phone_ring_mobile_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 176400,
+  "start_s": 0.0,
+  "end_s": 4.0
+ }
+}

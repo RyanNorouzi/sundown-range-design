@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "street and road signs on steel poles: hit by a car, a bullet or a thrown object",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "bright aluminium plate clang over a long tubular pole ring, loose bracket buzz",
+ "id": "sign_hit_metal",
+ "file": "sfx/sign_hit_metal.wav",
+ "is_loop": false
+}

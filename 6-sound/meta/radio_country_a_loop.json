@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, country / highway station: driving the desert highway",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "36 bars in G: twang intro (4), harmonica verse (16), chorus with pedal steel (8), guitar solo ending on a D7 turnaround (8)",
+ "station": "country",
+ "style": "train-beat country shuffle: brushes, upright boom-chicka bass, twangy slapback lead, harmonica, pedal steel",
+ "key": "G major",
+ "loop": {
+  "bars": 36,
+  "beats_per_bar": 4,
+  "bpm": 112.0,
+  "bar_length_s": 2.142857,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 36 bars",
+  "start_sample": 0,
+  "end_sample": 3402000,
+  "start_s": 0.0,
+  "end_s": 77.142857
+ },
+ "id": "radio_country_a_loop",
+ "file": "music/radio_country_a_loop.wav",
+ "is_loop": true
+}

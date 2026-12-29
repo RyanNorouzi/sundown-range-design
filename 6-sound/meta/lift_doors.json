@@ -1,0 +1,14 @@
+{
+ "kind": "sfx",
+ "where_used": "lifts: steel doors sliding open, a pause, sliding shut",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "two motor sweeps with end bumps; open at 0 s, close at 3.0 s",
+ "markers": [
+  0.005,
+  3.005
+ ],
+ "id": "lift_doors",
+ "file": "sfx/lift_doors.wav",
+ "is_loop": false
+}

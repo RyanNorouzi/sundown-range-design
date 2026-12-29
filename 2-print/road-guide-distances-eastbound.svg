@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3600 1800" width="3600" height="1800">
+<rect x="0" y="0" width="3600" height="1800" fill="#006b45"/>
+<rect x="30" y="30" width="3540" height="1740" rx="60" fill="none" stroke="#ffffff" stroke-width="30"/>
+<text x="220" y="420" font-family="Arial" font-size="260" fill="#ffffff" font-weight="bold">Ashford City</text>
+<text x="3380" y="420" font-family="Arial" font-size="260" fill="#ffffff" text-anchor="end" font-weight="bold">12</text>
+<text x="220" y="800" font-family="Arial" font-size="206.2" fill="#ffffff" font-weight="bold">Sundown Regional Airport</text>
+<text x="3380" y="800" font-family="Arial" font-size="260" fill="#ffffff" text-anchor="end" font-weight="bold">31</text>
+<text x="220" y="1180" font-family="Arial" font-size="260" fill="#ffffff" font-weight="bold">Fort Redmesa</text>
+<text x="3380" y="1180" font-family="Arial" font-size="260" fill="#ffffff" text-anchor="end" font-weight="bold">46</text>
+<text x="220" y="1560" font-family="Arial" font-size="260" fill="#ffffff" font-weight="bold">Coyote Wells</text>
+<text x="3380" y="1560" font-family="Arial" font-size="260" fill="#ffffff" text-anchor="end" font-weight="bold">186</text>
+</svg>

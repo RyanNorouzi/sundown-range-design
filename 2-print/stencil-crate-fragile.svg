@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<polygon points="90,60 130,130 106,130 106,240 74,240 74,130 50,130" fill="#151515"/>
+<polygon points="200,60 240,130 216,130 216,240 184,240 184,130 160,130" fill="#151515"/>
+<rect x="50" y="260" width="190" height="14" fill="#151515"/>
+<text x="290" y="150" font-family="Impact, Arial" font-size="120" fill="#151515" letter-spacing="6">FRAGILE</text>
+<text x="290" y="230" font-family="'Arial Black', Arial" font-size="42.5" fill="#151515">HANDLE WITH CARE</text>
+<polygon points="100,330 200,330 186,420 114,420" fill="#151515"/>
+<polygon points="112,342 188,342 180,400 120,400" fill="none"/>
+<rect x="146" y="420" width="8" height="80" fill="#151515"/>
+<rect x="110" y="500" width="80" height="12" fill="#151515"/>
+<polygon points="210,420 210.9,410.4 213.5,401.2 217.8,392.5 223.6,384.6 230.7,377.9 239,372.4 248.2,368.3 257.9,365.8 268,365 278.1,365.8 287.8,368.3 297,372.4 305.3,377.9 312.4,384.6 318.2,392.5 322.5,401.2 325.1,410.4 326,420" fill="#151515"/>
+<rect x="264" y="420" width="8" height="80" fill="#151515"/>
+<polygon points="272,500 272,510 288,510 288,496 280,496 280,502" fill="#151515"/>
+<text x="350" y="400" font-family="'Arial Black', Arial" font-size="56" fill="#151515">THIS SIDE UP</text>
+<text x="350" y="470" font-family="'Arial Black', Arial" font-size="56" fill="#151515">KEEP DRY</text>
+<text x="350" y="540" font-family="Arial" font-size="22" fill="#151515" font-style="italic">If it rattles, it was like that when we got it.</text>
+</svg>

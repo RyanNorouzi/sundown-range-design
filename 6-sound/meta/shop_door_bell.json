@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "Bay Supply Co., pawn shop, bakery and corner shops: door opening with a brass bell on a spring",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "a latch, then 5-6 jangles of a small bell as it swings",
+ "id": "shop_door_bell",
+ "file": "sfx/shop_door_bell.wav",
+ "is_loop": false
+}

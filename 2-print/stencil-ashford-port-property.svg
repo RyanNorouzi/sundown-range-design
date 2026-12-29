@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400">
+<circle cx="160" cy="200" r="120" fill="#2c6480"/>
+<polygon points="160,125.6 206.1,226 186.8,226 176.4,203.7 143.6,203.7 133.2,226 113.9,226" fill="#ffffff"/>
+<polygon points="160,168.8 169.7,191.1 150.3,191.1" fill="#2c6480"/>
+<polyline points="67,238.7 74.8,240.9 82.5,242.6 90.2,243.2 98,242.6 105.8,240.9 113.5,238.7 121.2,236.5 129,234.8 136.8,234.2 144.5,234.8 152.2,236.5 160,238.7 167.8,240.9 175.5,242.6 183.2,243.2 191,242.6 198.8,240.9 206.5,238.7 214.2,236.5 222,234.8 229.8,234.2 237.5,234.8 245.2,236.5 253,238.7" stroke="#ffffff" stroke-width="6.7" stroke-linejoin="round" fill="none"/>
+<polyline points="85.6,258 91.8,260.3 98,261.9 104.2,262.5 110.4,261.9 116.6,260.3 122.8,258 129,255.8 135.2,254.2 141.4,253.6 147.6,254.2 153.8,255.8 160,258 166.2,260.3 172.4,261.9 178.6,262.5 184.8,261.9 191,260.3 197.2,258 203.4,255.8 209.6,254.2 215.8,253.6 222,254.2 228.2,255.8 234.4,258" stroke="#ffffff" stroke-width="6.7" stroke-linejoin="round" fill="none"/>
+<text x="320" y="160" font-family="'Arial Black', Arial" font-size="60" fill="#f4f4f0" letter-spacing="4">PROPERTY OF</text>
+<text x="320" y="250" font-family="'Arial Black', Arial" font-size="74" fill="#f4f4f0">ASHFORD PORT</text>
+<text x="320" y="320" font-family="Arial" font-size="30.8" fill="#f4f4f0" font-weight="bold" letter-spacing="2">DO NOT REMOVE FROM THE TERMINAL</text>
+<text x="320" y="368" font-family="Arial" font-size="26" fill="#f4f4f0" font-style="italic">Especially not in a car at three in the morning.</text>
+</svg>

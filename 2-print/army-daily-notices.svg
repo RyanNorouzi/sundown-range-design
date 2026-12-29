@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850">
+<rect x="0" y="0" width="600" height="850" fill="#f4f1e6"/>
+<rect x="0" y="0" width="600" height="120" fill="#4b5320"/>
+<polygon points="70,24 79.5,46.9 104.2,48.9 85.4,65 91.2,89.1 70,76.2 48.8,89.1 54.6,65 35.8,48.9 60.5,46.9" fill="#d8c8a0"/>
+<text x="120" y="52" font-family="'Arial Black', Arial" font-size="34" fill="#d8c8a0">FORT REDMESA</text>
+<text x="120" y="90" font-family="Arial" font-size="16" fill="#e6dcc0" font-weight="bold">DAILY NOTICES  ·  2-11 ARMOR &amp; 7TH AVIATION</text>
+<text x="36" y="162" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">UNIFORM</text>
+<text x="36" y="184" font-family="Arial" font-size="16" fill="#1f2214">Sleeves down after 1800. Sunglasses are not a uniform item, however</text>
+<text x="36" y="205" font-family="Arial" font-size="16" fill="#1f2214">good they look.</text>
+<line x1="36" y1="232" x2="564" y2="232" stroke="#c9c2a8" stroke-width="1"/>
+<text x="36" y="242" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">DINING</text>
+<text x="36" y="264" font-family="Arial" font-size="16" fill="#1f2214">The Sgt. Aldo Reyes Dining Facility closes at 1930. Taco Tuesday has</text>
+<text x="36" y="285" font-family="Arial" font-size="16" fill="#1f2214">moved to Thursday. Nobody knows why.</text>
+<line x1="36" y1="312" x2="564" y2="312" stroke="#c9c2a8" stroke-width="1"/>
+<text x="36" y="322" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">MOTOR POOL</text>
+<text x="36" y="344" font-family="Arial" font-size="16" fill="#1f2214">Tank 23 is back from repairs. Whoever parked it in the car wash, see the</text>
+<text x="36" y="365" font-family="Arial" font-size="16" fill="#1f2214">Sergeant Major.</text>
+<line x1="36" y1="392" x2="564" y2="392" stroke="#c9c2a8" stroke-width="1"/>
+<text x="36" y="402" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">AVIATION</text>
+<text x="36" y="424" font-family="Arial" font-size="16" fill="#1f2214">Helicopter flights over the Velvet Mirage are not “training.” This has been</text>
+<text x="36" y="445" font-family="Arial" font-size="16" fill="#1f2214">explained before.</text>
+<line x1="36" y1="472" x2="564" y2="472" stroke="#c9c2a8" stroke-width="1"/>
+<text x="36" y="482" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">LOST AND FOUND</text>
+<text x="36" y="504" font-family="Arial" font-size="16" fill="#1f2214">Lost: one helmet, size large. Found: one goat. Owner of goat report to</text>
+<text x="36" y="525" font-family="Arial" font-size="16" fill="#1f2214">S-1.</text>
+<line x1="36" y1="552" x2="564" y2="552" stroke="#c9c2a8" stroke-width="1"/>
+<text x="36" y="562" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">GATE</text>
+<text x="36" y="584" font-family="Arial" font-size="16" fill="#1f2214">Civilians asking to “just have a look at the tanks” are to be turned away</text>
+<text x="36" y="605" font-family="Arial" font-size="16" fill="#1f2214">politely, then firmly.</text>
+<line x1="36" y1="632" x2="564" y2="632" stroke="#c9c2a8" stroke-width="1"/>
+<text x="36" y="642" font-family="'Arial Black', Arial" font-size="15" fill="#4b5320">RANGE</text>
+<text x="36" y="664" font-family="Arial" font-size="16" fill="#1f2214">Range 3 is live Monday to Friday. Red flag up means live. Red flag down</text>
+<text x="36" y="685" font-family="Arial" font-size="16" fill="#1f2214">means also probably live. Ask.</text>
+<line x1="36" y1="712" x2="564" y2="712" stroke="#c9c2a8" stroke-width="1"/>
+<rect x="0" y="800" width="600" height="50" fill="#4b5320"/>
+<text x="300" y="832" font-family="'Arial Black', Arial" font-size="22" fill="#d8c8a0" text-anchor="middle" letter-spacing="8">IRON IN THE SUN</text>
+</svg>

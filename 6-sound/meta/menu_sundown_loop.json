@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "title screen and pause menu",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "24 bars in D minor: A (pads and guitar), B (soft drums and whistled melody), C (melody rises, e-piano), A7 turnaround back to bar 1",
+ "station": "menu",
+ "style": "cinematic desert dusk: pads, clean arpeggio guitar, whistled melody",
+ "key": "D minor",
+ "loop": {
+  "bars": 24,
+  "beats_per_bar": 4,
+  "bpm": 75.6173,
+  "bar_length_s": 3.173878,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 24 bars",
+  "start_sample": 0,
+  "end_sample": 3359232,
+  "start_s": 0.0,
+  "end_s": 76.173061
+ },
+ "id": "menu_sundown_loop",
+ "file": "music/menu_sundown_loop.wav",
+ "is_loop": true
+}

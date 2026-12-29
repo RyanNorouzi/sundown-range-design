@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "fuel stations, airport shops, supermarkets: barcode scanner beep",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "110 ms square-ish tone at 2.8 kHz",
+ "id": "till_scan_beep",
+ "file": "sfx/till_scan_beep.wav",
+ "is_loop": false
+}

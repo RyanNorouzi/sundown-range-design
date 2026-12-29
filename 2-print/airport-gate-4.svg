@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+<rect x="0" y="0" width="900" height="1200" fill="#1b1d21"/>
+<rect x="0" y="0" width="900" height="1200" fill="none" stroke="#3a3d44" stroke-width="20"/>
+<text x="450" y="230" font-family="Arial" font-size="160" fill="#ffffff" text-anchor="middle" font-weight="bold" letter-spacing="20">GATE</text>
+<circle cx="450" cy="560" r="260" fill="#ffc72c"/>
+<text x="450" y="700" font-family="'Arial Black', Arial" font-size="400" fill="#1b1d21" text-anchor="middle">4</text>
+<text x="450" y="930" font-family="Arial" font-size="70" fill="#ffffff" text-anchor="middle" font-weight="bold">Arroyo Airways</text>
+<text x="450" y="1010" font-family="Arial" font-size="36" fill="#a9adb5" text-anchor="middle">Boarding closes 15 minutes before departure.</text>
+<text x="450" y="1060" font-family="Arial" font-size="36" fill="#a9adb5" text-anchor="middle" font-style="italic">It has never once waited for anyone.</text>
+<circle cx="93" cy="1095" r="9" fill="#ffc72c"/>
+<rect x="82.5" y="1107" width="21" height="39" fill="#ffc72c"/>
+<rect x="84" y="1146" width="6" height="27" fill="#ffc72c"/>
+<rect x="96" y="1146" width="6" height="27" fill="#ffc72c"/>
+<circle cx="147" cy="1095" r="9" fill="#ffc72c"/>
+<polygon points="138,1107 156,1107 165,1146 129,1146" fill="#ffc72c"/>
+<rect x="138" y="1146" width="6" height="27" fill="#ffc72c"/>
+<rect x="150" y="1146" width="6" height="27" fill="#ffc72c"/>
+<rect x="118.5" y="1083" width="3" height="93" fill="#ffc72c"/>
+<text x="190" y="1150" font-family="Arial" font-size="56" fill="#ffc72c" font-weight="bold">Toilets</text>
+<polygon points="386,1118.8 436.6,1118.8 436.6,1096.8 476.2,1132 436.6,1167.2 436.6,1145.2 386,1145.2" fill="#ffc72c"/>
+</svg>

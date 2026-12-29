@@ -1,0 +1,16 @@
+{
+ "kind": "ambience",
+ "where_used": "Ashford City streets by day (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "cars, buses and mopeds passing with Doppler, a far traffic wash, occasional horns, a bus air-brake, a crossing ticker, unintelligible crowd murmur, sparrows; 45 s",
+ "id": "city_day_loop",
+ "file": "ambience/city_day_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 1984500,
+  "start_s": 0.0,
+  "end_s": 45.0
+ }
+}

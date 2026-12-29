@@ -1,0 +1,1639 @@
+[
+ {
+  "id": "w-pistol",
+  "file": "icons/w-pistol.svg",
+  "kind": "icon/weapon",
+  "name": "VP-45 pistol",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-smg",
+  "file": "icons/w-smg.svg",
+  "kind": "icon/weapon",
+  "name": "WASP-9 SMG",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-rifle",
+  "file": "icons/w-rifle.svg",
+  "kind": "icon/weapon",
+  "name": "K4 VANDAL rifle",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-shotgun",
+  "file": "icons/w-shotgun.svg",
+  "kind": "icon/weapon",
+  "name": "MASTIFF-12 shotgun",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-sniper",
+  "file": "icons/w-sniper.svg",
+  "kind": "icon/weapon",
+  "name": "LRX-338 sniper rifle",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-lmg",
+  "file": "icons/w-lmg.svg",
+  "kind": "icon/weapon",
+  "name": "HAMMER M7 LMG",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-dmr",
+  "file": "icons/w-dmr.svg",
+  "kind": "icon/weapon",
+  "name": "ARGUS M20 marksman rifle",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Scope plus straight box magazine; the sniper has a bipod and no magazine."
+ },
+ {
+  "id": "w-launcher",
+  "file": "icons/w-launcher.svg",
+  "kind": "icon/weapon",
+  "name": "PIKE LR-84 rocket launcher",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = warhead."
+ },
+ {
+  "id": "w-grenadier",
+  "file": "icons/w-grenadier.svg",
+  "kind": "icon/weapon",
+  "name": "THUMPER G6 grenade launcher",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-knife",
+  "file": "icons/w-knife.svg",
+  "kind": "icon/weapon",
+  "name": "Knife",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-bat",
+  "file": "icons/w-bat.svg",
+  "kind": "icon/weapon",
+  "name": "Baseball bat",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-fists",
+  "file": "icons/w-fists.svg",
+  "kind": "icon/weapon",
+  "name": "Fists (unarmed)",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Redrawn in round 2."
+ },
+ {
+  "id": "w-grenade",
+  "file": "icons/w-grenade.svg",
+  "kind": "icon/weapon",
+  "name": "Grenade",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = pin ring. Redrawn in round 2."
+ },
+ {
+  "id": "w-molotov",
+  "file": "icons/w-molotov.svg",
+  "kind": "icon/weapon",
+  "name": "Fire bottle",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = flame."
+ },
+ {
+  "id": "w-ammo-pistol",
+  "file": "icons/w-ammo-pistol.svg",
+  "kind": "icon/weapon",
+  "name": "Pistol rounds",
+  "where_used": "ammo pickups, shop rows",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = brass cases."
+ },
+ {
+  "id": "w-ammo-rifle",
+  "file": "icons/w-ammo-rifle.svg",
+  "kind": "icon/weapon",
+  "name": "Rifle rounds",
+  "where_used": "ammo pickups, shop rows",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = brass cases."
+ },
+ {
+  "id": "w-ammo-shell",
+  "file": "icons/w-ammo-shell.svg",
+  "kind": "icon/weapon",
+  "name": "Shotgun shells",
+  "where_used": "ammo pickups, shop rows",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = brass heads."
+ },
+ {
+  "id": "w-ammo-rocket",
+  "file": "icons/w-ammo-rocket.svg",
+  "kind": "icon/weapon",
+  "name": "Rockets",
+  "where_used": "ammo pickups, shop rows",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-magazine",
+  "file": "icons/w-magazine.svg",
+  "kind": "icon/weapon",
+  "name": "Magazine",
+  "where_used": "ammo pickups, reload hint",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-armour",
+  "file": "icons/w-armour.svg",
+  "kind": "icon/weapon",
+  "name": "Body armour",
+  "where_used": "shop rows, HUD armour bar",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-scope",
+  "file": "icons/w-scope.svg",
+  "kind": "icon/weapon",
+  "name": "Scope attachment",
+  "where_used": "gunsmith panel, shop rows",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-suppressor",
+  "file": "icons/w-suppressor.svg",
+  "kind": "icon/weapon",
+  "name": "Suppressor attachment",
+  "where_used": "gunsmith panel, shop rows",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-crowbar",
+  "file": "icons/w-crowbar.svg",
+  "kind": "icon/weapon",
+  "name": "Crowbar",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-baton",
+  "file": "icons/w-baton.svg",
+  "kind": "icon/weapon",
+  "name": "Side-handle baton",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap; police loadout",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "w-charge",
+  "file": "icons/w-charge.svg",
+  "kind": "icon/weapon",
+  "name": "Timed charge",
+  "where_used": "weapon wheel, shop rows, HUD weapon block, pickups on the minimap; mission objectives",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = timer face."
+ },
+ {
+  "id": "w-reticle",
+  "file": "icons/w-reticle.svg",
+  "kind": "icon/weapon",
+  "name": "Aim / target",
+  "where_used": "aim assist, mission targets",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-sedan",
+  "file": "icons/v-sedan.svg",
+  "kind": "icon/vehicle",
+  "name": "Sedan",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-coupe",
+  "file": "icons/v-coupe.svg",
+  "kind": "icon/vehicle",
+  "name": "Coupe",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-muscle",
+  "file": "icons/v-muscle.svg",
+  "kind": "icon/vehicle",
+  "name": "Muscle car",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = bonnet scoop."
+ },
+ {
+  "id": "v-suv",
+  "file": "icons/v-suv.svg",
+  "kind": "icon/vehicle",
+  "name": "SUV",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-pickup",
+  "file": "icons/v-pickup.svg",
+  "kind": "icon/vehicle",
+  "name": "Pickup truck",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-van",
+  "file": "icons/v-van.svg",
+  "kind": "icon/vehicle",
+  "name": "Delivery van",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Ashford Parcel job",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-taxi",
+  "file": "icons/v-taxi.svg",
+  "kind": "icon/vehicle",
+  "name": "Taxi",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Copper Cab job",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = lit roof sign; checker band."
+ },
+ {
+  "id": "v-police",
+  "file": "icons/v-police.svg",
+  "kind": "icon/vehicle",
+  "name": "Police car",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; wanted HUD",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3d8bff",
+   "#f4efe4",
+   "#ff4b3a"
+  ],
+  "notes": "24 px grid. Uses red and blue together: the one agreed exception (police lights)."
+ },
+ {
+  "id": "v-bus",
+  "file": "icons/v-bus.svg",
+  "kind": "icon/vehicle",
+  "name": "City bus",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; bus stops",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-boxtruck",
+  "file": "icons/v-boxtruck.svg",
+  "kind": "icon/vehicle",
+  "name": "Box truck",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-leviathan",
+  "file": "icons/v-leviathan.svg",
+  "kind": "icon/vehicle",
+  "name": "The Leviathan (heavy truck)",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Leviathan missions",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Long trailer + tall cab; must stay distinct from v-boxtruck. Redrawn in round 2."
+ },
+ {
+  "id": "v-tanker",
+  "file": "icons/v-tanker.svg",
+  "kind": "icon/vehicle",
+  "name": "Fuel tanker",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-motorbike",
+  "file": "icons/v-motorbike.svg",
+  "kind": "icon/vehicle",
+  "name": "Motorbike",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Redrawn in round 2."
+ },
+ {
+  "id": "v-bicycle",
+  "file": "icons/v-bicycle.svg",
+  "kind": "icon/vehicle",
+  "name": "Bicycle",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-speedboat",
+  "file": "icons/v-speedboat.svg",
+  "kind": "icon/vehicle",
+  "name": "Speedboat",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; marina",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = water line (teal)."
+ },
+ {
+  "id": "v-supply-boat",
+  "file": "icons/v-supply-boat.svg",
+  "kind": "icon/vehicle",
+  "name": "Supply boat",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Bay Supply Co. harbour runs",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Cabin aft, crates forward: the harbour-runner boat."
+ },
+ {
+  "id": "v-container-ship",
+  "file": "icons/v-container-ship.svg",
+  "kind": "icon/vehicle",
+  "name": "Container ship",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Ashford Port",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = one container (amber) to read as cargo."
+ },
+ {
+  "id": "v-heli",
+  "file": "icons/v-heli.svg",
+  "kind": "icon/vehicle",
+  "name": "Helicopter",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; airport, fort",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-police-heli",
+  "file": "icons/v-police-heli.svg",
+  "kind": "icon/vehicle",
+  "name": "Police helicopter",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; wanted level 3+",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3d8bff",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = blue searchlight beam (75 percent fill opacity, no filter). Redrawn in round 2."
+ },
+ {
+  "id": "v-airliner",
+  "file": "icons/v-airliner.svg",
+  "kind": "icon/vehicle",
+  "name": "Airliner",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Sundown Regional Airport",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Top view, nose up."
+ },
+ {
+  "id": "v-prop-plane",
+  "file": "icons/v-prop-plane.svg",
+  "kind": "icon/vehicle",
+  "name": "Light aircraft",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; airport",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Top view; accent = propeller."
+ },
+ {
+  "id": "v-tank",
+  "file": "icons/v-tank.svg",
+  "kind": "icon/vehicle",
+  "name": "Tank",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Fort Redmesa",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-army-truck",
+  "file": "icons/v-army-truck.svg",
+  "kind": "icon/vehicle",
+  "name": "Army truck",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Fort Redmesa",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "v-forklift",
+  "file": "icons/v-forklift.svg",
+  "kind": "icon/vehicle",
+  "name": "Forklift",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Ashford Port yard",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = pallet load."
+ },
+ {
+  "id": "v-train",
+  "file": "icons/v-train.svg",
+  "kind": "icon/vehicle",
+  "name": "Locomotive",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; rail line",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = headlight. Redrawn in round 2."
+ },
+ {
+  "id": "v-straddle",
+  "file": "icons/v-straddle.svg",
+  "kind": "icon/vehicle",
+  "name": "Straddle carrier",
+  "where_used": "phone garage list, minimap blips, shop rows, mission briefings; Ashford Port container yard",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Port yard machine carrying a container."
+ },
+ {
+  "id": "j-parcel",
+  "file": "icons/j-parcel.svg",
+  "kind": "icon/job",
+  "name": "Parcel (Ashford Parcel)",
+  "where_used": "phone jobs app, job board rows, mission cards; parcel pickup marker",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = tape."
+ },
+ {
+  "id": "j-parcel-done",
+  "file": "icons/j-parcel-done.svg",
+  "kind": "icon/job",
+  "name": "Parcel delivered",
+  "where_used": "phone jobs app, job board rows, mission cards; drop-off confirmation",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#5fd07a",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = green tick disc."
+ },
+ {
+  "id": "j-route",
+  "file": "icons/j-route.svg",
+  "kind": "icon/job",
+  "name": "Route",
+  "where_used": "phone jobs app, job board rows, mission cards; GPS",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = teal destination pin (teal = travel)."
+ },
+ {
+  "id": "j-taxi-sign",
+  "file": "icons/j-taxi-sign.svg",
+  "kind": "icon/job",
+  "name": "Taxi roof sign (Copper Cab)",
+  "where_used": "phone jobs app, job board rows, mission cards; fare available marker",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = lit panel."
+ },
+ {
+  "id": "j-meter",
+  "file": "icons/j-meter.svg",
+  "kind": "icon/job",
+  "name": "Fare meter",
+  "where_used": "phone jobs app, job board rows, mission cards; taxi fare HUD",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = digits."
+ },
+ {
+  "id": "j-passenger",
+  "file": "icons/j-passenger.svg",
+  "kind": "icon/job",
+  "name": "Passenger hailing",
+  "where_used": "phone jobs app, job board rows, mission cards; taxi pickup marker",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "j-tip",
+  "file": "icons/j-tip.svg",
+  "kind": "icon/job",
+  "name": "Tip",
+  "where_used": "phone jobs app, job board rows, mission cards; taxi results",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = star. Redrawn in round 2."
+ },
+ {
+  "id": "j-anchor",
+  "file": "icons/j-anchor.svg",
+  "kind": "icon/job",
+  "name": "Harbour runner (Bay Supply Co.)",
+  "where_used": "phone jobs app, job board rows, mission cards; marina marker",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "j-crate",
+  "file": "icons/j-crate.svg",
+  "kind": "icon/job",
+  "name": "Cargo crate",
+  "where_used": "phone jobs app, job board rows, mission cards; harbour supply drops",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "j-helm",
+  "file": "icons/j-helm.svg",
+  "kind": "icon/job",
+  "name": "Ship wheel",
+  "where_used": "phone jobs app, job board rows, mission cards; boat controls hint",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "j-rank",
+  "file": "icons/j-rank.svg",
+  "kind": "icon/job",
+  "name": "Rank up",
+  "where_used": "phone jobs app, job board rows, mission cards; results rank bar",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = newest chevron."
+ },
+ {
+  "id": "j-shift",
+  "file": "icons/j-shift.svg",
+  "kind": "icon/job",
+  "name": "Shift clock",
+  "where_used": "phone jobs app, job board rows, mission cards; time limits",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "j-clipboard",
+  "file": "icons/j-clipboard.svg",
+  "kind": "icon/job",
+  "name": "Job sheet",
+  "where_used": "phone jobs app, job board rows, mission cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = clip."
+ },
+ {
+  "id": "j-depot",
+  "file": "icons/j-depot.svg",
+  "kind": "icon/job",
+  "name": "Depot (Shed 4)",
+  "where_used": "phone jobs app, job board rows, mission cards; Shed 4, Ashford Port marker",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = depot number plate."
+ },
+ {
+  "id": "app-jobs",
+  "file": "icons/app-jobs.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Jobs",
+  "where_used": "phone home screen",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "app-map",
+  "file": "icons/app-map.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Map",
+  "where_used": "phone home screen; pause menu tab",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "app-messages",
+  "file": "icons/app-messages.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Messages",
+  "where_used": "phone home screen; new-message toast",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "app-bank",
+  "file": "icons/app-bank.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Bank",
+  "where_used": "phone home screen; cash HUD",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = chip."
+ },
+ {
+  "id": "app-camera",
+  "file": "icons/app-camera.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Camera",
+  "where_used": "phone home screen",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = lens."
+ },
+ {
+  "id": "app-music",
+  "file": "icons/app-music.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Music",
+  "where_used": "phone home screen; radio toast",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "app-settings",
+  "file": "icons/app-settings.svg",
+  "kind": "icon/job",
+  "name": "Phone app: Settings",
+  "where_used": "phone home screen; pause menu",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "j-cash",
+  "file": "icons/j-cash.svg",
+  "kind": "icon/job",
+  "name": "Cash",
+  "where_used": "phone jobs app, job board rows, mission cards; pay, results, bank",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#5fd07a",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = green note on top."
+ },
+ {
+  "id": "p-home",
+  "file": "icons/p-home.svg",
+  "kind": "icon/place",
+  "name": "Home: Halcyon Tower",
+  "where_used": "city map, phone map, minimap blips, briefing cards; save point",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = penthouse."
+ },
+ {
+  "id": "p-city",
+  "file": "icons/p-city.svg",
+  "kind": "icon/place",
+  "name": "Ashford City",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-ashford-port",
+  "file": "icons/p-ashford-port.svg",
+  "kind": "icon/place",
+  "name": "Ashford Port (logo mark)",
+  "where_used": "city map, phone map, minimap blips, briefing cards; harbour job, port gate",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#2c6480",
+   "#f4efe4",
+   "#ffffff"
+  ],
+  "notes": "24 px grid. Existing in-game logo: white A over waves on #2c6480. Kept exact; this is the one icon on a solid field."
+ },
+ {
+  "id": "p-crane",
+  "file": "icons/p-crane.svg",
+  "kind": "icon/place",
+  "name": "Port crane",
+  "where_used": "city map, phone map, minimap blips, briefing cards; port crane jobs",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = hanging container. Redrawn in round 2."
+ },
+ {
+  "id": "p-containers",
+  "file": "icons/p-containers.svg",
+  "kind": "icon/place",
+  "name": "Container yard",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-marina",
+  "file": "icons/p-marina.svg",
+  "kind": "icon/place",
+  "name": "The Marina",
+  "where_used": "city map, phone map, minimap blips, briefing cards; boat pickup",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-bar",
+  "file": "icons/p-bar.svg",
+  "kind": "icon/place",
+  "name": "Bar",
+  "where_used": "city map, phone map, minimap blips, briefing cards; bar entrances",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = beer."
+ },
+ {
+  "id": "p-club",
+  "file": "icons/p-club.svg",
+  "kind": "icon/place",
+  "name": "Night club (Velvet Mirage)",
+  "where_used": "city map, phone map, minimap blips, briefing cards; Velvet Mirage",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Mirror ball; accent = sparkle."
+ },
+ {
+  "id": "p-airport",
+  "file": "icons/p-airport.svg",
+  "kind": "icon/place",
+  "name": "Sundown Regional Airport",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Climbing plane over runway; accent = runway lights."
+ },
+ {
+  "id": "p-fort",
+  "file": "icons/p-fort.svg",
+  "kind": "icon/place",
+  "name": "Fort Redmesa",
+  "where_used": "city map, phone map, minimap blips, briefing cards; restricted zone",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = flag."
+ },
+ {
+  "id": "p-prison",
+  "file": "icons/p-prison.svg",
+  "kind": "icon/place",
+  "name": "Prison",
+  "where_used": "city map, phone map, minimap blips, briefing cards; restricted zone, arrest respawn",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-bank",
+  "file": "icons/p-bank.svg",
+  "kind": "icon/place",
+  "name": "Bank",
+  "where_used": "city map, phone map, minimap blips, briefing cards; bank missions",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-atm",
+  "file": "icons/p-atm.svg",
+  "kind": "icon/place",
+  "name": "Cash machine",
+  "where_used": "city map, phone map, minimap blips, briefing cards; bank app",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#5fd07a",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = cash slot."
+ },
+ {
+  "id": "p-diner",
+  "file": "icons/p-diner.svg",
+  "kind": "icon/place",
+  "name": "Diner",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = steam."
+ },
+ {
+  "id": "p-fuel",
+  "file": "icons/p-fuel.svg",
+  "kind": "icon/place",
+  "name": "Fuel station",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = fuel drop."
+ },
+ {
+  "id": "p-garage",
+  "file": "icons/p-garage.svg",
+  "kind": "icon/place",
+  "name": "Repair garage",
+  "where_used": "city map, phone map, minimap blips, briefing cards; repair and respray shop",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = spanner."
+ },
+ {
+  "id": "p-gun-counter",
+  "file": "icons/p-gun-counter.svg",
+  "kind": "icon/place",
+  "name": "Gun counter / range",
+  "where_used": "city map, phone map, minimap blips, briefing cards; weapon shop",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Bullseye, not a gun, so it reads as a shop/range rather than a pickup."
+ },
+ {
+  "id": "p-clothes",
+  "file": "icons/p-clothes.svg",
+  "kind": "icon/place",
+  "name": "Clothes shop",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-clinic",
+  "file": "icons/p-clinic.svg",
+  "kind": "icon/place",
+  "name": "Clinic",
+  "where_used": "city map, phone map, minimap blips, briefing cards; respawn after a fall",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#5fd07a",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Green cross (not red: the red cross is a protected emblem)."
+ },
+ {
+  "id": "p-police-station",
+  "file": "icons/p-police-station.svg",
+  "kind": "icon/place",
+  "name": "Police station",
+  "where_used": "city map, phone map, minimap blips, briefing cards; wanted HUD",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3d8bff",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = blue roof light."
+ },
+ {
+  "id": "p-train-station",
+  "file": "icons/p-train-station.svg",
+  "kind": "icon/place",
+  "name": "Train station",
+  "where_used": "city map, phone map, minimap blips, briefing cards; rail line",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Train front; accent = lamps."
+ },
+ {
+  "id": "p-bus-stop",
+  "file": "icons/p-bus-stop.svg",
+  "kind": "icon/place",
+  "name": "Bus stop",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = stop disc."
+ },
+ {
+  "id": "p-highway",
+  "file": "icons/p-highway.svg",
+  "kind": "icon/place",
+  "name": "Desert highway",
+  "where_used": "city map, phone map, minimap blips, briefing cards; journey legs",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = low sun."
+ },
+ {
+  "id": "p-range",
+  "file": "icons/p-range.svg",
+  "kind": "icon/place",
+  "name": "The Range (mesa country)",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = sun. Redrawn in round 2."
+ },
+ {
+  "id": "p-beach",
+  "file": "icons/p-beach.svg",
+  "kind": "icon/place",
+  "name": "Beach",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = canopy panel."
+ },
+ {
+  "id": "p-lighthouse",
+  "file": "icons/p-lighthouse.svg",
+  "kind": "icon/place",
+  "name": "Lighthouse",
+  "where_used": "city map, phone map, minimap blips, briefing cards",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = lamp."
+ },
+ {
+  "id": "p-shop",
+  "file": "icons/p-shop.svg",
+  "kind": "icon/place",
+  "name": "Shop",
+  "where_used": "city map, phone map, minimap blips, briefing cards; Bay Supply Co. counter, corner shops",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-parking",
+  "file": "icons/p-parking.svg",
+  "kind": "icon/place",
+  "name": "Parking / your car",
+  "where_used": "city map, phone map, minimap blips, briefing cards; YOUR CAR on the phone map",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "p-waypoint",
+  "file": "icons/p-waypoint.svg",
+  "kind": "icon/place",
+  "name": "Waypoint",
+  "where_used": "city map, phone map, minimap blips, briefing cards; GPS destination",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3fb6a8",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = teal (travel)."
+ },
+ {
+  "id": "p-player",
+  "file": "icons/p-player.svg",
+  "kind": "icon/place",
+  "name": "You (player marker)",
+  "where_used": "city map, phone map, minimap blips, briefing cards; minimap centre",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Solid amber = you; the only all-accent icon."
+ },
+ {
+  "id": "s-star-full",
+  "file": "icons/s-star-full.svg",
+  "kind": "icon/status",
+  "name": "Wanted star (on)",
+  "where_used": "wanted HUD, results cards, pause stats",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = amber star."
+ },
+ {
+  "id": "s-star-empty",
+  "file": "icons/s-star-empty.svg",
+  "kind": "icon/status",
+  "name": "Wanted star (off)",
+  "where_used": "wanted HUD, results cards, pause stats",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Hollow: cream outline on a half-clear ink fill; reads on sky and on night."
+ },
+ {
+  "id": "s-star-lost",
+  "file": "icons/s-star-lost.svg",
+  "kind": "icon/status",
+  "name": "Wanted star (police lost sight)",
+  "where_used": "wanted HUD, results cards, pause stats; flashes with motion.star_flash",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Half-lit: the static frame of the flashing state; alternate with s-star-full."
+ },
+ {
+  "id": "s-badge",
+  "file": "icons/s-badge.svg",
+  "kind": "icon/status",
+  "name": "Police",
+  "where_used": "wanted HUD, results cards, pause stats",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3d8bff",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Accent = police blue star (blue, never amber: amber stars mean your wanted level)."
+ },
+ {
+  "id": "s-siren",
+  "file": "icons/s-siren.svg",
+  "kind": "icon/status",
+  "name": "Siren / alert",
+  "where_used": "wanted HUD, results cards, pause stats",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3d8bff",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "s-cuffs",
+  "file": "icons/s-cuffs.svg",
+  "kind": "icon/status",
+  "name": "Handcuffs",
+  "where_used": "wanted HUD, results cards, pause stats; arrest",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Redrawn in round 2."
+ },
+ {
+  "id": "s-arrested",
+  "file": "icons/s-arrested.svg",
+  "kind": "icon/status",
+  "name": "Arrested",
+  "where_used": "wanted HUD, results cards, pause stats; arrest results card",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Redrawn in round 2."
+ },
+ {
+  "id": "s-roadblock",
+  "file": "icons/s-roadblock.svg",
+  "kind": "icon/status",
+  "name": "Roadblock",
+  "where_used": "wanted HUD, results cards, pause stats; minimap warnings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ff4b3a"
+  ],
+  "notes": "24 px grid. Accent = red stripes."
+ },
+ {
+  "id": "s-spikes",
+  "file": "icons/s-spikes.svg",
+  "kind": "icon/status",
+  "name": "Spike strip",
+  "where_used": "wanted HUD, results cards, pause stats; minimap warnings",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "s-evade",
+  "file": "icons/s-evade.svg",
+  "kind": "icon/status",
+  "name": "Evaded",
+  "where_used": "wanted HUD, results cards, pause stats; wanted cleared toast",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = amber slash (good for you)."
+ },
+ {
+  "id": "s-radio",
+  "file": "icons/s-radio.svg",
+  "kind": "icon/status",
+  "name": "Police radio",
+  "where_used": "wanted HUD, results cards, pause stats; police scanner toast",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ffb454"
+  ],
+  "notes": "24 px grid. Accent = LED."
+ },
+ {
+  "id": "s-health",
+  "file": "icons/s-health.svg",
+  "kind": "icon/status",
+  "name": "Health",
+  "where_used": "wanted HUD, results cards, pause stats; HUD health bar",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ff4b3a"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "s-health-low",
+  "file": "icons/s-health-low.svg",
+  "kind": "icon/status",
+  "name": "Health critical",
+  "where_used": "wanted HUD, results cards, pause stats; low-health warning",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ff4b3a"
+  ],
+  "notes": "24 px grid. Drained heart, red crack."
+ },
+ {
+  "id": "s-stamina",
+  "file": "icons/s-stamina.svg",
+  "kind": "icon/status",
+  "name": "Stamina / sprint",
+  "where_used": "wanted HUD, results cards, pause stats; sprint bar",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid."
+ },
+ {
+  "id": "s-searchlight",
+  "file": "icons/s-searchlight.svg",
+  "kind": "icon/status",
+  "name": "Being searched for",
+  "where_used": "wanted HUD, results cards, pause stats; police search zone",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#3d8bff",
+   "#f4efe4"
+  ],
+  "notes": "24 px grid. Dashed blue ring = police search zone; magnifier = they are looking. Redrawn in round 2."
+ },
+ {
+  "id": "s-cctv",
+  "file": "icons/s-cctv.svg",
+  "kind": "icon/status",
+  "name": "Camera watching",
+  "where_used": "wanted HUD, results cards, pause stats; bank, airport, prison",
+  "real_size_metres": null,
+  "colours": [
+   "#0e1114",
+   "#f4efe4",
+   "#ff4b3a"
+  ],
+  "notes": "24 px grid. Accent = red record LED."
+ }
+]

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="60.6" fill="#f4a3a0"/>
+<rect x="0" y="60" width="1200" height="60.6" fill="#f6b3a4"/>
+<rect x="0" y="120" width="1200" height="60.6" fill="#f8c3aa"/>
+<rect x="0" y="180" width="1200" height="60.6" fill="#f9d2b2"/>
+<rect x="0" y="240" width="1200" height="60.6" fill="#fadfbc"/>
+<rect x="0" y="300" width="1200" height="100" fill="#5d8f9a"/>
+<ellipse cx="870" cy="322" rx="22" ry="3" fill="#a9d3d8"/>
+<ellipse cx="842" cy="372" rx="18" ry="2.5" fill="#a9d3d8"/>
+<ellipse cx="930" cy="334" rx="22" ry="3" fill="#a9d3d8"/>
+<ellipse cx="902" cy="362" rx="18" ry="2.5" fill="#a9d3d8"/>
+<ellipse cx="990" cy="322" rx="22" ry="3" fill="#a9d3d8"/>
+<ellipse cx="962" cy="372" rx="18" ry="2.5" fill="#a9d3d8"/>
+<ellipse cx="1050" cy="334" rx="22" ry="3" fill="#a9d3d8"/>
+<ellipse cx="1022" cy="362" rx="18" ry="2.5" fill="#a9d3d8"/>
+<ellipse cx="1110" cy="322" rx="22" ry="3" fill="#a9d3d8"/>
+<ellipse cx="1082" cy="372" rx="18" ry="2.5" fill="#a9d3d8"/>
+<ellipse cx="1170" cy="334" rx="22" ry="3" fill="#a9d3d8"/>
+<ellipse cx="1142" cy="362" rx="18" ry="2.5" fill="#a9d3d8"/>
+<polygon points="780,60 1140,60 1180,120 1140,180 780,180" fill="#8c2d3c"/>
+<circle cx="796" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="796" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="816" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="816" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="836" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="836" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="856" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="856" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="876" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="876" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="896" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="896" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="916" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="916" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="936" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="936" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="956" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="956" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="976" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="976" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="996" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="996" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1016" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1016" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1036" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1036" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1056" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1056" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1076" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1076" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1096" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1096" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1116" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1116" cy="166" r="4.5" fill="#fff6c4"/>
+<circle cx="1136" cy="74" r="4.5" fill="#fff6c4"/>
+<circle cx="1136" cy="166" r="4.5" fill="#fff6c4"/>
+<text x="960" y="140" font-family="'Arial Black', Arial" font-size="62" fill="#fff6c4" text-anchor="middle" letter-spacing="8">MOTEL</text>
+<rect x="950" y="180" width="20" height="120" fill="#4a2a2a"/>
+<text x="50" y="92" font-family="Georgia" font-size="64" fill="#8c2d3c" font-weight="bold" font-style="italic">Dusty Rose Motel</text>
+<text x="50" y="190" font-family="'Arial Black', Arial" font-size="74" fill="#2f2a3a">AIR CON THAT</text>
+<text x="50" y="270" font-family="'Arial Black', Arial" font-size="64.6" fill="#2f2a3a">ACTUALLY WORKS.</text>
+<text x="50" y="345" font-family="Arial" font-size="28" fill="#ffffff" font-weight="bold" letter-spacing="2">COYOTE WELLS  ·  POOL  ·  COLOR TV  ·  2 MILES</text>
+<text x="50" y="382" font-family="Arial" font-size="13" fill="#e6f2f2">Pool open whenever it has water in it.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#000000" stroke-width="0.6" opacity="0.06"/>
+</svg>

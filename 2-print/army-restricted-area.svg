@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect x="0" y="0" width="1200" height="800" fill="#ffffff"/>
+<rect x="0" y="0" width="1200" height="800" fill="none" stroke="#111111" stroke-width="6"/>
+<rect x="0" y="0" width="1200" height="150" fill="#c8102e"/>
+<text x="600" y="110" font-family="'Arial Black', Arial" font-size="110" fill="#ffffff" text-anchor="middle" letter-spacing="10">WARNING</text>
+<text x="600" y="240" font-family="'Arial Black', Arial" font-size="84" fill="#111111" text-anchor="middle">RESTRICTED AREA</text>
+<text x="600" y="320" font-family="Arial" font-size="38" fill="#111111" text-anchor="middle" font-weight="bold">It is unlawful to enter this installation without the</text>
+<text x="600" y="370" font-family="Arial" font-size="38" fill="#111111" text-anchor="middle" font-weight="bold">written permission of the commanding officer.</text>
+<text x="600" y="420" font-family="Arial" font-size="38" fill="#111111" text-anchor="middle">All persons and vehicles entering are liable to search.</text>
+<text x="600" y="470" font-family="Arial" font-size="38" fill="#111111" text-anchor="middle">Photography and drones are prohibited.</text>
+<rect x="0" y="530" width="1200" height="110" fill="#111111"/>
+<text x="600" y="605" font-family="'Arial Black', Arial" font-size="53.9" fill="#f7c600" text-anchor="middle">USE OF DEADLY FORCE AUTHORIZED</text>
+<text x="600" y="700" font-family="'Arial Black', Arial" font-size="38.2" fill="#111111" text-anchor="middle">FORT REDMESA  ·  4TH DESERT ARMORED BRIGADE</text>
+<text x="600" y="760" font-family="Arial" font-size="28" fill="#444" text-anchor="middle" font-style="italic">Lost? Turn around here. The fence goes on for a very long way.</text>
+<circle cx="14" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="14" r="2" fill="#555"/>
+<circle cx="1186" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="1186" cy="14" r="2" fill="#555"/>
+<circle cx="14" cy="786" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="786" r="2" fill="#555"/>
+<circle cx="1186" cy="786" r="4" fill="#9aa0a6"/>
+<circle cx="1186" cy="786" r="2" fill="#555"/>
+</svg>

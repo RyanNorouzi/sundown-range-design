@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="250" height="250">
+<polygon points="125,4 246,125 125,246 4,125" fill="#d7262e"/>
+<polygon points="125,14 236,125 125,236 14,125" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="125,34 138,58 150,76 157,96 152,112 140,122 143,102 134,88 127,106 118,92 111,106 113,122 100,112 94,96 99,78 110,62 114,74 121,56" fill="#ffffff"/>
+<rect x="90" y="126" width="70" height="5" fill="#ffffff"/>
+<text x="125" y="158" font-family="'Arial Black', Arial" font-size="21.6" fill="#ffffff" text-anchor="middle">FLAMMABLE</text>
+<text x="125" y="182" font-family="'Arial Black', Arial" font-size="22" fill="#ffffff" text-anchor="middle">LIQUID</text>
+<text x="125" y="224" font-family="'Arial Black', Arial" font-size="30" fill="#ffffff" text-anchor="middle">3</text>
+</svg>

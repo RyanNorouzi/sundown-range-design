@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="400" fill="#f2c230"/>
+<rect x="0" y="300" width="1200" height="100" fill="#2a2118"/>
+<text x="50" y="120" font-family="'Arial Black', Arial" font-size="79" fill="#2a2118">IF YOU’RE HOME,</text>
+<text x="50" y="225" font-family="'Arial Black', Arial" font-size="56" fill="#2a2118">WE’RE ALREADY THERE.</text>
+<polygon points="860,90 1017.5,48 1133,90 975.5,132" fill="#d9b27a"/>
+<polygon points="860,90 975.5,132 975.5,289.5 860,247.5" fill="#b88a52"/>
+<polygon points="975.5,132 1133,90 1133,247.5 975.5,289.5" fill="#c99c62"/>
+<polygon points="923,73.2 1075.2,112 1075.2,130.9 923,92.1" fill="#e9d7a8" opacity="0.8"/>
+<polygon points="1022.8,163.5 1106.8,140.4 1106.8,192.9 1022.8,216" fill="#ffffff"/>
+<polygon points="1030.1,174 1091,157.2 1091,160.4 1030.1,177.2" fill="#333333"/>
+<polygon points="1030.1,184.5 1091,167.7 1091,170.9 1030.1,187.7" fill="#333333"/>
+<polygon points="1030.1,195 1091,178.2 1091,181.4 1030.1,198.2" fill="#333333"/>
+<text x="50" y="352" font-family="'Arial Black', Arial" font-size="40" fill="#f2c230" letter-spacing="3">ASHFORD PARCEL</text>
+<text x="50" y="383" font-family="Arial" font-size="18" fill="#f6e9c0">Collected at Shed 4. Delivered to your door, or at least near it.</text>
+<text x="1180" y="383" font-family="Arial" font-size="11" fill="#bba77a" text-anchor="end">If you’re not home, we were there earlier.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#000000" stroke-width="0.6" opacity="0.06"/>
+</svg>

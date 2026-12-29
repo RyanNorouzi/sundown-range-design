@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="400" fill="#1b1f24"/>
+<polygon points="800,400 900,220 950,220 1200,340 1200,400" fill="#2a2f36"/>
+<polygon points="929,242 935,242 945,258 936,258" fill="#f2c230"/>
+<polygon points="933,274 940,274 954,290 944,290" fill="#f2c230"/>
+<polygon points="937,306 945,306 963,322 952,322" fill="#f2c230"/>
+<polygon points="941,338 950,338 972,354 960,354" fill="#f2c230"/>
+<polygon points="945,370 955,370 981,386 968,386" fill="#f2c230"/>
+<polygon points="1040,35 1065.6,76.9 1114.3,70.8 1097.4,116.9 1132.6,151.1 1086,166.7 1081.2,215.6 1040,188.9 998.8,215.6 994,166.7 947.4,151.1 982.6,116.9 965.7,70.8 1014.4,76.9" fill="#d8b25a"/>
+<circle cx="1040" cy="35" r="8.5" fill="#d8b25a"/>
+<circle cx="1114.3" cy="70.8" r="8.5" fill="#d8b25a"/>
+<circle cx="1132.6" cy="151.1" r="8.5" fill="#d8b25a"/>
+<circle cx="1081.2" cy="215.6" r="8.5" fill="#d8b25a"/>
+<circle cx="998.8" cy="215.6" r="8.5" fill="#d8b25a"/>
+<circle cx="947.4" cy="151.1" r="8.5" fill="#d8b25a"/>
+<circle cx="965.7" cy="70.8" r="8.5" fill="#d8b25a"/>
+<circle cx="1040" cy="130" r="45.6" fill="#1b1f24"/>
+<circle cx="1040" cy="130" r="38" fill="#d8b25a"/>
+<polygon points="1040,101.5 1047.5,119.6 1067.1,121.2 1052.2,134 1056.8,153.1 1040,142.8 1023.2,153.1 1027.8,134 1012.9,121.2 1032.5,119.6" fill="#1b1f24"/>
+<text x="1040" y="198.4" font-family="'Arial Black', Arial" font-size="16.2" fill="#1b1f24" text-anchor="middle">SHERIFF</text>
+<text x="50" y="140" font-family="'Arial Black', Arial" font-size="93" fill="#ffffff">DRIVE SOBER.</text>
+<text x="50" y="250" font-family="'Arial Black', Arial" font-size="52.7" fill="#f2c230">THE DESERT IS PATIENT.</text>
+<text x="50" y="310" font-family="Arial" font-size="24" fill="#c9ccd1" font-weight="bold">A message from the Sundown County Sheriff’s Department</text>
+<text x="50" y="360" font-family="Arial" font-size="20" fill="#c9ccd1">Next services: 90 miles. Next tow truck: also 90 miles.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#ffffff" stroke-width="0.6" opacity="0.06"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+ "kind": "sfx",
+ "where_used": "the player's phone: vibrating on a hard table (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "172 Hz motor, table buzz, two 0.4 s pulses per 2.5 s cycle",
+ "id": "phone_vibrate_loop",
+ "file": "sfx/phone_vibrate_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 110250,
+  "start_s": 0.0,
+  "end_s": 2.5
+ }
+}

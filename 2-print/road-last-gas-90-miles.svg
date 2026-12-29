@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<polygon points="600,10 1190,600 600,1190 10,600" fill="#f7c600"/>
+<polygon points="600,40 1160,600 600,1160 40,600" fill="none" stroke="#111111" stroke-width="16" stroke-linejoin="round"/>
+<text x="600" y="480" font-family="Arial" font-size="110.9" fill="#111111" text-anchor="middle" font-weight="bold">LAST GAS</text>
+<text x="600" y="660" font-family="Arial" font-size="240" fill="#111111" text-anchor="middle" font-weight="bold">90</text>
+<text x="600" y="800" font-family="Arial" font-size="130" fill="#111111" text-anchor="middle" font-weight="bold">MILES</text>
+<text x="600" y="900" font-family="Arial" font-size="40" fill="#111111" text-anchor="middle" font-weight="bold">Pronghorn Mart, mile 140</text>
+</svg>

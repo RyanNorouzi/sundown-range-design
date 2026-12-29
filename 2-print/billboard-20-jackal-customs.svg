@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="400" fill="#151515"/>
+<rect x="760" y="40" width="50" height="300" fill="#d6312b"/>
+<polygon points="760,340 810,340 810,386.7 785,367.2 760,381.8" fill="#d6312b"/>
+<rect x="822" y="40" width="50" height="300" fill="#f0b429"/>
+<polygon points="822,340 872,340 872,386.7 847,356.5 822,377.3" fill="#f0b429"/>
+<rect x="884" y="40" width="50" height="300" fill="#2f86c6"/>
+<polygon points="884,340 934,340 934,386.7 909,371.8 884,375.1" fill="#2f86c6"/>
+<rect x="946" y="40" width="50" height="300" fill="#3fae5a"/>
+<polygon points="946,340 996,340 996,360.9 971,360.3 946,389.8" fill="#3fae5a"/>
+<rect x="1008" y="40" width="50" height="300" fill="#9b4dca"/>
+<polygon points="1008,340 1058,340 1058,358.6 1033,358 1008,388.3" fill="#9b4dca"/>
+<rect x="1070" y="40" width="50" height="300" fill="#ffffff"/>
+<polygon points="1070,340 1120,340 1120,370.7 1095,355.2 1070,366.1" fill="#ffffff"/>
+<rect x="1132" y="40" width="50" height="300" fill="#ff7a1a"/>
+<polygon points="1132,340 1182,340 1182,386.8 1157,358.4 1132,370" fill="#ff7a1a"/>
+<text x="50" y="116" font-family="Impact, Arial" font-size="92" fill="#ffffff" letter-spacing="3">NEW COLOUR.</text>
+<text x="50" y="214" font-family="Impact, Arial" font-size="92" fill="#f0b429" letter-spacing="3">NEW PLATES.</text>
+<text x="50" y="312" font-family="Impact, Arial" font-size="92" fill="#d6312b" letter-spacing="3">NO QUESTIONS.</text>
+<text x="52" y="360" font-family="Arial" font-size="24" fill="#ffffff" font-weight="bold">JACKAL CUSTOMS  ·  Paint, body and “restoration”</text>
+<text x="52" y="388" font-family="Arial" font-size="12" fill="#8c8c8c">Cash preferred. Paperwork optional. Ask for Teo.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#ffffff" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#ffffff" stroke-width="0.6" opacity="0.06"/>
+</svg>

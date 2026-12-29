@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="400" fill="#20a39a"/>
+<polygon points="980,210 980,-690 1180.3,-667.4" fill="#24b3a8"/>
+<polygon points="980,210 1370.5,-600.9 1541.1,-493.6" fill="#24b3a8"/>
+<polygon points="980,210 1683.6,-351.1 1790.9,-180.5" fill="#24b3a8"/>
+<polygon points="980,210 1857.4,9.7 1880,210" fill="#24b3a8"/>
+<polygon points="980,210 1857.4,410.3 1790.9,600.5" fill="#24b3a8"/>
+<polygon points="980,210 1683.6,771.1 1541.1,913.6" fill="#24b3a8"/>
+<polygon points="980,210 1370.5,1020.9 1180.3,1087.4" fill="#24b3a8"/>
+<polygon points="980,210 980,1110 779.7,1087.4" fill="#24b3a8"/>
+<polygon points="980,210 589.5,1020.9 418.9,913.6" fill="#24b3a8"/>
+<polygon points="980,210 276.4,771.1 169.1,600.5" fill="#24b3a8"/>
+<polygon points="980,210 102.6,410.3 80,210" fill="#24b3a8"/>
+<polygon points="980,210 102.6,9.7 169.1,-180.5" fill="#24b3a8"/>
+<polygon points="980,210 276.4,-351.1 418.9,-493.6" fill="#24b3a8"/>
+<polygon points="980,210 589.5,-600.9 779.7,-667.4" fill="#24b3a8"/>
+<rect x="903.1" y="52.4" width="33.8" height="18.2" rx="3.9" fill="#c43b2f"/>
+<polygon points="934.3,70.6 935.6,120 940.8,152.5 959,185 972,217.5 974.6,250 964.2,278.6 961.6,302 972,328 977.2,356.6 974.6,380 865.4,380 862.8,356.6 868,328 878.4,302 875.8,278.6 865.4,250 868,217.5 881,185 899.2,152.5 904.4,120 905.7,70.6" fill="#3f7f3a"/>
+<rect x="866.7" y="234.4" width="106.6" height="59.8" rx="5.2" fill="#f4e04d"/>
+<rect x="866.7" y="234.4" width="106.6" height="7.8" fill="#c43b2f"/>
+<rect x="943.4" y="125.2" width="7.8" height="234" fill="#ffffff" opacity="0.3"/>
+<rect x="881" y="302" width="5.2" height="65" fill="#ffffff" opacity="0.15"/>
+<rect x="1045" y="90.2" width="29.9" height="16.1" rx="3.4" fill="#c43b2f"/>
+<polygon points="1072.7,106.3 1073.8,150 1078.4,178.8 1094.5,207.5 1106,236.2 1108.3,265 1099.1,290.3 1096.8,311 1106,334 1110.6,359.3 1108.3,380 1011.7,380 1009.4,359.3 1014,334 1023.2,311 1020.9,290.3 1011.7,265 1014,236.2 1025.5,207.5 1041.6,178.8 1046.2,150 1047.3,106.3" fill="#3f7f3a"/>
+<rect x="1012.9" y="251.2" width="94.3" height="52.9" rx="4.6" fill="#f4e04d"/>
+<rect x="1012.9" y="251.2" width="94.3" height="6.9" fill="#c43b2f"/>
+<rect x="1080.7" y="154.6" width="6.9" height="207" fill="#ffffff" opacity="0.3"/>
+<rect x="1025.5" y="311" width="4.6" height="57.5" fill="#ffffff" opacity="0.15"/>
+<text x="920" y="268" font-family="'Arial Black', Arial" font-size="22" fill="#2c5a29" text-anchor="middle">MESA</text>
+<text x="920" y="285" font-family="'Arial Black', Arial" font-size="14" fill="#2c5a29" text-anchor="middle" letter-spacing="3">FIZZ</text>
+<text x="1060" y="281" font-family="'Arial Black', Arial" font-size="19" fill="#2c5a29" text-anchor="middle">MESA</text>
+<text x="1060" y="296" font-family="'Arial Black', Arial" font-size="12" fill="#2c5a29" text-anchor="middle" letter-spacing="3">FIZZ</text>
+<text x="50" y="130" font-family="Impact, Arial" font-size="120" fill="#f4e04d" letter-spacing="4" stroke="#0d4f4a" stroke-width="8" paint-order="stroke" stroke-linejoin="round">MESA FIZZ</text>
+<text x="52" y="220" font-family="Impact, Arial" font-size="60" fill="#ffffff" letter-spacing="2">TASTES LIKE A DARE.</text>
+<text x="52" y="280" font-family="Arial" font-size="24" fill="#0d4f4a" font-weight="bold">Cactus &amp; lime soda  ·  ice cold at every Pronghorn Mart</text>
+<text x="52" y="380" font-family="Arial" font-size="12" fill="#0d4f4a">Contains no actual cactus. We checked after the lawsuit.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#000000" stroke-width="0.6" opacity="0.06"/>
+</svg>

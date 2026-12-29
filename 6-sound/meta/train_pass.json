@@ -1,0 +1,10 @@
+{
+ "kind": "ambience",
+ "where_used": "the rail line along the desert and through the port: a diesel freight train passing",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "approach with two horn blasts (at about 2 and 3.7 s), Doppler engine, wheel clacks over rail joints axle by axle, rolling roar, a little flange squeal; front passes at 7 s",
+ "id": "train_pass",
+ "file": "ambience/train_pass.wav",
+ "is_loop": false
+}

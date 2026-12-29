@@ -1,0 +1,649 @@
+{
+  "act": 3,
+  "act_title": "Heat",
+  "act_summary": "Quill gets his robbery, and then a bigger one than he wanted. Prison, the Leviathan, a stolen jet, and a runway nobody can take off from while the player is parked on it.",
+  "missions": [
+    {
+      "id": "m21_thursday",
+      "title": "Thursday",
+      "giver": "teodor_quill",
+      "type": "bank",
+      "summary": "The vault job. Drill the round door at Ashford Savings & Trust, take the money, and get out of a city that is suddenly all sirens.",
+      "places": [
+        "Ashford Savings & Trust hall",
+        "the vault door and vault room",
+        "Ashford City streets",
+        "the highway"
+      ],
+      "steps": [
+        "When Quill calls to say it is 'Thursday', enter the bank on foot. (The game has no weekdays; it is always Thursday to Quill.)",
+        "Hold [Q] at the vault door to drill it (6 s). Three stars; the bell rings.",
+        "Hold [Q] in the vault to take the money ($185,000).",
+        "Reach a car and leave the city.",
+        "Lose every star."
+      ],
+      "fail": [
+        "Arrested.",
+        "You die before leaving the city.",
+        "Mason bleeds out."
+      ],
+      "pay": {
+        "cash": 185000,
+        "note": "The vault's own amount. Quill tells the papers it held $2.4 million."
+      },
+      "wanted_stars": 3,
+      "uses": [
+        "bank vault drill and take",
+        "red lamp and bell",
+        "police 3-4 stars with helicopter",
+        "wardrobe"
+      ],
+      "new_glue": "None beyond a start and end check; the bank job already exists.",
+      "lines": [
+        {
+          "who": "teodor_quill",
+          "text": "With respect, the vault would benefit from a liquidity event. On Thursday."
+        },
+        {
+          "who": "mason",
+          "text": "We're doing it. We're actually doing it. I should have had breakfast."
+        },
+        {
+          "who": "mason",
+          "text": "The drill's loud. Everything's loud. That bell is very committed."
+        },
+        {
+          "who": "opal_reyes",
+          "text": "All units, Ashford Savings & Trust. Vault's open. Of course it is."
+        },
+        {
+          "who": "mason",
+          "text": "A hundred and eighty-five thousand. It felt bigger in my head."
+        },
+        {
+          "who": "wren_calloway",
+          "text": "Quill says two point four million. You took a hundred and eighty-five. Huh."
+        },
+        {
+          "who": "teodor_quill",
+          "text": "Interest compounds, my friend. So does trouble. I hold both."
+        }
+      ]
+    },
+    {
+      "id": "m22_somebody_buy_a_boat",
+      "title": "Somebody Buy a Boat",
+      "giver": "mason",
+      "type": "boat_escape",
+      "summary": "Two stars and every road out of town watched. The sheriff has no boats. Get to the marina, take a speedboat, and leave by sea.",
+      "places": [
+        "Ashford City streets",
+        "The Marina",
+        "between the rock moles",
+        "the open bay"
+      ],
+      "steps": [
+        "With two stars (no helicopter yet), drive north to the marina.",
+        "Leave the car. Take a speedboat at the pontoons; Mason jumps in.",
+        "Run out between the two rock moles.",
+        "Get 400 m off the quay and round the lighthouse mole, out of sight of the cars on shore.",
+        "Wait until the stars fall, then come back in at the fishing harbour."
+      ],
+      "fail": [
+        "Arrested before the boat.",
+        "The boat sinks.",
+        "Three stars (the helicopter can follow you over water)."
+      ],
+      "pay": {
+        "cash": 0,
+        "note": "Freedom. Delphine bills you for the fuel anyway."
+      },
+      "wanted_stars": 2,
+      "uses": [
+        "speedboats at the marina",
+        "boat controls",
+        "rock moles and lighthouse",
+        "stars fall out of sight"
+      ],
+      "new_glue": "Start and end checks only. To check in the game: whether cars on the quay keep seeing a boat 400 m out.",
+      "lines": [
+        {
+          "who": "mason",
+          "text": "Every road's got a police car on it. Roads. Not water. Water's free."
+        },
+        {
+          "who": "delphine_vasko",
+          "text": "You're taking a speedboat with police behind you. Fuel's on your account."
+        },
+        {
+          "who": "mason",
+          "text": "I'm fine. I'm on a boat, on purpose, being chased. I'm fine."
+        },
+        {
+          "who": "opal_reyes",
+          "text": "They're on the water. Who has a boat? Nobody has a boat? Noted."
+        },
+        {
+          "who": "mason",
+          "text": "Round the lighthouse. They can't see us. I can't see anything. Good."
+        },
+        {
+          "who": "delphine_vasko",
+          "text": "Back in at the fishing harbour, nice and slow. You were fishing. Badly."
+        }
+      ]
+    },
+    {
+      "id": "m23_linen_van",
+      "title": "The Linen Van",
+      "giver": "kettle_abernathy",
+      "type": "prison",
+      "summary": "Busted at last. Inside Sundown County Prison, Kettle explains the laundry van for six soups. Hide on the blind side at the dock and ride it out.",
+      "places": [
+        "the prison truck",
+        "intake",
+        "cell block",
+        "laundry and laundry dock",
+        "sally port"
+      ],
+      "steps": [
+        "Be arrested (any time with 1-2 stars, or by the story).",
+        "Get through booking (hold [SPACE] to skip).",
+        "Meet Kettle in the mess hall. Pay him six soups.",
+        "Work laundry detail; be at the dock between 9 and 11.",
+        "Hide on the side the gate officer can't see; at the check hold [C], mouse still."
+      ],
+      "fail": [
+        "Spotted in the van (write-up and solitary).",
+        "Missing the van window.",
+        "Three warnings."
+      ],
+      "pay": {
+        "cash": 0,
+        "note": "Out. Your car waits in the impound lot outside the wall; guns in the evidence locker."
+      },
+      "wanted_stars": 0,
+      "uses": [
+        "arrest and prison truck",
+        "booking",
+        "prison schedule",
+        "soups as money",
+        "linen van escape"
+      ],
+      "new_glue": "Kettle as a talk target with this errand.",
+      "lines": [
+        {
+          "who": "opal_reyes",
+          "text": "Speeding, a red light, and a mailbox. The mailbox had a family, citizen."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "A watched kettle never boils, young blood. Watched guards do, though."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "That's six soups. Seven if you want me to forget I saw it."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "Laundry van leaves at nine. Lie still. Be a sheet. Think sheet thoughts."
+        },
+        {
+          "who": "npc_gate_officer",
+          "text": "Van check. Looks like laundry. Smells like laundry. Go."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "Out there, money. In here, soup. Both run out the same way."
+        }
+      ]
+    },
+    {
+      "id": "m24_soup_economy",
+      "title": "The Soup Economy",
+      "giver": "kettle_abernathy",
+      "type": "prison",
+      "summary": "Back inside (Quill paid someone). Earn 20 respect with the Kettle Club, then start a riot at yard time and walk out of the open gates.",
+      "places": [
+        "cell block",
+        "mess hall",
+        "yard",
+        "workshop",
+        "gates"
+      ],
+      "steps": [
+        "Be arrested again (Quill's tip-off gives you two stars outside the penthouse).",
+        "Trade, run errands and win at cards until the Kettle Club offers membership (20 respect).",
+        "Join the crew.",
+        "At yard time, start a riot with your own crew.",
+        "After half a minute the gates open. Get out past the heavy police."
+      ],
+      "fail": [
+        "Hitting an officer before the riot (solitary).",
+        "You die in the riot.",
+        "Lights out first."
+      ],
+      "pay": {
+        "cash": 0,
+        "note": "Freedom, and three stars."
+      },
+      "wanted_stars": 3,
+      "uses": [
+        "prison talk, trade, errands, cards",
+        "joining a crew",
+        "riot opens all gates",
+        "heavy police follow"
+      ],
+      "new_glue": "Kettle's lines on joining; a riot-started check.",
+      "lines": [
+        {
+          "who": "kettle_abernathy",
+          "text": "Back so soon? The wall's only high if you're looking up at it."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "Every man in here is innocent. Ask them. Takes all afternoon."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "Twenty respect and you're Kettle Club. We have a handshake. It's soup."
+        },
+        {
+          "who": "npc_grease_boss",
+          "text": "Kettle's new kid. Cute. The Grease don't riot for soup. We riot for pudding."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "Yard time. Shout first, run second. Never the other way."
+        },
+        {
+          "who": "kettle_abernathy",
+          "text": "Gates are open, young blood. I'll stay. Somebody has to mind the soup."
+        }
+      ]
+    },
+    {
+      "id": "m25_leviathan",
+      "title": "A Truck the Size of a Regret",
+      "giver": "nico_saltash",
+      "type": "leviathan",
+      "summary": "Quill has frozen the Jackals' money. Nico hands over the Leviathan: drive it from the range shoulder to the turf, load the crew's cars, reach five stars and keep going to the fort road.",
+      "places": [
+        "the Leviathan's spot on the shoulder past the range gate",
+        "the highway",
+        "Copper Jackals turf",
+        "the Fort Redmesa access road"
+      ],
+      "steps": [
+        "Walk to the Leviathan and press [Q] to drive.",
+        "Drive to the turf. Recruit up to three Jackals.",
+        "Their cars load into the bay with [L].",
+        "Heat goes to five: tanks, gunships, jets.",
+        "Reach the Fort Redmesa access road with the truck."
+      ],
+      "fail": [
+        "You die.",
+        "Leaving the Leviathan at five stars for more than 60 s.",
+        "All recruits lost."
+      ],
+      "pay": {
+        "cash": 25000,
+        "note": "Nico pays from the bunker's petty cash. It's in a sock. A big sock."
+      },
+      "wanted_stars": 5,
+      "uses": [
+        "Leviathan driving, car bay, roof turrets, big gun",
+        "five-star cap in the Leviathan",
+        "army, tanks, jets"
+      ],
+      "new_glue": "Arrival at the fort road; count crew cars in the bay.",
+      "lines": [
+        {
+          "who": "nico_saltash",
+          "text": "Picture this: you, me, a truck the size of a regret, and no speed limit."
+        },
+        {
+          "who": "nico_saltash",
+          "text": "The Leviathan isn't a truck. It's a lifestyle with eighteen wheels."
+        },
+        {
+          "who": "mason",
+          "text": "That's a tank. That's bad. That's a ten. I didn't know we had tens."
+        },
+        {
+          "who": "nico_saltash",
+          "text": "Turrets are on. Rockets are on. My heart is on. Drive."
+        },
+        {
+          "who": "opal_reyes",
+          "text": "Every unit to the highway. The big truck. Yes, again. Yes, all of them."
+        },
+        {
+          "who": "nico_saltash",
+          "text": "You brought it back with fewer holes than I expected. I'm moved."
+        }
+      ]
+    },
+    {
+      "id": "m26_payroll",
+      "title": "Payroll",
+      "giver": "hollis_dunmore",
+      "type": "fort",
+      "summary": "Dunmore's audit is tomorrow. He needs the payroll safe in the armoury 'stolen' tonight. Get in, hold [Q] for four seconds, get out.",
+      "places": [
+        "Fort Redmesa main gate",
+        "the armoury",
+        "the fence",
+        "the highway"
+      ],
+      "steps": [
+        "Get inside the wire (a pass gets you past the booms).",
+        "Enter the armoury: the base turns hostile.",
+        "Hold [Q] at the payroll safe for 4 s ($30,000).",
+        "Take ammunition from the crates if you need it.",
+        "Leave the base and lose the stars."
+      ],
+      "fail": [
+        "You die.",
+        "Arrested.",
+        "Dunmore is shot (he's at the armoury door, unarmed)."
+      ],
+      "pay": {
+        "cash": 30000,
+        "note": "The safe's own money. Dunmore wanted half. Dunmore is not getting half."
+      },
+      "wanted_stars": 2,
+      "uses": [
+        "armoury payroll safe",
+        "ammunition crates",
+        "garrison AI, towers, siren",
+        "base reset after 150 s"
+      ],
+      "new_glue": "Dunmore standing at the armoury door; check he survives.",
+      "lines": [
+        {
+          "who": "hollis_dunmore",
+          "text": "The audit is at 0800. The safe needs to be empty at 0759. Over."
+        },
+        {
+          "who": "hollis_dunmore",
+          "text": "Strategic reallocation, stage two. There is no stage one."
+        },
+        {
+          "who": "mason",
+          "text": "Snipers in the towers. Two. I counted. I'd rather not have counted."
+        },
+        {
+          "who": "hollis_dunmore",
+          "text": "Don't shoot me! I'm a co-conspirator! It's on my card!"
+        },
+        {
+          "who": "hollis_dunmore",
+          "text": "Half of thirty is fifteen. I did the math. Over and out. Hello?"
+        },
+        {
+          "who": "wren_calloway",
+          "text": "Fort Redmesa audit finds 'irregularities'. Like a missing safe."
+        }
+      ]
+    },
+    {
+      "id": "m27_container_seven",
+      "title": "Container Seven",
+      "giver": "delphine_vasko",
+      "type": "port",
+      "summary": "Quill's money travels as a Corvane box. Watch the crane set it on a lorry, follow the lorry to its drop, and open the doors before Quill's men do.",
+      "places": [
+        "Ashford Port quay and cranes",
+        "the lorry round through Ashford City",
+        "the drop point"
+      ],
+      "steps": [
+        "Wait at the quay for the crane to lift the marked Corvane box.",
+        "Follow the lorry it is set on through the city.",
+        "When the lorry stops at its drop, hold [Q] at the container doors.",
+        "Take the money; two stars from Quill's tip-off.",
+        "Lose them."
+      ],
+      "fail": [
+        "The lorry reaches the drop and leaves before you open it.",
+        "Arrested.",
+        "You die."
+      ],
+      "pay": {
+        "cash": 40000,
+        "note": "Bundles in Ashford Savings & Trust bands, which is careless of somebody."
+      },
+      "wanted_stars": 2,
+      "uses": [
+        "cranes and real cargo",
+        "lorry rounds",
+        "police 2 stars"
+      ],
+      "new_glue": "A marked box; an open-doors prompt at the lorry's stop; a money pick-up.",
+      "lines": [
+        {
+          "who": "delphine_vasko",
+          "text": "Container seven, Corvane colours, stacked third from the quay. That's him."
+        },
+        {
+          "who": "delphine_vasko",
+          "text": "The crane takes its time. Let it. We take the lorry."
+        },
+        {
+          "who": "mason",
+          "text": "Following a lorry again. We're going to be lorry people. That's fine."
+        },
+        {
+          "who": "mason",
+          "text": "Bank bands on the bundles. Careless. I like careless. Careless pays."
+        },
+        {
+          "who": "opal_reyes",
+          "text": "Anonymous tip about a lorry. Anonymous tips always sound like bankers."
+        },
+        {
+          "who": "delphine_vasko",
+          "text": "Corvane will report a lost box. Boxes aren't lost. They're just somewhere wet."
+        }
+      ]
+    },
+    {
+      "id": "m28_wheels_up",
+      "title": "Wheels Up",
+      "giver": "ines_varga",
+      "type": "plane",
+      "summary": "Heat everywhere. Varga leaves the hangar door open: fly the business jet yourself, climb out of reach of the helicopters, land at Coyote Wells.",
+      "places": [
+        "Sundown Regional jet hangar",
+        "runway 09/27",
+        "desert sky",
+        "Coyote Wells airstrip"
+      ],
+      "steps": [
+        "With any stars, reach the jet in its hangar.",
+        "Taxi out; departures hold while you're on the runway.",
+        "Take off (about 63 m/s after 640 m with flaps 15).",
+        "Climb over 120 m, fly faster than 45 m/s, keep helicopters 260 m off: the stars fall.",
+        "Land on the Coyote Wells strip without crashing."
+      ],
+      "fail": [
+        "The jet crashes.",
+        "You are arrested before take-off.",
+        "Fighters bring it down at five stars."
+      ],
+      "pay": {
+        "cash": 10000,
+        "note": "Varga's fee for 'losing' the jet for an afternoon. The jet comes back by itself."
+      },
+      "wanted_stars": 4,
+      "uses": [
+        "jet you fly",
+        "runway hold rules",
+        "airborne heat loss",
+        "airstrip landing",
+        "five stars in aircraft"
+      ],
+      "new_glue": "Landing check at STRIP.",
+      "lines": [
+        {
+          "who": "ines_varga",
+          "text": "The hangar's open. The keys are in it. I'm in the bathroom for ten minutes."
+        },
+        {
+          "who": "ines_varga",
+          "text": "Flaps fifteen. Rotate at sixty-three. Don't think about pelicans."
+        },
+        {
+          "who": "mason",
+          "text": "I'm in a plane you're flying. I'd like that noted somewhere official."
+        },
+        {
+          "who": "ines_varga",
+          "text": "We have a small problem. Small, as in fighter jet. Seatbelts, please."
+        },
+        {
+          "who": "ines_varga",
+          "text": "Altitude four hundred. Heat falling. Your problems are below us now."
+        },
+        {
+          "who": "mason",
+          "text": "We landed. On the ground. All the wheels. That's a ten. A real ten."
+        }
+      ]
+    },
+    {
+      "id": "m29_front_page",
+      "title": "Front Page",
+      "giver": "wren_calloway",
+      "type": "tower",
+      "summary": "The ledgers go to print tonight. Get them up Halcyon Tower to the newsroom while three stars close in, then leave by helicopter from the roof.",
+      "places": [
+        "Halcyon Tower lobby and lifts",
+        "the newsroom floor",
+        "the roof pad"
+      ],
+      "steps": [
+        "Drive to Halcyon Tower with three stars (Quill has called it in).",
+        "Through the lobby gates to a lift.",
+        "Ride to the newsroom floor and hand Wren the ledgers.",
+        "Ride to the roof (R). The pad sends for a parked helicopter.",
+        "Fly off the tower and lose the stars."
+      ],
+      "fail": [
+        "Arrested before the newsroom.",
+        "You die.",
+        "The helicopter is lost before the stars fall."
+      ],
+      "pay": {
+        "cash": 5000,
+        "note": "The Herald's 'freelance photography' rate, for photos you never took."
+      },
+      "wanted_stars": 3,
+      "uses": [
+        "tower lobby and lifts",
+        "newsroom floor",
+        "roof pad helicopter",
+        "police helicopters stay above towers"
+      ],
+      "new_glue": "Handover prompt to Wren on the newsroom floor.",
+      "lines": [
+        {
+          "who": "wren_calloway",
+          "text": "Bring the ledgers up. Any lift. Don't stop at the gym floor; they'll sign you up."
+        },
+        {
+          "who": "mason",
+          "text": "Police in the lobby. In a lift. Standing next to us. Don't look. I'm looking."
+        },
+        {
+          "who": "wren_calloway",
+          "text": "I've done the weather four years. Today it's raining banks."
+        },
+        {
+          "who": "wren_calloway",
+          "text": "Front page, above the fold. Your name's not in it. You're welcome."
+        },
+        {
+          "who": "mason",
+          "text": "The roof. A helicopter. Of course. Why did I think stairs."
+        },
+        {
+          "who": "wren_calloway",
+          "text": "Don't die, all right? I hate rewriting the ending."
+        }
+      ]
+    },
+    {
+      "id": "m30_sundown",
+      "title": "Sundown",
+      "giver": "mason",
+      "type": "finale",
+      "summary": "The paper is out and Quill runs for the airport to board an airliner. Chase him there, park on the runway so nothing can take off, and hold it until Reyes arrives.",
+      "places": [
+        "Ashford Savings & Trust",
+        "the highway east",
+        "Sundown Regional Airport fence and gate",
+        "runway 09/27"
+      ],
+      "steps": [
+        "Quill's car leaves the bank. Follow it east on the highway.",
+        "Drive through the airport gate at x 3800 and onto the airfield.",
+        "Park your car on the runway. Departures hold short while it is there.",
+        "Hold the runway for 90 s. Quill calls in a favour: three stars, and police cars try to push you off.",
+        "Reyes cuffs Quill on the apron. The stars are cleared."
+      ],
+      "fail": [
+        "Your car leaves the runway before 90 s.",
+        "You die.",
+        "Quill's airliner gets airborne."
+      ],
+      "pay": {
+        "cash": 50000,
+        "note": "A reward from the bank's board. They also offer you Quill's job. Decline."
+      },
+      "wanted_stars": 3,
+      "uses": [
+        "civcar follow",
+        "airport gate and airfield",
+        "runway hold rule for departures",
+        "police"
+      ],
+      "new_glue": "Quill as a boarding passenger on a departure; a 90 s runway timer; clear stars at the end.",
+      "lines": [
+        {
+          "who": "wren_calloway",
+          "text": "He's at the bank packing a suitcase. Bankers don't pack. Something's up."
+        },
+        {
+          "who": "mason",
+          "text": "Grey car. Grey suit. Grey future. Follow him."
+        },
+        {
+          "who": "teodor_quill",
+          "text": "With respect, you are blocking a runway. That's a federal inconvenience."
+        },
+        {
+          "who": "mason",
+          "text": "Nothing takes off while we're parked here. I read the sign. There's a sign."
+        },
+        {
+          "who": "opal_reyes",
+          "text": "Teodor Quill. Fraud, theft, and that parking. Mostly the parking. Noted."
+        },
+        {
+          "who": "teodor_quill",
+          "text": "Interest compounds, Sergeant. I'll be out in a fortnight."
+        },
+        {
+          "who": "opal_reyes",
+          "text": "Citizen. I'm not your friend. But that was the first case I've closed. Go home."
+        },
+        {
+          "who": "mason",
+          "text": "Home. The penthouse. Which is in my name. We should talk about it. Never."
+        }
+      ]
+    }
+  ]
+}

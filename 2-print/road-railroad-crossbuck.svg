@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1300" width="1300" height="1300">
+<rect x="50" y="590" width="1200" height="120" fill="#ffffff" stroke="#111111" stroke-width="10" transform="rotate(45 650 650)"/>
+<rect x="50" y="590" width="1200" height="120" fill="#ffffff" stroke="#111111" stroke-width="10" transform="rotate(-45 650 650)"/>
+<text x="414.5" y="461.2" font-family="Arial" font-size="92" fill="#111111" text-anchor="middle" font-weight="bold" transform="rotate(45 414.5 461.2)">RAIL</text>
+<text x="838.8" y="885.5" font-family="Arial" font-size="92" fill="#111111" text-anchor="middle" font-weight="bold" transform="rotate(45 838.8 885.5)">ROAD</text>
+<text x="461.2" y="885.5" font-family="Arial" font-size="92" fill="#111111" text-anchor="middle" font-weight="bold" transform="rotate(-45 461.2 885.5)">CROSS</text>
+<text x="885.5" y="461.2" font-family="Arial" font-size="92" fill="#111111" text-anchor="middle" font-weight="bold" transform="rotate(-45 885.5 461.2)">ING</text>
+</svg>

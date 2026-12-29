@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "hedges, desert scrub, park bushes: walking past and brushing leaves",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "short leafy rustle with one twig tick",
+ "id": "bush_brush_light",
+ "file": "sfx/bush_brush_light.wav",
+ "is_loop": false
+}

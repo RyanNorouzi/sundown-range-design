@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "Ashford Port warehouses, garages and shops: corrugated roller shutter rolling down and hitting the ground",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "slat rattle with a geared motor underneath, final clunk; reverse for going up",
+ "id": "roller_shutter",
+ "file": "sfx/roller_shutter.wav",
+ "is_loop": false
+}

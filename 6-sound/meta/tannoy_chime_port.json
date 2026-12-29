@@ -1,0 +1,10 @@
+{
+ "kind": "ambience",
+ "where_used": "Ashford Port container yard: shift change or crane warning",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "low two-tone ding-dong G4 then E-flat4, mic click and line hiss, echoes across the yard",
+ "id": "tannoy_chime_port",
+ "file": "ambience/tannoy_chime_port.wav",
+ "is_loop": false
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "ambience",
+ "where_used": "the prison and Fort Redmesa: lockdown or alarm over the yard speakers",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "alternating two-tone square alarm (830/620 Hz, 2.5 changes a second) for 3.2 s through pole speakers, echoing off walls",
+ "id": "tannoy_alert_prison",
+ "file": "ambience/tannoy_alert_prison.wav",
+ "is_loop": false
+}

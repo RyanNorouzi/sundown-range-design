@@ -1,0 +1,16 @@
+{
+ "kind": "sfx",
+ "where_used": "lifts: interior while moving (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "50 Hz motor hum, cable and rail rumble, occasional panel tick; 12 s seamless loop",
+ "id": "lift_ride_loop",
+ "file": "sfx/lift_ride_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 529200,
+  "start_s": 0.0,
+  "end_s": 12.0
+ }
+}

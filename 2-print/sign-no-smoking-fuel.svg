@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 600" width="450" height="600">
+<rect x="0" y="0" width="450" height="600" fill="#ffffff"/>
+<rect x="0" y="0" width="450" height="600" fill="none" stroke="#111111" stroke-width="3"/>
+<circle cx="225" cy="190" r="150" fill="#c8102e"/>
+<circle cx="225" cy="190" r="118" fill="#ffffff"/>
+<rect x="120" y="186" width="170" height="26" fill="#111111"/>
+<rect x="290" y="186" width="20" height="26" fill="#e65a1f"/>
+<polyline points="300,178 310,168 302,158" stroke="#888" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<polyline points="306,160 316,150 308,140" stroke="#888" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<polyline points="312,142 322,132 314,122" stroke="#888" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<polygon points="140,90 330,290 310,300 120,100" fill="#c8102e"/>
+<rect x="0" y="380" width="450" height="220" fill="#111111"/>
+<text x="225" y="432" font-family="'Arial Black', Arial" font-size="48" fill="#ffffff" text-anchor="middle">NO SMOKING</text>
+<text x="225" y="480" font-family="'Arial Black', Arial" font-size="36" fill="#f7c600" text-anchor="middle">NO NAKED FLAMES</text>
+<text x="225" y="522" font-family="Arial" font-size="19" fill="#ffffff" text-anchor="middle">within 15 metres of fuel pumps and tanks</text>
+<text x="225" y="556" font-family="Arial" font-size="17" fill="#bbbbbb" text-anchor="middle" font-style="italic">Yes, that includes vapes. Yes, that includes you.</text>
+<text x="225" y="584" font-family="Arial" font-size="14" fill="#bbbbbb" text-anchor="middle">Switch off engines and phones while refuelling</text>
+</svg>

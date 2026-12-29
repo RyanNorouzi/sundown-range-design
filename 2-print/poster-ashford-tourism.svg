@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+<rect x="0" y="0" width="600" height="86" fill="#f7d9a6"/>
+<rect x="0" y="85" width="600" height="86" fill="#f5c88c"/>
+<rect x="0" y="170" width="600" height="86" fill="#f2b474"/>
+<rect x="0" y="255" width="600" height="86" fill="#ee9d62"/>
+<rect x="0" y="340" width="600" height="86" fill="#e58358"/>
+<rect x="0" y="425" width="600" height="86" fill="#d76a52"/>
+<circle cx="300" cy="470" r="150" fill="#fff0c4"/>
+<rect x="150" y="400" width="300" height="6" fill="#f2b474"/>
+<rect x="150" y="418" width="300" height="6" fill="#f2b474"/>
+<rect x="150" y="436" width="300" height="6" fill="#ee9d62"/>
+<rect x="150" y="454" width="300" height="6" fill="#ee9d62"/>
+<rect x="150" y="472" width="300" height="6" fill="#e58358"/>
+<rect x="150" y="490" width="300" height="6" fill="#e58358"/>
+<polygon points="380,520 380,200 392,186 392,160 402,150 406,120 410,150 420,160 420,186 432,200 432,520" fill="#2f3a5a"/>
+<rect x="30" y="369.8" width="34" height="150.2" fill="#3d4a6c"/>
+<rect x="68" y="446.8" width="52.9" height="73.2" fill="#3d4a6c"/>
+<rect x="124.9" y="421.6" width="44.9" height="98.4" fill="#3d4a6c"/>
+<rect x="173.8" y="377.5" width="49.5" height="142.5" fill="#3d4a6c"/>
+<rect x="227.4" y="476.3" width="32.8" height="43.7" fill="#3d4a6c"/>
+<rect x="264.2" y="423.7" width="55.1" height="96.3" fill="#3d4a6c"/>
+<rect x="323.2" y="479.7" width="52.9" height="40.3" fill="#3d4a6c"/>
+<rect x="468.3" y="476" width="57" height="44" fill="#3d4a6c"/>
+<rect x="529.4" y="409.6" width="30.8" height="110.4" fill="#3d4a6c"/>
+<rect x="564.1" y="430.4" width="58.2" height="89.6" fill="#3d4a6c"/>
+<rect x="0" y="520" width="600" height="380" fill="#2c6480"/>
+<polygon points="0,540 600,544 600,547 0,543" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,562 600,566 600,569 0,565" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,584 600,588 600,591 0,587" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,606 600,610 600,613 0,609" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,628 600,632 600,635 0,631" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,650 600,654 600,657 0,653" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,672 600,676 600,679 0,675" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,694 600,698 600,701 0,697" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,716 600,720 600,723 0,719" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,738 600,742 600,745 0,741" fill="#3d7c99" opacity="0.7"/>
+<polygon points="0,520 0,430 40,430 60,455 140,460 170,520" fill="#b4623c"/>
+<polygon points="470,640 470,560 520,640" fill="#ffffff"/>
+<polygon points="440,645 530,645 515,660 452,660" fill="#1d2b45"/>
+<polyline points="106,300 114,294 120,300 126,294 134,300" stroke="#2f3a5a" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="156,330 164,324 170,330 176,324 184,330" stroke="#2f3a5a" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="206,300 214,294 220,300 226,294 234,300" stroke="#2f3a5a" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<rect x="0" y="700" width="600" height="200" fill="#1d2b45"/>
+<text x="300" y="780" font-family="'Arial Black', Arial" font-size="62.4" fill="#f7d9a6" text-anchor="middle" letter-spacing="4">ASHFORD CITY</text>
+<text x="300" y="830" font-family="Arial" font-size="23.1" fill="#ffffff" text-anchor="middle" font-weight="bold" letter-spacing="5">WHERE THE DESERT MEETS THE SEA</text>
+<text x="300" y="876" font-family="Georgia" font-size="13" fill="#9fb3cc" text-anchor="middle" font-style="italic">Ashford City Visitors’ Bureau  ·  Mind the gulls. They are organised.</text>
+</svg>

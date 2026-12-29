@@ -1,0 +1,10 @@
+{
+ "kind": "sfx",
+ "where_used": "Halcyon Tower penthouse lift and hotel lifts: arrival chime",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "two soft FM bell tones, E6 then C6 (arrival, going down feel)",
+ "id": "lift_chime",
+ "file": "sfx/lift_chime.wav",
+ "is_loop": false
+}

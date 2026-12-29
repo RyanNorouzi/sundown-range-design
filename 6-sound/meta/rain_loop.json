@@ -1,0 +1,16 @@
+{
+ "kind": "ambience",
+ "where_used": "any outdoor scene in rain: steady medium rain on pavement (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "broadband hiss, thousands of tiny drop ticks, puddle plinks, low rumble of rain on the city; 30 s",
+ "id": "rain_loop",
+ "file": "ambience/rain_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 1323000,
+  "start_s": 0.0,
+  "end_s": 30.0
+ }
+}

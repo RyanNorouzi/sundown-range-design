@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+<rect x="0" y="0" width="200" height="140" fill="#efe4c8"/>
+<rect x="4" y="4" width="192" height="132" fill="none" stroke="#1f3550" stroke-width="1.5"/>
+<text x="100" y="22" font-family="'Arial Black', Arial" font-size="14" fill="#1f3550" text-anchor="middle" letter-spacing="1">BAY SUPPLY CO.</text>
+<text x="100" y="31" font-family="Arial" font-size="5" fill="#1f3550" text-anchor="middle" font-weight="bold" letter-spacing="0.6">PROVISIONS FOR VESSELS IN THE BAY</text>
+<line x1="14" y1="36" x2="186" y2="36" stroke="#1f3550" stroke-width="0.6"/>
+<text x="14" y="48" font-family="Arial" font-size="5" fill="#1f3550" font-weight="bold">VESSEL</text>
+<text x="62" y="48" font-family="Georgia" font-size="6.4" fill="#111" font-style="italic">MV Patience Grey, anchorage 3</text>
+<line x1="62" y1="50" x2="186" y2="50" stroke="#9a8f74" stroke-width="0.3"/>
+<text x="14" y="62" font-family="Arial" font-size="5" fill="#1f3550" font-weight="bold">CONTENTS</text>
+<text x="62" y="62" font-family="Georgia" font-size="6.4" fill="#111" font-style="italic">Coffee, tinned peaches, rope, 1 cake</text>
+<line x1="62" y1="64" x2="186" y2="64" stroke="#9a8f74" stroke-width="0.3"/>
+<text x="14" y="76" font-family="Arial" font-size="5" fill="#1f3550" font-weight="bold">PACKED BY</text>
+<text x="62" y="76" font-family="Georgia" font-size="6.4" fill="#111" font-style="italic">Earl</text>
+<line x1="62" y1="78" x2="186" y2="78" stroke="#9a8f74" stroke-width="0.3"/>
+<text x="14" y="90" font-family="Arial" font-size="5" fill="#1f3550" font-weight="bold">DELIVER BY</text>
+<text x="62" y="90" font-family="Georgia" font-size="6.4" fill="#111" font-style="italic">Before the tide turns</text>
+<line x1="62" y1="92" x2="186" y2="92" stroke="#9a8f74" stroke-width="0.3"/>
+<rect x="14" y="104" width="172" height="24" fill="#b03a2e"/>
+<text x="100" y="120" font-family="'Arial Black', Arial" font-size="7.5" fill="#ffffff" text-anchor="middle">KEEP DRY  ·  DO NOT DROP IN THE BAY</text>
+</svg>

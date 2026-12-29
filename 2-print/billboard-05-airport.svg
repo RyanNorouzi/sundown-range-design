@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<rect x="0" y="0" width="1200" height="67.3" fill="#2f7fb8"/>
+<rect x="0" y="66.7" width="1200" height="67.3" fill="#3b8cc2"/>
+<rect x="0" y="133.3" width="1200" height="67.3" fill="#4c9acb"/>
+<rect x="0" y="200" width="1200" height="67.3" fill="#62a9d4"/>
+<rect x="0" y="266.7" width="1200" height="67.3" fill="#7cb9dc"/>
+<rect x="0" y="333.3" width="1200" height="67.3" fill="#9ccae3"/>
+<rect x="0" y="352" width="1200" height="48" fill="#e4c79a"/>
+<rect x="0" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="80" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="160" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="240" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="320" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="400" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="480" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="560" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="640" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="720" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="800" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="880" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="960" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="1040" y="372" width="44" height="6" fill="#ffffff"/>
+<rect x="1120" y="372" width="44" height="6" fill="#ffffff"/>
+<polygon points="802.5,153.1 1124.5,149.7 1159,160 1124.5,170.3 802.5,166.9 785.2,160" fill="#ffffff"/>
+<polygon points="986.5,150.8 917.5,22 892.2,22 929,150.8" fill="#ffffff"/>
+<polygon points="986.5,169.2 917.5,298 892.2,298 929,169.2" fill="#ffffff"/>
+<polygon points="837,154.2 802.5,107.1 788.7,107.1 802.5,154.2" fill="#ffffff"/>
+<polygon points="837,165.8 802.5,212.9 788.7,212.9 802.5,165.8" fill="#ffffff"/>
+<ellipse cx="949.7" cy="100.2" rx="18.4" ry="8" fill="#ffffff"/>
+<ellipse cx="949.7" cy="219.8" rx="18.4" ry="8" fill="#ffffff"/>
+<polygon points="560,150 800,156 800,159 560,156" fill="#ffffff" opacity="0.45"/>
+<polygon points="560,172 800,164 800,167 560,178" fill="#ffffff" opacity="0.45"/>
+<text x="50" y="110" font-family="'Arial Black', Arial" font-size="84" fill="#ffffff">SIX GATES.</text>
+<text x="50" y="200" font-family="'Arial Black', Arial" font-size="84" fill="#ffffff">SHORT WALKS.</text>
+<text x="50" y="290" font-family="'Arial Black', Arial" font-size="84" fill="#16405e">NO EXCUSES.</text>
+<text x="50" y="338" font-family="Arial" font-size="26" fill="#16405e" font-weight="bold" letter-spacing="1">SUNDOWN REGIONAL AIRPORT  →  NEXT EXIT</text>
+<text x="50" y="394" font-family="Arial" font-size="12" fill="#4a3c28">Daily Arroyo Airways service. Private flights booked at the kiosk. Parking is a short walk too.</text>
+<line x1="200" y1="0" x2="200" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="400" y1="0" x2="400" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="600" y1="0" x2="600" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="800" y1="0" x2="800" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="1000" y1="0" x2="1000" y2="400" stroke="#000000" stroke-width="0.8" opacity="0.10"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#000000" stroke-width="0.6" opacity="0.06"/>
+</svg>

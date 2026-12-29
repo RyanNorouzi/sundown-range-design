@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "billboard-01-halcyon-tower",
+  "file": "billboard-01-halcyon-tower.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "City avenue, facing traffic into Ashford City; also near the penthouse",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#191d33",
+   "#14182c",
+   "#f0b35e",
+   "#1d2440",
+   "#2a2f52",
+   "#3d3a5e"
+  ],
+  "notes": "Dusk skyline in flat screen-print bands. The player wakes in this tower."
+ },
+ {
+  "id": "billboard-02-copper-cab",
+  "file": "billboard-02-copper-cab.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "City avenue and highway into the city",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#b8632f",
+   "#1a1410",
+   "#f6e7c8",
+   "#d9873d",
+   "#2b3a44",
+   "#8c8c8c"
+  ],
+  "notes": "Copper ground, checker bands. The cab is generic (not the agent-1 livery)."
+ },
+ {
+  "id": "billboard-03-ashford-parcel",
+  "file": "billboard-03-ashford-parcel.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Port road and city side streets",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#f2c230",
+   "#2a2118",
+   "#c99c62",
+   "#b88a52",
+   "#d9b27a",
+   "#e9d7a8"
+  ],
+  "notes": "The courier job. Mustard and dark brown; parcel drawn in three tones."
+ },
+ {
+  "id": "billboard-04-bay-supply",
+  "file": "billboard-04-bay-supply.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Harbour front and marina approach",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#efe4c8",
+   "#1f3550",
+   "#b03a2e",
+   "#f1e6cc",
+   "#6a5a44"
+  ],
+  "notes": "Old-fashioned chandlery ad: cream, navy and signal red with a double rule border."
+ },
+ {
+  "id": "billboard-05-airport",
+  "file": "billboard-05-airport.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Highway approaching the airport from the city side",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#2f7fb8",
+   "#3b8cc2",
+   "#4c9acb",
+   "#62a9d4",
+   "#7cb9dc",
+   "#9ccae3"
+  ],
+  "notes": "Sky bands, airliner seen from below, painted runway edge along the foot."
+ },
+ {
+  "id": "billboard-06-velvet-mirage",
+  "file": "billboard-06-velvet-mirage.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Highway between the first bar and the city, before the club turn-off",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#2a0f1e",
+   "#e8c06a",
+   "#7a1d3a",
+   "#f7e8d0",
+   "#b89a7c",
+   "#3d8a4a"
+  ],
+  "notes": "Gold on dark burgundy, matching the game club\u2019s name plate (#e8c06a, italic bold Georgia). Kept tasteful: a glass, not a person."
+ },
+ {
+  "id": "billboard-07-ashford-herald",
+  "file": "billboard-07-ashford-herald.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "City streets, near newsstands",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#e9e6dd",
+   "#111111",
+   "#9b978d",
+   "#b3261e",
+   "#333333"
+  ],
+  "notes": "Black serif on newsprint grey with one red line. Body columns are grey bars on purpose (unreadable at any distance)."
+ },
+ {
+  "id": "billboard-08-desert-daily",
+  "file": "billboard-08-desert-daily.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Open desert highway, either side of Coyote Wells",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#e8c48a",
+   "#2b2118",
+   "#d9572c",
+   "#b4703c",
+   "#3c4a2c",
+   "#fff1d8"
+  ],
+  "notes": "Sun-faded ochre, banded sun, mesa line and saguaro. Impact headline."
+ },
+ {
+  "id": "billboard-09-ashford-port",
+  "file": "billboard-09-ashford-port.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Port approach road, visible from the container yard",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#2c6480",
+   "#173a4c",
+   "#000000",
+   "#c0392b",
+   "#2d6fb7",
+   "#e07b22"
+  ],
+  "notes": "Port blue #2c6480 with the white A-over-waves mark; stacked boxes in the seven line colours."
+ },
+ {
+  "id": "billboard-10-fort-redmesa",
+  "file": "billboard-10-fort-redmesa.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Highway east of the airport, before the Fort Redmesa turn-off",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#c9b48a",
+   "#b8a175",
+   "#a99268",
+   "#3d3a2a",
+   "#d6c39b",
+   "#7a2a1c"
+  ],
+  "notes": "Desert-camouflage blotches, stencil-weight Impact, tank silhouette in olive drab."
+ },
+ {
+  "id": "billboard-11-hollis-bail-bonds",
+  "file": "billboard-11-hollis-bail-bonds.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Highway near Sundown County Prison and on the city edge",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#f4d000",
+   "#111111",
+   "#ffffff",
+   "#3a3300"
+  ],
+  "notes": "Hazard-stripe yellow and black. Hollis already appears in the game (CALL HOLLIS.)."
+ },
+ {
+  "id": "billboard-12-prewitt-attorney",
+  "file": "billboard-12-prewitt-attorney.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "City avenue, opposite a hospital or police building if there is one",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#14243f",
+   "#c9a045",
+   "#ffffff",
+   "#3c3018"
+  ],
+  "notes": "Navy and brass. Classic injury-lawyer layout without a portrait."
+ },
+ {
+  "id": "billboard-13-dusty-rose-motel",
+  "file": "billboard-13-dusty-rose-motel.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Desert highway on the approach to Coyote Wells",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#5d8f9a",
+   "#f4a3a0",
+   "#f6b3a4",
+   "#f8c3aa",
+   "#f9d2b2",
+   "#fadfbc"
+  ],
+  "notes": "Pastel 1960s roadside motel ad; bulb-lit arrow, swimming-pool foot band."
+ },
+ {
+  "id": "billboard-14-redrock-diner",
+  "file": "billboard-14-redrock-diner.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Highway, a few hundred metres before the diner or a bar",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#a8281f",
+   "#b8342a",
+   "#fff7e8",
+   "#e9be72",
+   "#7a2340",
+   "#ffffff"
+  ],
+  "notes": "Gingham red, cream panel, cherry pie slice. Redrock Diner is a name already in the game."
+ },
+ {
+  "id": "billboard-15-savings-and-trust",
+  "file": "billboard-15-savings-and-trust.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "City avenue near the bank",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#0f3b2e",
+   "#d8c27a",
+   "#ffffff",
+   "#a6b8a8"
+  ],
+  "notes": "Bank green and gold with a temple front. Small print nods at the bank job."
+ },
+ {
+  "id": "billboard-16-mesa-fizz",
+  "file": "billboard-16-mesa-fizz.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Anywhere; good near fuel stations and Pronghorn Mart",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#24b3a8",
+   "#20a39a",
+   "#3f7f3a",
+   "#f4e04d",
+   "#ffffff",
+   "#0d4f4a"
+  ],
+  "notes": "Sunburst teal, lemon wordmark with a dark outline, two bottles. Mesa Fizz and Pronghorn Mart are game names."
+ },
+ {
+  "id": "billboard-17-turnbull-reelect",
+  "file": "billboard-17-turnbull-reelect.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "City streets, and a few on the highway into town",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#ffffff",
+   "#1c3f8c",
+   "#c6232f",
+   "#ffd9dc"
+  ],
+  "notes": "Election poster red, white and blue. Pairs with the Herald front page story."
+ },
+ {
+  "id": "billboard-18-drive-sober",
+  "file": "billboard-18-drive-sober.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Open highway between bars, outside the city",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#1b1f24",
+   "#2a2f36",
+   "#d8b25a",
+   "#ffffff",
+   "#f2c230",
+   "#c9ccd1"
+  ],
+  "notes": "Night palette, seven-point star badge, centre line running into the distance."
+ },
+ {
+  "id": "billboard-19-ksun-fm",
+  "file": "billboard-19-ksun-fm.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Desert highway, far from the city",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#f05a28",
+   "#1b1b1b",
+   "#ffffff"
+  ],
+  "notes": "Hot orange with a lattice mast and broadcast rings. KSUN FM and DJ Coyote are game names."
+ },
+ {
+  "id": "billboard-20-jackal-customs",
+  "file": "billboard-20-jackal-customs.svg",
+  "kind": "billboard 12 x 4 m",
+  "where_used": "Back streets near the port; the chop shop",
+  "real_size_metres": [
+   12,
+   4
+  ],
+  "colours": [
+   "#151515",
+   "#ffffff",
+   "#d6312b",
+   "#f0b429",
+   "#3fae5a",
+   "#9b4dca"
+  ],
+  "notes": "Black with drip-edged paint swatches. Openly shady: Jackal Customs is the game\u2019s chop shop."
+ },
+ {
+  "id": "newspaper-ashford-herald-01",
+  "file": "newspaper-ashford-herald-01.svg",
+  "kind": "newspaper front page",
+  "where_used": "News boxes, cafe tables, desks, blowing across streets; readable as a prop when picked up",
+  "real_size_metres": [
+   0.38,
+   0.58
+  ],
+  "colours": [
+   "#efece4",
+   "#b9b6ae",
+   "#161514",
+   "#8d8a83",
+   "#3c3b38",
+   "#57554f"
+  ],
+  "notes": "Morning edition. Every paragraph is real copy. Ties in the Turnbull billboard, missing cat Biscuit, Halcyon lifts, courier pay rules."
+ },
+ {
+  "id": "newspaper-ashford-herald-02",
+  "file": "newspaper-ashford-herald-02.svg",
+  "kind": "newspaper front page",
+  "where_used": "Same places as edition 01; swap in after the player has caused trouble in the city",
+  "real_size_metres": [
+   0.38,
+   0.58
+  ],
+  "colours": [
+   "#efece4",
+   "#c4c1b9",
+   "#161514",
+   "#8f8c85",
+   "#a19e97",
+   "#d6d3cc"
+  ],
+  "notes": "Late edition reacting to player mayhem: car chase, stolen cars, the airport jet, the prison linen van."
+ },
+ {
+  "id": "newspaper-desert-daily-01",
+  "file": "newspaper-desert-daily-01.svg",
+  "kind": "newspaper front page",
+  "where_used": "Gas stations, the bars on the highway, Coyote Wells, the airstrip counter",
+  "real_size_metres": [
+   0.38,
+   0.58
+  ],
+  "colours": [
+   "#ede3cf",
+   "#cfccc4",
+   "#2b2118",
+   "#161514",
+   "#9e9b93",
+   "#6d6b66"
+  ],
+  "notes": "County paper: brown masthead bar, Impact headlines, sun-yellowed newsprint. Mentions the Leviathan truck."
+ },
+ {
+  "id": "newspaper-desert-daily-02",
+  "file": "newspaper-desert-daily-02.svg",
+  "kind": "newspaper front page",
+  "where_used": "As Desert Daily 01; a second edition so piles of papers are not all identical",
+  "real_size_metres": [
+   0.38,
+   0.58
+  ],
+  "colours": [
+   "#ede3cf",
+   "#cfccc4",
+   "#2b2118",
+   "#161514",
+   "#9e9b93",
+   "#77746e"
+  ],
+  "notes": "Small-town news: windsock, freight train and tortoise, Ironwood Tavern brawl, sheriff\u2019s log, scenic flights advert (game prices)."
+ },
+ {
+  "id": "notice-missing-cat-biscuit",
+  "file": "notice-missing-cat-biscuit.svg",
+  "kind": "missing-cat notice",
+  "where_used": "Lamp posts, bus shelters and noticeboards around Sage Street and the city",
+  "real_size_metres": [
+   0.21,
+   0.297
+  ],
+  "colours": [
+   "#fbfaf6",
+   "#8fa4b8",
+   "#6b7f94",
+   "#7d7d80",
+   "#c21f1f",
+   "#000"
+  ],
+  "notes": "Home-printed A4 with tear-off tabs and tape. Matches the Herald brief about Biscuit."
+ },
+ {
+  "id": "notice-lost-cat-admiral",
+  "file": "notice-lost-cat-admiral.svg",
+  "kind": "missing-cat notice",
+  "where_used": "Noticeboards, laundromat window, Canyon Street lamp posts",
+  "real_size_metres": [
+   0.21,
+   0.297
+  ],
+  "colours": [
+   "#fff1a8",
+   "#ffffff",
+   "#e07f24",
+   "#111",
+   "#c2621a",
+   "#8a8f96"
+  ],
+  "notes": "Yellow copier paper, Impact title, a loaf-shaped orange cat drawn in."
+ },
+ {
+  "id": "notice-found-cat",
+  "file": "notice-found-cat.svg",
+  "kind": "missing-cat notice",
+  "where_used": "Ashford Parcel depot noticeboard (Shed 4), port canteen",
+  "real_size_metres": [
+   0.148,
+   0.21
+  ],
+  "colours": [
+   "#ffffff",
+   "#1a2f8c",
+   "#111",
+   "#e8dfb8"
+  ],
+  "notes": "Handwritten-look note on lined pad paper, blue ink. Courier-job in-joke."
+ },
+ {
+  "id": "wanted-the-courier",
+  "file": "wanted-the-courier.svg",
+  "kind": "wanted sheet",
+  "where_used": "Police station noticeboard, post office, sheriff\u2019s cars, prison intake; appears after the player\u2019s heat rises",
+  "real_size_metres": [
+   0.216,
+   0.279
+  ],
+  "colours": [
+   "#f6f4ee",
+   "#d9d6cc",
+   "#1d2a44",
+   "#b3121b",
+   "#2c2c2c",
+   "#111"
+  ],
+  "notes": "Official US-letter bulletin about the player, with a blank silhouette. Mentions Mason."
+ },
+ {
+  "id": "wanted-leviathan-gang",
+  "file": "wanted-leviathan-gang.svg",
+  "kind": "wanted sheet",
+  "where_used": "Coyote Wells, the highway bars, gas stations; old-style county poster",
+  "real_size_metres": [
+   0.3,
+   0.42
+  ],
+  "colours": [
+   "#e9d8b4",
+   "#d9c49a",
+   "#3a2414",
+   "#7a2414"
+  ],
+  "notes": "Woodtype frontier-style poster on tan stock. The truck is the Leviathan, drawn as a silhouette."
+ },
+ {
+  "id": "wanted-bar-staff",
+  "file": "wanted-bar-staff.svg",
+  "kind": "wanted sheet",
+  "where_used": "Ironwood Tavern window and toilet door; a job advert rather than a police bulletin",
+  "real_size_metres": [
+   0.21,
+   0.297
+  ],
+  "colours": [
+   "#1c1c1c",
+   "#d9a441",
+   "#f3ead8",
+   "#9a9285"
+  ],
+  "notes": "Gold on black. The Ironwood Tavern is one of the game\u2019s bars."
+ },
+ {
+  "id": "gig-flyer-mojave-moths",
+  "file": "gig-flyer-mojave-moths.svg",
+  "kind": "gig flyer",
+  "where_used": "Rusty Spur door, telephone poles along the highway, record shop window",
+  "real_size_metres": [
+   0.148,
+   0.21
+  ],
+  "colours": [
+   "#ff5fa2",
+   "#111",
+   "#8a8f96",
+   "#7a1b4a"
+  ],
+  "notes": "Photocopied A5 on fluorescent pink with toner speckle. Band names are already on signs in the game."
+ },
+ {
+  "id": "gig-flyer-karaoke",
+  "file": "gig-flyer-karaoke.svg",
+  "kind": "gig flyer",
+  "where_used": "Ironwood Tavern noticeboard and toilets; city bars",
+  "real_size_metres": [
+   0.148,
+   0.21
+  ],
+  "colours": [
+   "#1d2f55",
+   "#14213d",
+   "#c9ccd6",
+   "#ffd23f",
+   "#ffffff",
+   "#2b2b2b"
+  ],
+  "notes": "Navy sunburst, yellow-and-red outlined title, chrome microphone."
+ },
+ {
+  "id": "gig-poster-fight-night",
+  "file": "gig-poster-fight-night.svg",
+  "kind": "gig flyer",
+  "where_used": "Rusty Spur walls, highway poles, the prison yard (smuggled copy)",
+  "real_size_metres": [
+   0.356,
+   0.559
+  ],
+  "colours": [
+   "#f1e6cc",
+   "#111",
+   "#b3121b"
+  ],
+  "notes": "Letterpress boxing-poster style: stacked woodtype, red and black on cream. Window-card size."
+ },
+ {
+  "id": "gig-flyer-kid-mercury",
+  "file": "gig-flyer-kid-mercury.svg",
+  "kind": "gig flyer",
+  "where_used": "Handed out on the city avenue; car windscreens; club entrance",
+  "real_size_metres": [
+   0.148,
+   0.21
+  ],
+  "colours": [
+   "#0b0b12",
+   "#050507",
+   "#ff2fb3",
+   "#2fd8ff",
+   "#7a3cff",
+   "#e8c06a"
+  ],
+  "notes": "Glossy club flyer: neon horizon stripes behind a record, Velvet Mirage gold script. Kid Mercury is a game name."
+ },
+ {
+  "id": "poster-ashford-tourism",
+  "file": "poster-ashford-tourism.svg",
+  "kind": "poster",
+  "where_used": "Airport arrivals hall, Halcyon Tower lobby, bus shelters, hotel rooms",
+  "real_size_metres": [
+   0.6,
+   0.9
+  ],
+  "colours": [
+   "#2c6480",
+   "#1d2b45",
+   "#fff0c4",
+   "#f7d9a6",
+   "#f2b474",
+   "#ee9d62"
+  ],
+  "notes": "Vintage travel-poster style: desert sunset, Halcyon Tower, harbour in port blue, sailboat and gulls."
+ },
+ {
+  "id": "poster-lock-it",
+  "file": "poster-lock-it.svg",
+  "kind": "poster",
+  "where_used": "Car parks, Halcyon Tower garage, bus shelters, police station",
+  "real_size_metres": [
+   0.42,
+   0.594
+  ],
+  "colours": [
+   "#0f2d52",
+   "#ffffff",
+   "#f2c230",
+   "#9fb3cc"
+  ],
+  "notes": "Public safety poster, navy and yellow, big key. Telling for a game about stealing cars."
+ },
+ {
+  "id": "poster-film-heat-shimmer",
+  "file": "poster-film-heat-shimmer.svg",
+  "kind": "poster",
+  "where_used": "Cinema frames, bus shelters, video-shop window",
+  "real_size_metres": [
+   0.69,
+   1.02
+  ],
+  "colours": [
+   "#120c0a",
+   "#2a1a12",
+   "#c2401f",
+   "#3c2a20",
+   "#f2e6cf",
+   "#e8b85a"
+  ],
+  "notes": "One-sheet for an invented desert thriller; condensed credit block with invented names. Dust & Ember is a game sign name."
+ },
+ {
+  "id": "menu-velvet-mirage-cocktails",
+  "file": "menu-velvet-mirage-cocktails.svg",
+  "kind": "bar menu",
+  "where_used": "Velvet Mirage tables and bar top, VIP lounge",
+  "real_size_metres": [
+   0.3,
+   0.45
+  ],
+  "colours": [
+   "#120a10",
+   "#f3e6d0",
+   "#e8c06a",
+   "#bfa98a",
+   "#8a7a66"
+  ],
+  "notes": "Black and gold menu card; drink names follow the ones already in the club."
+ },
+ {
+  "id": "menu-ironwood-tavern-chalkboard",
+  "file": "menu-ironwood-tavern-chalkboard.svg",
+  "kind": "bar menu",
+  "where_used": "Behind the bar at the Ironwood Tavern (highway bar)",
+  "real_size_metres": [
+   0.9,
+   1.2
+  ],
+  "colours": [
+   "#5b3a22",
+   "#25292a",
+   "#ffffff",
+   "#ecebe4",
+   "#e9c46a"
+  ],
+  "notes": "Hand-chalked look on a wood-framed blackboard. NO TABS. EVER. and Rustwater are signs already in the game."
+ },
+ {
+  "id": "menu-rusty-spur-letterboard",
+  "file": "menu-rusty-spur-letterboard.svg",
+  "kind": "bar menu",
+  "where_used": "Wall behind the bar at the Rusty Spur (highway bar)",
+  "real_size_metres": [
+   0.6,
+   0.8
+  ],
+  "colours": [
+   "#3a2a1e",
+   "#141414",
+   "#f4f4f0",
+   "#e74c3c"
+  ],
+  "notes": "Black felt letterboard with white plastic letters; the last line jokes about missing letters (and has no apostrophe, on purpose)."
+ },
+ {
+  "id": "price-copper-cab-fares",
+  "file": "price-copper-cab-fares.svg",
+  "kind": "price list",
+  "where_used": "Rear side window and partition of every Copper Cab; taxi rank post",
+  "real_size_metres": [
+   0.2,
+   0.14
+  ],
+  "colours": [
+   "#ffffff",
+   "#b8632f",
+   "#1a1410",
+   "#111",
+   "#f6e7c8",
+   "#d8b79a"
+  ],
+  "notes": "Window fare card. Flag fare matches the Herald story ($3.20)."
+ },
+ {
+  "id": "price-bay-supply-co",
+  "file": "price-bay-supply-co.svg",
+  "kind": "price list",
+  "where_used": "Bay Supply Co. counter, pinned by the till; the harbour-runner job board",
+  "real_size_metres": [
+   0.21,
+   0.297
+  ],
+  "colours": [
+   "#f3efe2",
+   "#1f3550",
+   "#d9d1bb",
+   "#222",
+   "#ffffff",
+   "#c9d6e6"
+  ],
+  "notes": "Typed chandlery price list on cream with navy headings and leader dots."
+ },
+ {
+  "id": "price-jackal-customs",
+  "file": "price-jackal-customs.svg",
+  "kind": "price list",
+  "where_used": "Inside the Jackal Customs chop shop, by the office door",
+  "real_size_metres": [
+   0.3,
+   0.42
+  ],
+  "colours": [
+   "#151515",
+   "#f0b429",
+   "#f4f4f0",
+   "#8c8c8c"
+  ],
+  "notes": "Shady price board: yellow header on black. Pairs with billboard 20."
+ },
+ {
+  "id": "price-prison-commissary",
+  "file": "price-prison-commissary.svg",
+  "kind": "price list",
+  "where_used": "Prison commissary window, cell-block noticeboard",
+  "real_size_metres": [
+   0.216,
+   0.279
+  ],
+  "colours": [
+   "#f7f7f2",
+   "#e6e6de",
+   "#111",
+   "#000",
+   "#444",
+   "#ffffff"
+  ],
+  "notes": "Photocopied form, zebra table. Soups are money in the game\u2019s prison; this nods to it."
+ },
+ {
+  "id": "timetable-bus-route-4",
+  "file": "timetable-bus-route-4.svg",
+  "kind": "bus timetable",
+  "where_used": "Bus stop poles and shelters in Ashford City (Central St version)",
+  "real_size_metres": [
+   0.5,
+   0.7
+  ],
+  "colours": [
+   "#ffffff",
+   "#0e6b5c",
+   "#eef6f4",
+   "#111",
+   "#d8efe9",
+   "#444"
+  ],
+  "notes": "Route line diagram with this stop marked, and departure table in two halves. Times add up from the stop offsets."
+ },
+ {
+  "id": "timetable-coach-route-90",
+  "file": "timetable-coach-route-90.svg",
+  "kind": "bus timetable",
+  "where_used": "Desert bus stops along the highway, Coyote Wells, prison visitor centre",
+  "real_size_metres": [
+   0.42,
+   0.594
+  ],
+  "colours": [
+   "#f1e4c4",
+   "#7a2a1c",
+   "#3a2414",
+   "#000"
+  ],
+  "notes": "Twice-weekly desert coach linking every highway location in the game. Times are consistent both ways."
+ },
+ {
+  "id": "sign-danger-overhead-loads",
+  "file": "sign-danger-overhead-loads.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Container yard fences and crane legs at Ashford Port",
+  "real_size_metres": [
+   0.6,
+   0.45
+  ],
+  "colours": [
+   "#ffffff",
+   "#111111",
+   "#2c6480",
+   "#c8102e",
+   "#9aa0a6",
+   "#555"
+  ],
+  "notes": "ANSI-style DANGER header, pictogram of a load over a person, port authority footer with the A-over-waves mark."
+ },
+ {
+  "id": "sign-warning-deep-water",
+  "file": "sign-warning-deep-water.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Quay edges, marina pontoons, the harbour wall",
+  "real_size_metres": [
+   0.6,
+   0.45
+  ],
+  "colours": [
+   "#ffffff",
+   "#f26b1d",
+   "#111111",
+   "#9aa0a6",
+   "#555"
+  ],
+  "notes": "Orange WARNING header, crossed-out swimmer pictogram."
+ },
+ {
+  "id": "sign-caution-forklifts",
+  "file": "sign-caution-forklifts.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Warehouse doors, Shed 4, Bay Supply Co. yard, airport cargo shed",
+  "real_size_metres": [
+   0.6,
+   0.45
+  ],
+  "colours": [
+   "#ffffff",
+   "#f7c600",
+   "#111111",
+   "#9aa0a6",
+   "#555"
+  ],
+  "notes": "Yellow CAUTION header, forklift-in-triangle pictogram, hazard-stripe foot."
+ },
+ {
+  "id": "sign-mandatory-hard-hats",
+  "file": "sign-mandatory-hard-hats.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Port gates, crane access ladders, construction site at the tower",
+  "real_size_metres": [
+   0.4,
+   0.6
+  ],
+  "colours": [
+   "#ffffff",
+   "#0050a0",
+   "#c9dcf2",
+   "#555"
+  ],
+  "notes": "Blue mandatory-action sign, white helmet in a blue disc."
+ },
+ {
+  "id": "sign-danger-high-voltage",
+  "file": "sign-danger-high-voltage.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Substation fences, transformer kiosks in the city, the airport and the fort",
+  "real_size_metres": [
+   0.45,
+   0.6
+  ],
+  "colours": [
+   "#ffffff",
+   "#111111",
+   "#f7c600",
+   "#c8102e",
+   "#9aa0a6",
+   "#555"
+  ],
+  "notes": "Portrait DANGER sign with lightning-bolt triangle."
+ },
+ {
+  "id": "sign-danger-jet-blast",
+  "file": "sign-danger-jet-blast.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Apron fence, blast fences behind the gates, service road crossings at the airport",
+  "real_size_metres": [
+   0.9,
+   0.45
+  ],
+  "colours": [
+   "#c8102e",
+   "#ffffff"
+  ],
+  "notes": "Red airside sign with engine-and-blast pictogram."
+ },
+ {
+  "id": "sign-no-smoking-fuel",
+  "file": "sign-no-smoking-fuel.svg",
+  "kind": "warning and safety sign",
+  "where_used": "Fuel station forecourts, the airport fuel farm, the marina fuel dock",
+  "real_size_metres": [
+   0.45,
+   0.6
+  ],
+  "colours": [
+   "#ffffff",
+   "#111111",
+   "#c8102e",
+   "#f7c600",
+   "#bbbbbb",
+   "#e65a1f"
+  ],
+  "notes": "Prohibition disc and black text panel."
+ },
+ {
+  "id": "prison-rules-board",
+  "file": "prison-rules-board.svg",
+  "kind": "prison rules",
+  "where_used": "Cell block walls, mess hall, intake room at Sundown County Prison",
+  "real_size_metres": [
+   0.6,
+   0.9
+  ],
+  "colours": [
+   "#e9e7df",
+   "#33363b",
+   "#111111",
+   "#ffffff",
+   "#d0d3d8"
+  ],
+  "notes": "Grey enamel board with numbered rules. Times match the game\u2019s prison day; names the Kettle Club and the linen van."
+ },
+ {
+  "id": "prison-visiting-hours",
+  "file": "prison-visiting-hours.svg",
+  "kind": "prison rules",
+  "where_used": "Prison visitor centre entrance and the coach stop outside",
+  "real_size_metres": [
+   0.42,
+   0.594
+  ],
+  "colours": [
+   "#ffffff",
+   "#33363b",
+   "#f7c600",
+   "#111111",
+   "#d0d3d8"
+  ],
+  "notes": "A2 visitor notice; ties to the Herald story and the coach timetable."
+ },
+ {
+  "id": "army-restricted-area",
+  "file": "army-restricted-area.svg",
+  "kind": "army notice",
+  "where_used": "Fort Redmesa perimeter fence every 100 m, and both sides of the main gate",
+  "real_size_metres": [
+   1.2,
+   0.8
+  ],
+  "colours": [
+   "#ffffff",
+   "#111111",
+   "#c8102e",
+   "#f7c600",
+   "#444",
+   "#9aa0a6"
+  ],
+  "notes": "Standard-looking perimeter warning; the joke is confined to the last line."
+ },
+ {
+  "id": "army-range-live-firing",
+  "file": "army-range-live-firing.svg",
+  "kind": "army notice",
+  "where_used": "Fort Redmesa firing-range boundary and the desert tracks south of the fort",
+  "real_size_metres": [
+   0.9,
+   1.2
+  ],
+  "colours": [
+   "#c8102e",
+   "#ffffff",
+   "#f7c600"
+  ],
+  "notes": "All-red range sign with flag pictogram."
+ },
+ {
+  "id": "army-daily-notices",
+  "file": "army-daily-notices.svg",
+  "kind": "army notice",
+  "where_used": "Noticeboards in Fort Redmesa barracks, the dining facility and the gate house",
+  "real_size_metres": [
+   0.6,
+   0.85
+  ],
+  "colours": [
+   "#f4f1e6",
+   "#4b5320",
+   "#1f2214",
+   "#d8c8a0",
+   "#e6dcc0"
+  ],
+  "notes": "Olive and sand typed bulletin. The dining facility name, units and motto come from the game."
+ },
+ {
+  "id": "cargo-container-door-crvu",
+  "file": "cargo-container-door-crvu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of CORVANE containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#c0392b"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code CRVU, ISO 6346 check digit 5, size/type 45G1 with matching weights. Door colour #c0392b suggested."
+ },
+ {
+  "id": "cargo-container-door-bltu",
+  "file": "cargo-container-door-bltu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of blue tern containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#2d6fb7"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code BLTU, ISO 6346 check digit 9, size/type 42G1 with matching weights. Door colour #2d6fb7 suggested."
+ },
+ {
+  "id": "cargo-container-door-hlbu",
+  "file": "cargo-container-door-hlbu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of HALBRECHT containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#e07b22"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code HLBU, ISO 6346 check digit 2, size/type 45G1 with matching weights. Door colour #e07b22 suggested."
+ },
+ {
+  "id": "cargo-container-door-ostu",
+  "file": "cargo-container-door-ostu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of OSTREA containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#3a8f5a"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code OSTU, ISO 6346 check digit 8, size/type 22G1 with matching weights. Door colour #3a8f5a suggested."
+ },
+ {
+  "id": "cargo-container-door-vntu",
+  "file": "cargo-container-door-vntu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of VANTRY containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#6b4b8a"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code VNTU, ISO 6346 check digit 0, size/type 42G1 with matching weights. Door colour #6b4b8a suggested."
+ },
+ {
+  "id": "cargo-container-door-kstu",
+  "file": "cargo-container-door-kstu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of KESTREL LINE containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#9a2f2f"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code KSTU, ISO 6346 check digit 7, size/type 45G1 with matching weights. Door colour #9a2f2f suggested."
+ },
+ {
+  "id": "cargo-container-door-mrdu",
+  "file": "cargo-container-door-mrdu.svg",
+  "kind": "cargo label / container marking",
+  "where_used": "Right-hand door of MERIDIAN containers at the port, on ships, trains and lorries",
+  "real_size_metres": [
+   1.2,
+   2.5
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#1f5c6e"
+  ],
+  "notes": "White paint on a transparent ground (lay over the door texture). Owner code MRDU, ISO 6346 check digit 0, size/type 22G1 with matching weights. Door colour #1f5c6e suggested."
+ },
+ {
+  "id": "cargo-label-ashford-parcel",
+  "file": "cargo-label-ashford-parcel.svg",
+  "kind": "cargo label",
+  "where_used": "Every parcel box in the courier job; boxes in vans and at Shed 4",
+  "real_size_metres": [
+   0.15,
+   0.1
+  ],
+  "colours": [
+   "#ffffff",
+   "#f2c230",
+   "#2a2118",
+   "#111"
+  ],
+  "notes": "Thermal-printer courier label with barcode and route code."
+ },
+ {
+  "id": "cargo-label-air-cargo",
+  "file": "cargo-label-air-cargo.svg",
+  "kind": "cargo label",
+  "where_used": "Cargo shed and baggage carts at Sundown Regional Airport; boxes on the private jet",
+  "real_size_metres": [
+   0.15,
+   0.1
+  ],
+  "colours": [
+   "#ffffff",
+   "#16405e",
+   "#111",
+   "#d7262e",
+   "#555"
+  ],
+  "notes": "Air waybill label. No real airport codes used: names written out."
+ },
+ {
+  "id": "cargo-label-flammable-3",
+  "file": "cargo-label-flammable-3.svg",
+  "kind": "cargo label",
+  "where_used": "Fuel drums, tanker trailers, some containers at the port, the airport fuel farm",
+  "real_size_metres": [
+   0.25,
+   0.25
+  ],
+  "colours": [
+   "#d7262e",
+   "#ffffff"
+  ],
+  "notes": "Generic dangerous-goods diamond (class 3). Transparent corners. Standard symbol, no brand."
+ },
+ {
+  "id": "cargo-label-bay-supply-crate",
+  "file": "cargo-label-bay-supply-crate.svg",
+  "kind": "cargo label",
+  "where_used": "Supply crates carried by boat in the harbour-runner job",
+  "real_size_metres": [
+   0.2,
+   0.14
+  ],
+  "colours": [
+   "#efe4c8",
+   "#b03a2e",
+   "#1f3550",
+   "#111",
+   "#ffffff"
+  ],
+  "notes": "Printed form with handwritten-style fill-ins."
+ },
+ {
+  "id": "stencil-crate-fragile",
+  "file": "stencil-crate-fragile.svg",
+  "kind": "crate stencil",
+  "where_used": "Wooden crates at the port, Bay Supply Co., the airport cargo shed",
+  "real_size_metres": [
+   0.8,
+   0.6
+  ],
+  "colours": [
+   "#151515"
+  ],
+  "notes": "Black spray stencil on a transparent ground: arrows, glass and umbrella marks."
+ },
+ {
+  "id": "stencil-crate-army-rations",
+  "file": "stencil-crate-army-rations.svg",
+  "kind": "crate stencil",
+  "where_used": "Olive drab crates in Fort Redmesa stores, trucks and the bunker",
+  "real_size_metres": [
+   1.0,
+   0.5
+  ],
+  "colours": [
+   "#e8e0c4",
+   "#4b5320"
+  ],
+  "notes": "Pale buff stencil on transparent ground, to sit on olive drab."
+ },
+ {
+  "id": "stencil-ashford-port-property",
+  "file": "stencil-ashford-port-property.svg",
+  "kind": "crate stencil",
+  "where_used": "Pallets, trolleys, barriers, cones and equipment cages at the port",
+  "real_size_metres": [
+   1.0,
+   0.4
+  ],
+  "colours": [
+   "#f4f4f0",
+   "#2c6480"
+  ],
+  "notes": "White stencil plus the A-over-waves disc in port blue. Transparent ground."
+ },
+ {
+  "id": "airport-overhead-gates-reclaim-exit",
+  "file": "airport-overhead-gates-reclaim-exit.svg",
+  "kind": "airport wayfinding",
+  "where_used": "Hung from the ceiling inside the terminal, after check-in and security",
+  "real_size_metres": [
+   2.4,
+   0.6
+  ],
+  "colours": [
+   "#1b1d21",
+   "#ffc72c",
+   "#3a3d44",
+   "#ffffff",
+   "#a9adb5"
+  ],
+  "notes": "Yellow-on-charcoal three-panel overhead sign with pictograms and arrows."
+ },
+ {
+  "id": "airport-canopy-departures-arrivals",
+  "file": "airport-canopy-departures-arrivals.svg",
+  "kind": "airport wayfinding",
+  "where_used": "Above the terminal entrance canopy, landside",
+  "real_size_metres": [
+   3.0,
+   0.6
+  ],
+  "colours": [
+   "#1b1d21",
+   "#ffffff",
+   "#ffc72c",
+   "#3a3d44"
+  ],
+  "notes": "The terminal has hanging DEPARTURES / ARRIVALS signs in the game; this is a print-quality version. Plane pictogram climbs/descends."
+ },
+ {
+  "id": "airport-security-checkpoint",
+  "file": "airport-security-checkpoint.svg",
+  "kind": "airport wayfinding",
+  "where_used": "Floor stand at the security lanes inside the terminal",
+  "real_size_metres": [
+   0.6,
+   1.0
+  ],
+  "colours": [
+   "#ffffff",
+   "#1b1d21",
+   "#ffc72c"
+  ],
+  "notes": "White floor-stand board with charcoal and yellow header."
+ },
+ {
+  "id": "airport-gate-4",
+  "file": "airport-gate-4.svg",
+  "kind": "airport wayfinding",
+  "where_used": "Column at each of the six gates (change the number); this one is Gate 4",
+  "real_size_metres": [
+   0.9,
+   1.2
+  ],
+  "colours": [
+   "#1b1d21",
+   "#ffc72c",
+   "#ffffff",
+   "#a9adb5"
+  ],
+  "notes": "Big gate number in a yellow disc; the template works for gates 1 to 6."
+ },
+ {
+  "id": "airport-taxi-rank",
+  "file": "airport-taxi-rank.svg",
+  "kind": "airport wayfinding",
+  "where_used": "Kerb outside the terminal, arrivals side",
+  "real_size_metres": [
+   1.2,
+   0.6
+  ],
+  "colours": [
+   "#ffc72c",
+   "#1b1d21"
+  ],
+  "notes": "Reverse colours (charcoal on yellow) for the outdoor rank sign."
+ },
+ {
+  "id": "road-guide-distances-eastbound",
+  "file": "road-guide-distances-eastbound.svg",
+  "kind": "road and street sign",
+  "where_used": "Highway shoulder after the first bar, heading east",
+  "real_size_metres": [
+   3.6,
+   1.8
+  ],
+  "colours": [
+   "#006b45",
+   "#ffffff"
+  ],
+  "notes": "Green guide sign in miles. Order follows the game map: city, airport, fort, then the strip at Coyote Wells."
+ },
+ {
+  "id": "road-speed-limit-65",
+  "file": "road-speed-limit-65.svg",
+  "kind": "road and street sign",
+  "where_used": "Open highway, both directions, every few miles",
+  "real_size_metres": [
+   0.6,
+   1.05
+  ],
+  "colours": [
+   "#ffffff",
+   "#f7c600",
+   "#111111"
+  ],
+  "notes": "Regulatory sign with a yellow rider plate below (the police helicopter is real in the game)."
+ },
+ {
+  "id": "road-street-name-blades",
+  "file": "road-street-name-blades.svg",
+  "kind": "road and street sign",
+  "where_used": "Street corners in Ashford City; cut each blade out of the sheet (0.9 x 0.15 m each)",
+  "real_size_metres": [
+   0.9,
+   1.37
+  ],
+  "colours": [
+   "#006b45",
+   "#ffffff"
+  ],
+  "notes": "Eight street-name blades using the street names already in the game."
+ },
+ {
+  "id": "road-exit-fort-redmesa",
+  "file": "road-exit-fort-redmesa.svg",
+  "kind": "road and street sign",
+  "where_used": "Highway before the Fort Redmesa access road (eastbound)",
+  "real_size_metres": [
+   3.0,
+   1.5
+  ],
+  "colours": [
+   "#006b45",
+   "#ffffff"
+  ],
+  "notes": "Green exit sign with diagonal arrow."
+ },
+ {
+  "id": "road-port-trucks-north-gate",
+  "file": "road-port-trucks-north-gate.svg",
+  "kind": "road and street sign",
+  "where_used": "City streets leading to the port; junction before the North Gate",
+  "real_size_metres": [
+   2.4,
+   1.2
+  ],
+  "colours": [
+   "#2c6480",
+   "#ffffff",
+   "#cfe3ee"
+  ],
+  "notes": "Port blue direction sign with the A-over-waves mark."
+ },
+ {
+  "id": "road-prison-area-hitchhikers",
+  "file": "road-prison-area-hitchhikers.svg",
+  "kind": "road and street sign",
+  "where_used": "Highway either side of Sundown County Prison",
+  "real_size_metres": [
+   1.2,
+   0.9
+  ],
+  "colours": [
+   "#ffffff",
+   "#111111"
+  ],
+  "notes": "Black-on-white regulatory-style sign; the last line is the joke."
+ },
+ {
+  "id": "road-last-gas-90-miles",
+  "file": "road-last-gas-90-miles.svg",
+  "kind": "road and street sign",
+  "where_used": "Highway just past the last fuel station before the long desert stretch",
+  "real_size_metres": [
+   1.2,
+   1.2
+  ],
+  "colours": [
+   "#f7c600",
+   "#111111"
+  ],
+  "notes": "Yellow diamond warning sign (transparent corners)."
+ },
+ {
+  "id": "road-railroad-crossbuck",
+  "file": "road-railroad-crossbuck.svg",
+  "kind": "road and street sign",
+  "where_used": "The level crossing on the Fort Redmesa access road, and other crossings",
+  "real_size_metres": [
+   1.3,
+   1.3
+  ],
+  "colours": [
+   "#ffffff",
+   "#111111"
+  ],
+  "notes": "Crossbuck. A standard shape; text sits on the two blades. Transparent ground."
+ },
+ {
+  "id": "road-welcome-to-ashford",
+  "file": "road-welcome-to-ashford.svg",
+  "kind": "road and street sign",
+  "where_used": "Highway at both city limits",
+  "real_size_metres": [
+   2.4,
+   1.5
+  ],
+  "colours": [
+   "#1f5c6e",
+   "#e58358",
+   "#f2e6cf",
+   "#ffffff",
+   "#2c6480",
+   "#9fc2d4"
+  ],
+  "notes": "Civic welcome sign in teal with a setting sun over the sea; ties to the pothole story."
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "kind": "music",
+ "where_used": "radio, dub / reggae station: the beach, the seafront, the harbour",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "24 bars in G minor: melodica theme (8), second theme (8), stripped dub section with echo throws and siren (8), D7 back to Gm",
+ "station": "dub",
+ "style": "dub reggae, one drop: kick and rim on 3, melodic finger bass, organ bubble, skank guitar, melodica, delay throws, siren",
+ "key": "G minor",
+ "loop": {
+  "bars": 24,
+  "beats_per_bar": 4,
+  "bpm": 75.0,
+  "bar_length_s": 3.2,
+  "loop_point_note": "loop end = loop start = bar 1 downbeat; file is exactly 24 bars",
+  "start_sample": 0,
+  "end_sample": 3386880,
+  "start_s": 0.0,
+  "end_s": 76.8
+ },
+ "id": "radio_dub_loop",
+ "file": "music/radio_dub_loop.wav",
+ "is_loop": true
+}

@@ -1,0 +1,16 @@
+{
+ "kind": "ambience",
+ "where_used": "Ashford City streets at night (loop)",
+ "real_size_metres": null,
+ "colours": null,
+ "notes": "low traffic hum, the odd car, a far siren at 14 s, a bar's kick and bass through the wall (120 bpm), streetlight hum, crickets, two distant voices; 45 s",
+ "id": "city_night_loop",
+ "file": "ambience/city_night_loop.wav",
+ "is_loop": true,
+ "loop": {
+  "start_sample": 0,
+  "end_sample": 1984500,
+  "start_s": 0.0,
+  "end_s": 45.0
+ }
+}

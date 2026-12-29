@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+<rect x="0" y="0" width="600" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="600" height="450" fill="none" stroke="#111111" stroke-width="3"/>
+<rect x="0" y="0" width="600" height="110" fill="#f26b1d"/>
+<polygon points="40,88 80,22 120,88" fill="#111111"/>
+<polygon points="54,80 80,36 106,80" fill="#f26b1d"/>
+<rect x="77" y="48" width="6" height="18" fill="#111111"/>
+<rect x="77" y="70" width="6" height="6" fill="#111111"/>
+<text x="340" y="80" font-family="'Arial Black', Arial" font-size="66" fill="#111111" text-anchor="middle">WARNING</text>
+<rect x="30" y="130" width="180" height="180" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+<polyline points="40,230 48,233.9 56,234.9 64,232.1 72,227.8 80,225.1 88,226.1 96,230.1 104,234 112,234.8 120,232.1 128,227.7 136,225.1 144,226.2 152,230.2 160,234 168,234.8 176,232 184,227.6 192,225.1 200,226.2" stroke="#0050a0" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<polyline points="40,248 48,251.9 56,252.9 64,250.1 72,245.8 80,243.1 88,244.1 96,248.1 104,252 112,252.8 120,250.1 128,245.7 136,243.1 144,244.2 152,248.2 160,252 168,252.8 176,250 184,245.6 192,243.1 200,244.2" stroke="#0050a0" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<polyline points="40,266 48,269.9 56,270.9 64,268.1 72,263.8 80,261.1 88,262.1 96,266.1 104,270 112,270.8 120,268.1 128,263.7 136,261.1 144,262.2 152,266.2 160,270 168,270.8 176,268 184,263.6 192,261.1 200,262.2" stroke="#0050a0" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<polyline points="40,284 48,287.9 56,288.9 64,286.1 72,281.8 80,279.1 88,280.1 96,284.1 104,288 112,288.8 120,286.1 128,281.7 136,279.1 144,280.2 152,284.2 160,288 168,288.8 176,286 184,281.6 192,279.1 200,280.2" stroke="#0050a0" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<circle cx="120" cy="177" r="5" fill="#111111"/>
+<polygon points="113,184 127,184 129,202 125,202 124.5,222 120.5,222 120,205 119.5,222 115.5,222 115,202 111,202" fill="#111111"/>
+<line x1="48" y1="140" x2="202" y2="300" stroke="#c8102e" stroke-width="10"/>
+<text x="230" y="170" font-family="'Arial Black', Arial" font-size="40" fill="#111111">DEEP WATER.</text>
+<text x="230" y="214.8" font-family="'Arial Black', Arial" font-size="40" fill="#111111">NO SWIMMING.</text>
+<text x="230" y="265.6" font-family="Arial" font-size="18" fill="#111111">The harbour is 14 metres deep at the quay</text>
+<text x="230" y="289" font-family="Arial" font-size="18" fill="#111111">and contains propellers, cold currents and</text>
+<text x="230" y="312.4" font-family="Arial" font-size="18" fill="#111111">at least one forklift.</text>
+<text x="300" y="420" font-family="Arial" font-size="16" fill="#111111" text-anchor="middle" font-weight="bold">Lifebuoy every 50 m. Throw it, then shout. Do not shout, then throw it.</text>
+<circle cx="14" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="14" r="2" fill="#555"/>
+<circle cx="586" cy="14" r="4" fill="#9aa0a6"/>
+<circle cx="586" cy="14" r="2" fill="#555"/>
+<circle cx="14" cy="436" r="4" fill="#9aa0a6"/>
+<circle cx="14" cy="436" r="2" fill="#555"/>
+<circle cx="586" cy="436" r="4" fill="#9aa0a6"/>
+<circle cx="586" cy="436" r="2" fill="#555"/>
+</svg>
